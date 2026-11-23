@@ -1,11 +1,11 @@
 {
   "_readme": "Which PDF source URLs may be framed, so site/viewer.html can offer to render them. Written by scripts/check_pdf_embedding.py, never by hand and never by the exporter. `embeddable: null` is UNCONFIRMED, a recorded outcome rather than a soft no, and the page treats it exactly as it treats a refusal: no button. A blocked frame renders blank, which is why this is measured rather than assumed.",
-  "generated_utc": "2026-11-18T12:17:15Z",
-  "payload_generated_utc": "2026-11-18T12:17:02Z",
+  "generated_utc": "2026-11-23T14:53:51Z",
+  "payload_generated_utc": "2026-11-23T14:52:53Z",
   "counts": {
-    "embeddable": 81,
-    "refused": 45,
-    "unconfirmed": 8
+    "embeddable": 84,
+    "refused": 49,
+    "unconfirmed": 9
   },
   "records": {
     "15": {
@@ -24,8 +24,8 @@
       "host_url": "https://salatainstitute.harvard.edu/wp-content/uploads/2025/12/Salata_OfU_NbS_Methodology_Report-FINAL-7-31-2025.pdf"
     },
     "38": {
-      "embeddable": false,
-      "reason": "served text/html; charset=utf-8 rather than a PDF",
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
       "host_url": "https://nibs.org/wp-content/uploads/2025/04/ms_v4_overview.pdf"
     },
     "45": {
@@ -34,8 +34,8 @@
       "host_url": "https://www.fema.gov/sites/default/files/2020-07/fema_mitsaves-factsheet_2018.pdf"
     },
     "99": {
-      "embeddable": true,
-      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "embeddable": false,
+      "reason": "Content-Security-Policy frame-ancestors 'self'",
       "host_url": "https://www.energy.ca.gov/sites/default/files/2019-12/Governance_CCCA4-CNRA-2018-007_ada.pdf"
     },
     "105": {
@@ -677,6 +677,46 @@
       "embeddable": true,
       "reason": "no X-Frame-Options and no restricting frame-ancestors",
       "host_url": "https://www.fhfa.gov/sites/default/files/discussion_topics/Attachments/1506/PDR%20HFAD%20Response%20to%20FHFA%20Climate%20Change%20Mortgage%20Risk%20RFI%20v2.pdf"
+    },
+    "950": {
+      "embeddable": false,
+      "reason": "X-Frame-Options: SAMEORIGIN",
+      "host_url": "https://www.nber.org/system/files/working_papers/w28226/w28226.pdf"
+    },
+    "959": {
+      "embeddable": false,
+      "reason": "X-Frame-Options: SAMEORIGIN",
+      "host_url": "https://fhcf.sbafla.com/media/uvmnfyka/2022-fhcf-annual-report.pdf"
+    },
+    "960": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://reports.weforum.org/docs/WEF_Addressing_Insurability_a_Playbook_for_Investing_in_Place_Based_Resilience_2026.pdf"
+    },
+    "961": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://media.fisheries.noaa.gov/dam-migration/pr_coastal_res_funding__guide_2019.pdf"
+    },
+    "962": {
+      "embeddable": false,
+      "reason": "X-Frame-Options: SAMEORIGIN",
+      "host_url": "https://www.aon.com/getmedia/5c0b2587-9289-442d-b543-f416f1e681a9/20260415-q1-2026-cat-recap.pdf"
+    },
+    "963": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://assets.aon.com/-/media/files/aon/reports/2025/q1-2025-global-catastrophe-recap.pdf"
+    },
+    "964": {
+      "embeddable": false,
+      "reason": "X-Frame-Options: SAMEORIGIN",
+      "host_url": "https://documents1.worldbank.org/curated/en/099041224090039327/pdf/P17612810871700531ae091b1c089264caf.pdf"
+    },
+    "966": {
+      "embeddable": null,
+      "reason": "HTTP 403, unconfirmed",
+      "host_url": "https://www.climatebonds.net/files/documents/publications/Financing-Climate-Adaptation-and-Resilience.pdf"
     }
   }
 }
