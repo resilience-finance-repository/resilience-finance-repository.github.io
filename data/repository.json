@@ -1,20 +1,20 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-11-23T14:52:53Z",
+ "generated_utc": "2026-11-30T14:16:16Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
   "recorded_basis": "measured at export time"
  },
  "counts": {
-  "records": 843,
-  "with_link": 843,
+  "records": 877,
+  "with_link": 877,
   "without_link": 0,
-  "with_attachment": 453,
-  "open_access": 787,
+  "with_attachment": 463,
+  "open_access": 820,
   "access_states": {
-   "source": 787,
-   "paywall": 56
+   "source": 820,
+   "paywall": 57
   },
   "year_min": 2012,
   "year_max": 2026
@@ -23,26 +23,26 @@
   "resource_type": [
    {
     "name": "Report",
-    "count": 294
+    "count": 302
    },
    {
     "name": "News Article / Blog Post",
-    "count": 277
+    "count": 300
    },
    {
     "name": "Academic Paper",
-    "count": 133
+    "count": 135
    },
    {
     "name": "Case Study / Deal Profile",
     "count": 40
    },
    {
-    "name": "Initiative / Finance Model",
-    "count": 31
+    "name": "Policy Brief",
+    "count": 32
    },
    {
-    "name": "Policy Brief",
+    "name": "Initiative / Finance Model",
     "count": 31
    },
    {
@@ -69,133 +69,133 @@
   "theme": [
    {
     "name": "Insurance / Risk Transfer",
-    "count": 318
+    "count": 341
    },
    {
     "name": "State / Local / Community Resilience Finance",
-    "count": 243
+    "count": 255
    },
    {
     "name": "Infrastructure & Real Estate Resilience",
-    "count": 233
+    "count": 243
    },
    {
     "name": "Capital Markets / Credit / Risk Pricing",
-    "count": 190
+    "count": 207
    },
    {
     "name": "Climate Risk Data / Models / Analytics",
-    "count": 166
+    "count": 177
    },
    {
     "name": "Adaptation Finance Flows & Capital Mobilization",
-    "count": 164
+    "count": 167
    },
    {
     "name": "Policy / Regulation / Supervision",
-    "count": 153
+    "count": 161
    },
    {
     "name": "Resilience Returns & the Economic Case",
-    "count": 151
+    "count": 156
    },
    {
     "name": "Blended / Catalytic / Outcomes-Based Finance",
-    "count": 130
+    "count": 132
    },
    {
     "name": "Nature-Based Solutions & Natural Capital",
-    "count": 121
+    "count": 123
    },
    {
     "name": "Federal Resilience Policy & Funding",
-    "count": 96
+    "count": 101
    },
    {
     "name": "Disclosure / Metrics / Taxonomies",
-    "count": 95
+    "count": 98
    }
   ],
   "geography": [
    {
     "name": "US",
-    "count": 566
+    "count": 593
    },
    {
     "name": "Global",
-    "count": 310
+    "count": 323
    },
    {
     "name": "California",
-    "count": 134
+    "count": 145
    },
    {
     "name": "Florida",
-    "count": 93
+    "count": 102
    },
    {
     "name": "Europe",
-    "count": 54
+    "count": 56
    },
    {
     "name": "Asia",
-    "count": 42
+    "count": 45
    },
    {
     "name": "Africa",
-    "count": 40
+    "count": 42
    },
    {
     "name": "Latin America",
-    "count": 40
+    "count": 42
    },
    {
     "name": "Texas",
-    "count": 39
-   },
-   {
-    "name": "Louisiana",
-    "count": 33
+    "count": 40
    },
    {
     "name": "New York",
-    "count": 33
+    "count": 36
+   },
+   {
+    "name": "Louisiana",
+    "count": 35
    },
    {
     "name": "Caribbean",
-    "count": 26
+    "count": 28
    },
    {
     "name": "North Carolina",
-    "count": 25
+    "count": 28
    },
    {
     "name": "Alabama",
-    "count": 24
+    "count": 26
    },
    {
     "name": "New Jersey",
-    "count": 15
+    "count": 17
    },
    {
     "name": "Oceania",
-    "count": 14
+    "count": 16
    },
    {
     "name": "Massachusetts",
-    "count": 11
+    "count": 13
    },
    {
     "name": "Rhode Island",
-    "count": 11
+    "count": 13
    },
    {
     "name": "Puerto Rico",
-    "count": 10
+    "count": 11
    },
    {
     "name": "Hawaii",
-    "count": 9
+    "count": 10
    },
    {
     "name": "Washington",
@@ -203,14 +203,14 @@
    },
    {
     "name": "Connecticut",
-    "count": 7
-   },
-   {
-    "name": "Kentucky",
-    "count": 7
+    "count": 8
    },
    {
     "name": "Minnesota",
+    "count": 8
+   },
+   {
+    "name": "Kentucky",
     "count": 7
    },
    {
@@ -219,15 +219,15 @@
    },
    {
     "name": "Missouri",
+    "count": 6
+   },
+   {
+    "name": "Maine",
     "count": 4
    },
    {
     "name": "Vermont",
     "count": 4
-   },
-   {
-    "name": "Maine",
-    "count": 3
    },
    {
     "name": "U.S. Virgin Islands",
@@ -241,38 +241,42 @@
   "institution": [
    {
     "name": "Federal Emergency Management Agency",
-    "count": 115
+    "count": 122
    },
    {
     "name": "The Resiliency Company",
-    "count": 91
+    "count": 96
    },
    {
     "name": "World Bank",
-    "count": 84
+    "count": 85
    },
    {
     "name": "The Epicenter",
-    "count": 57
+    "count": 63
+   },
+   {
+    "name": "Swiss Re",
+    "count": 41
    },
    {
     "name": "Climate Policy Initiative",
     "count": 39
    },
    {
-    "name": "Swiss Re",
-    "count": 38
-   },
-   {
     "name": "The Nature Conservancy",
-    "count": 36
+    "count": 37
    },
    {
     "name": "National Oceanic and Atmospheric Administration",
-    "count": 34
+    "count": 36
    },
    {
     "name": "Insurance Institute for Business & Home Safety",
+    "count": 31
+   },
+   {
+    "name": "World Resources Institute",
     "count": 30
    },
    {
@@ -280,39 +284,47 @@
     "count": 29
    },
    {
-    "name": "World Resources Institute",
-    "count": 29
+    "name": "OECD",
+    "count": 28
    },
    {
     "name": "Moody's",
     "count": 27
    },
    {
-    "name": "OECD",
-    "count": 27
+    "name": "Green Climate Fund",
+    "count": 25
    },
    {
     "name": "World Economic Forum",
     "count": 25
    },
    {
-    "name": "Green Climate Fund",
-    "count": 24
-   },
-   {
     "name": "National Flood Insurance Program",
-    "count": 23
+    "count": 24
    },
    {
     "name": "United Nations Environment Programme",
     "count": 23
    },
    {
-    "name": "University of Miami",
+    "name": "First Street Foundation",
     "count": 21
    },
    {
     "name": "Insurance Institute for Business & Home Safety (IBHS)",
+    "count": 21
+   },
+   {
+    "name": "Marsh",
+    "count": 21
+   },
+   {
+    "name": "University of Miami",
+    "count": 21
+   },
+   {
+    "name": "California Department of Insurance",
     "count": 20
    },
    {
@@ -320,27 +332,31 @@
     "count": 20
    },
    {
-    "name": "Marsh",
-    "count": 20
-   },
-   {
     "name": "Brookings Institution",
     "count": 19
    },
    {
-    "name": "First Street Foundation",
-    "count": 19
+    "name": "Artemis",
+    "count": 18
    },
    {
     "name": "Economic Architecture",
     "count": 18
    },
    {
-    "name": "California Department of Insurance",
+    "name": "Rebuild by Design",
+    "count": 18
+   },
+   {
+    "name": "S&P Global",
+    "count": 18
+   },
+   {
+    "name": "Environmental Defense Fund",
     "count": 17
    },
    {
-    "name": "Rebuild by Design",
+    "name": "Intergovernmental Panel on Climate Change",
     "count": 17
    },
    {
@@ -348,11 +364,7 @@
     "count": 16
    },
    {
-    "name": "Environmental Defense Fund",
-    "count": 16
-   },
-   {
-    "name": "Intergovernmental Panel on Climate Change",
+    "name": "International Monetary Fund",
     "count": 16
    },
    {
@@ -364,8 +376,16 @@
     "count": 16
    },
    {
-    "name": "S&P Global",
+    "name": "Task Force on Climate-related Financial Disclosures",
     "count": 16
+   },
+   {
+    "name": "Aon",
+    "count": 15
+   },
+   {
+    "name": "Citizens Property Insurance Corporation",
+    "count": 15
    },
    {
     "name": "Inter-American Development Bank",
@@ -376,11 +396,15 @@
     "count": 15
    },
    {
-    "name": "International Monetary Fund",
-    "count": 15
+    "name": "California FAIR Plan",
+    "count": 14
    },
    {
-    "name": "California FAIR Plan",
+    "name": "Center for Disaster Philanthropy",
+    "count": 14
+   },
+   {
+    "name": "Financial Stability Board",
     "count": 14
    },
    {
@@ -388,27 +412,19 @@
     "count": 14
    },
    {
+    "name": "National Association of Insurance Commissioners",
+    "count": 14
+   },
+   {
     "name": "Rockefeller Foundation",
     "count": 14
    },
    {
-    "name": "Task Force on Climate-related Financial Disclosures",
-    "count": 14
-   },
-   {
-    "name": "Aon",
+    "name": "Asian Development Bank",
     "count": 13
    },
    {
-    "name": "Center for Disaster Philanthropy",
-    "count": 13
-   },
-   {
-    "name": "Citizens Property Insurance Corporation",
-    "count": 13
-   },
-   {
-    "name": "Financial Stability Board",
+    "name": "National Institute of Building Sciences",
     "count": 13
    },
    {
@@ -416,7 +432,11 @@
     "count": 13
    },
    {
-    "name": "Asian Development Bank",
+    "name": "University of Pennsylvania",
+    "count": 13
+   },
+   {
+    "name": "African Development Bank",
     "count": 12
    },
    {
@@ -424,7 +444,11 @@
     "count": 12
    },
    {
-    "name": "National Institute of Building Sciences",
+    "name": "Fannie Mae",
+    "count": 12
+   },
+   {
+    "name": "National Bureau of Economic Research",
     "count": 12
    },
    {
@@ -436,16 +460,8 @@
     "count": 12
    },
    {
-    "name": "University of Pennsylvania",
-    "count": 12
-   },
-   {
     "name": "Urban Institute",
     "count": 12
-   },
-   {
-    "name": "African Development Bank",
-    "count": 11
    },
    {
     "name": "Blue Forest",
@@ -453,18 +469,6 @@
    },
    {
     "name": "Center for Coastal Climate Resilience at UC Santa Cruz",
-    "count": 11
-   },
-   {
-    "name": "Fannie Mae",
-    "count": 11
-   },
-   {
-    "name": "National Association of Insurance Commissioners",
-    "count": 11
-   },
-   {
-    "name": "National Bureau of Economic Research",
     "count": 11
    },
    {
@@ -480,7 +484,19 @@
     "count": 10
    },
    {
-    "name": "Artemis",
+    "name": "Ceres",
+    "count": 10
+   },
+   {
+    "name": "Environmental Protection Agency",
+    "count": 10
+   },
+   {
+    "name": "European Bank for Reconstruction and Development",
+    "count": 10
+   },
+   {
+    "name": "RMS",
     "count": 10
    },
    {
@@ -488,15 +504,19 @@
     "count": 10
    },
    {
-    "name": "Ceres",
+    "name": "Verisk",
+    "count": 10
+   },
+   {
+    "name": "Climate Central",
     "count": 9
    },
    {
-    "name": "Environmental Protection Agency",
+    "name": "Federal Reserve Board",
     "count": 9
    },
    {
-    "name": "European Bank for Reconstruction and Development",
+    "name": "Guy Carpenter",
     "count": 9
    },
    {
@@ -508,27 +528,19 @@
     "count": 9
    },
    {
-    "name": "RMS",
-    "count": 9
-   },
-   {
     "name": "Rhode Island Infrastructure Bank",
     "count": 9
    },
    {
-    "name": "Verisk",
+    "name": "U.S. Army Corps of Engineers",
     "count": 9
-   },
-   {
-    "name": "Climate Central",
-    "count": 8
    },
    {
     "name": "Department of Housing and Urban Development",
     "count": 8
    },
    {
-    "name": "Federal Reserve Board",
+    "name": "Federal Housing Finance Agency",
     "count": 8
    },
    {
@@ -536,7 +548,23 @@
     "count": 8
    },
    {
+    "name": "Florida Hurricane Catastrophe Fund",
+    "count": 8
+   },
+   {
+    "name": "Freddie Mac",
+    "count": 8
+   },
+   {
+    "name": "Global Center on Adaptation",
+    "count": 8
+   },
+   {
     "name": "Global Commission on Adaptation",
+    "count": 8
+   },
+   {
+    "name": "Government Finance Officers Association",
     "count": 8
    },
    {
@@ -560,11 +588,11 @@
     "count": 8
    },
    {
-    "name": "U.S. Army Corps of Engineers",
+    "name": "U.S. Army Corps of Engineers (USACE)",
     "count": 8
    },
    {
-    "name": "U.S. Army Corps of Engineers (USACE)",
+    "name": "U.S. Geological Survey",
     "count": 8
    },
    {
@@ -572,15 +600,19 @@
     "count": 8
    },
    {
+    "name": "Bank of England",
+    "count": 7
+   },
+   {
+    "name": "California Earthquake Authority",
+    "count": 7
+   },
+   {
     "name": "Center for Climate and Energy Solutions (C2ES)",
     "count": 7
    },
    {
-    "name": "Freddie Mac",
-    "count": 7
-   },
-   {
-    "name": "Global Center on Adaptation",
+    "name": "Global Environment Facility",
     "count": 7
    },
    {
@@ -588,11 +620,7 @@
     "count": 7
    },
    {
-    "name": "Government Finance Officers Association",
-    "count": 7
-   },
-   {
-    "name": "Guy Carpenter",
+    "name": "Insurance Institute for Business and Home Safety",
     "count": 7
    },
    {
@@ -612,15 +640,19 @@
     "count": 7
    },
    {
+    "name": "Oliver Wyman",
+    "count": 7
+   },
+   {
     "name": "U.S. Chamber of Commerce Foundation",
     "count": 7
    },
    {
-    "name": "U.S. Geological Survey",
+    "name": "UNFCCC",
     "count": 7
    },
    {
-    "name": "UNFCCC",
+    "name": "United Policyholders",
     "count": 7
    },
    {
@@ -640,11 +672,11 @@
     "count": 6
    },
    {
-    "name": "Bank of England",
+    "name": "Alabama Department of Insurance",
     "count": 6
    },
    {
-    "name": "California Earthquake Authority",
+    "name": "American Society of Civil Engineers",
     "count": 6
    },
    {
@@ -660,18 +692,6 @@
     "count": 6
    },
    {
-    "name": "Federal Housing Finance Agency",
-    "count": 6
-   },
-   {
-    "name": "Florida Hurricane Catastrophe Fund",
-    "count": 6
-   },
-   {
-    "name": "Global Environment Facility",
-    "count": 6
-   },
-   {
     "name": "Goldman Sachs",
     "count": 6
    },
@@ -681,10 +701,6 @@
    },
    {
     "name": "Headwaters Economics",
-    "count": 6
-   },
-   {
-    "name": "Insurance Institute for Business and Home Safety",
     "count": 6
    },
    {
@@ -704,7 +720,7 @@
     "count": 6
    },
    {
-    "name": "Oliver Wyman",
+    "name": "North Carolina Department of Environmental Quality",
     "count": 6
    },
    {
@@ -732,11 +748,11 @@
     "count": 6
    },
    {
-    "name": "Alabama Department of Insurance",
+    "name": "AXA",
     "count": 5
    },
    {
-    "name": "American Society of Civil Engineers",
+    "name": "Adaptation Fund",
     "count": 5
    },
    {
@@ -776,6 +792,10 @@
     "count": 5
    },
    {
+    "name": "Federal Housing Administration",
+    "count": 5
+   },
+   {
     "name": "Federal Reserve Bank of New York",
     "count": 5
    },
@@ -812,10 +832,6 @@
     "count": 5
    },
    {
-    "name": "North Carolina Department of Environmental Quality",
-    "count": 5
-   },
-   {
     "name": "PRE Collective",
     "count": 5
    },
@@ -825,6 +841,10 @@
    },
    {
     "name": "Resources for the Future",
+    "count": 5
+   },
+   {
+    "name": "S&P Global Sustainable1",
     "count": 5
    },
    {
@@ -864,6 +884,10 @@
     "count": 5
    },
    {
+    "name": "University of California Santa Cruz",
+    "count": 5
+   },
+   {
     "name": "University of Oxford",
     "count": 5
    },
@@ -874,14 +898,6 @@
    {
     "name": "re:focus partners",
     "count": 5
-   },
-   {
-    "name": "AXA",
-    "count": 4
-   },
-   {
-    "name": "Adaptation Fund",
-    "count": 4
    },
    {
     "name": "Arup",
@@ -905,6 +921,10 @@
    },
    {
     "name": "Commonwealth of Massachusetts",
+    "count": 4
+   },
+   {
+    "name": "Cotality",
     "count": 4
    },
    {
@@ -944,6 +964,10 @@
     "count": 4
    },
    {
+    "name": "New Jersey Department of Environmental Protection",
+    "count": 4
+   },
+   {
     "name": "New York City Mayor's Office of Management and Budget",
     "count": 4
    },
@@ -964,15 +988,19 @@
     "count": 4
    },
    {
-    "name": "S&P Global Sustainable1",
-    "count": 4
-   },
-   {
     "name": "Southeast Florida Regional Climate Change Compact",
     "count": 4
    },
    {
     "name": "Standard Chartered Bank",
+    "count": 4
+   },
+   {
+    "name": "Storm Prediction Center",
+    "count": 4
+   },
+   {
+    "name": "Strengthen Alabama Homes",
     "count": 4
    },
    {
@@ -1000,10 +1028,6 @@
     "count": 4
    },
    {
-    "name": "University of California Santa Cruz",
-    "count": 4
-   },
-   {
     "name": "University of Colorado Boulder",
     "count": 4
    },
@@ -1025,6 +1049,10 @@
    },
    {
     "name": "APTIM",
+    "count": 3
+   },
+   {
+    "name": "Allianz",
     "count": 3
    },
    {
@@ -1084,7 +1112,15 @@
     "count": 3
    },
    {
+    "name": "Colorado State University",
+    "count": 3
+   },
+   {
     "name": "Connecticut Green Bank",
+    "count": 3
+   },
+   {
+    "name": "CoreLogic",
     "count": 3
    },
    {
@@ -1108,7 +1144,7 @@
     "count": 3
    },
    {
-    "name": "Federal Housing Administration",
+    "name": "Federal Reserve Bank of Dallas",
     "count": 3
    },
    {
@@ -1125,6 +1161,14 @@
    },
    {
     "name": "Florida Division of Emergency Management",
+    "count": 3
+   },
+   {
+    "name": "Florida Legislature",
+    "count": 3
+   },
+   {
+    "name": "Florida Office of Insurance Regulation",
     "count": 3
    },
    {
@@ -1160,6 +1204,10 @@
     "count": 3
    },
    {
+    "name": "Insurance Council of Australia",
+    "count": 3
+   },
+   {
     "name": "International Capital Market Association",
     "count": 3
    },
@@ -1173,6 +1221,14 @@
    },
    {
     "name": "Kresge Foundation",
+    "count": 3
+   },
+   {
+    "name": "Louisiana Department of Insurance",
+    "count": 3
+   },
+   {
+    "name": "MSCI",
     "count": 3
    },
    {
@@ -1228,11 +1284,11 @@
     "count": 3
    },
    {
-    "name": "New Jersey Department of Environmental Protection",
+    "name": "Overstory",
     "count": 3
    },
    {
-    "name": "Overstory",
+    "name": "Pacific Gas & Electric",
     "count": 3
    },
    {
@@ -1268,11 +1324,7 @@
     "count": 3
    },
    {
-    "name": "Storm Prediction Center",
-    "count": 3
-   },
-   {
-    "name": "Strengthen Alabama Homes",
+    "name": "Task Force on Climate-related Financial Disclosures (TCFD)",
     "count": 3
    },
    {
@@ -1284,15 +1336,15 @@
     "count": 3
    },
    {
+    "name": "US Army Corps of Engineers",
+    "count": 3
+   },
+   {
     "name": "US Securities and Exchange Commission (SEC)",
     "count": 3
    },
    {
     "name": "United Nations Environment Programme (UNEP)",
-    "count": 3
-   },
-   {
-    "name": "United Policyholders",
     "count": 3
    },
    {
@@ -1364,11 +1416,11 @@
     "count": 2
    },
    {
-    "name": "Allianz",
+    "name": "Altadena Collective",
     "count": 2
    },
    {
-    "name": "Altadena Collective",
+    "name": "American Academy of Actuaries",
     "count": 2
    },
    {
@@ -1408,7 +1460,15 @@
     "count": 2
    },
    {
+    "name": "Association of Mortgage Investors",
+    "count": 2
+   },
+   {
     "name": "Atlantic Council",
+    "count": 2
+   },
+   {
+    "name": "BCG",
     "count": 2
    },
    {
@@ -1468,6 +1528,14 @@
     "count": 2
    },
    {
+    "name": "California Forward (CA FWD)",
+    "count": 2
+   },
+   {
+    "name": "California Legislature",
+    "count": 2
+   },
+   {
     "name": "California Public Utilities Commission",
     "count": 2
    },
@@ -1500,7 +1568,19 @@
     "count": 2
    },
    {
+    "name": "Center for Insurance Policy and Research",
+    "count": 2
+   },
+   {
     "name": "City of Asheville",
+    "count": 2
+   },
+   {
+    "name": "City of Hoboken",
+    "count": 2
+   },
+   {
+    "name": "City of Los Angeles",
     "count": 2
    },
    {
@@ -1524,6 +1604,10 @@
     "count": 2
    },
    {
+    "name": "Climate Proof",
+    "count": 2
+   },
+   {
     "name": "Climate Resilience Consulting",
     "count": 2
    },
@@ -1536,15 +1620,15 @@
     "count": 2
    },
    {
-    "name": "Colorado State University",
-    "count": 2
-   },
-   {
     "name": "Colorado Wildfire Resiliency Code Board",
     "count": 2
    },
    {
     "name": "Columbia Law School",
+    "count": 2
+   },
+   {
+    "name": "Congressional Budget Office",
     "count": 2
    },
    {
@@ -1644,11 +1728,11 @@
     "count": 2
    },
    {
-    "name": "Federal Reserve Bank of Chicago",
+    "name": "Federal Home Loan Banks",
     "count": 2
    },
    {
-    "name": "Federal Reserve Bank of Dallas",
+    "name": "Federal Reserve Bank of Chicago",
     "count": 2
    },
    {
@@ -1657,14 +1741,6 @@
    },
    {
     "name": "Floodbase",
-    "count": 2
-   },
-   {
-    "name": "Florida Legislature",
-    "count": 2
-   },
-   {
-    "name": "Florida Office of Insurance Regulation",
     "count": 2
    },
    {
@@ -1744,6 +1820,10 @@
     "count": 2
    },
    {
+    "name": "IBRD",
+    "count": 2
+   },
+   {
     "name": "IHCantabria",
     "count": 2
    },
@@ -1756,11 +1836,11 @@
     "count": 2
    },
    {
-    "name": "Indiana University",
+    "name": "Inc.",
     "count": 2
    },
    {
-    "name": "Insurance Council of Australia",
+    "name": "Indiana University",
     "count": 2
    },
    {
@@ -1784,11 +1864,19 @@
     "count": 2
    },
    {
+    "name": "Intercontinental Exchange",
+    "count": 2
+   },
+   {
     "name": "International Institute for Sustainable Development",
     "count": 2
    },
    {
     "name": "Islamic Development Bank (IsDB)",
+    "count": 2
+   },
+   {
+    "name": "KBRA",
     "count": 2
    },
    {
@@ -1844,15 +1932,7 @@
     "count": 2
    },
    {
-    "name": "Louisiana Department of Insurance",
-    "count": 2
-   },
-   {
     "name": "MAPFRE Re",
-    "count": 2
-   },
-   {
-    "name": "MSCI",
     "count": 2
    },
    {
@@ -1885,6 +1965,14 @@
    },
    {
     "name": "Municipal Market Analytics",
+    "count": 2
+   },
+   {
+    "name": "My Safe Florida Home",
+    "count": 2
+   },
+   {
+    "name": "NOAA National Centers for Environmental Information",
     "count": 2
    },
    {
@@ -1976,10 +2064,6 @@
     "count": 2
    },
    {
-    "name": "Pacific Gas & Electric",
-    "count": 2
-   },
-   {
     "name": "Palm Beach County",
     "count": 2
    },
@@ -1997,6 +2081,10 @@
    },
    {
     "name": "Planning and Economic Development",
+    "count": 2
+   },
+   {
+    "name": "Pool Re",
     "count": 2
    },
    {
@@ -2048,6 +2136,10 @@
     "count": 2
    },
    {
+    "name": "Reinsurance Association of America",
+    "count": 2
+   },
+   {
     "name": "Reinsurance News",
     "count": 2
    },
@@ -2060,6 +2152,10 @@
     "count": 2
    },
    {
+    "name": "Resilient Cities Catalyst",
+    "count": 2
+   },
+   {
     "name": "Resilient LA Delta Fund",
     "count": 2
    },
@@ -2069,6 +2165,10 @@
    },
    {
     "name": "Rhode Island Department of Environmental Management",
+    "count": 2
+   },
+   {
+    "name": "S&P Global Market Intelligence",
     "count": 2
    },
    {
@@ -2096,6 +2196,10 @@
     "count": 2
    },
    {
+    "name": "Spanish National Research Council (CSIC)",
+    "count": 2
+   },
+   {
     "name": "Stanford University",
     "count": 2
    },
@@ -2113,10 +2217,6 @@
    },
    {
     "name": "Swedish International Development Cooperation Agency",
-    "count": 2
-   },
-   {
-    "name": "Task Force on Climate-related Financial Disclosures (TCFD)",
     "count": 2
    },
    {
@@ -2140,11 +2240,23 @@
     "count": 2
    },
    {
+    "name": "The Wharton School",
+    "count": 2
+   },
+   {
     "name": "Tokio Marine Holdings",
     "count": 2
    },
    {
+    "name": "Travelers",
+    "count": 2
+   },
+   {
     "name": "U.S. Centers for Disease Control and Prevention",
+    "count": 2
+   },
+   {
+    "name": "U.S. Congress",
     "count": 2
    },
    {
@@ -2156,7 +2268,15 @@
     "count": 2
    },
    {
+    "name": "U.S. Department of Housing and Urban Development (HUD)",
+    "count": 2
+   },
+   {
     "name": "U.S. Economic Development Administration",
+    "count": 2
+   },
+   {
+    "name": "U.S. Global Change Research Program",
     "count": 2
    },
    {
@@ -2193,6 +2313,10 @@
    },
    {
     "name": "USAA",
+    "count": 2
+   },
+   {
+    "name": "USGS",
     "count": 2
    },
    {
@@ -2312,6 +2436,10 @@
     "count": 2
    },
    {
+    "name": "Wildlife Conservation Society",
+    "count": 2
+   },
+   {
     "name": "Woodwell Climate Research Center",
     "count": 2
    },
@@ -2328,6 +2456,10 @@
     "count": 2
    },
    {
+    "name": "XDI",
+    "count": 2
+   },
+   {
     "name": "Yuba Water Agency",
     "count": 2
    },
@@ -2337,6 +2469,10 @@
    },
    {
     "name": "Zoological Society of London",
+    "count": 2
+   },
+   {
+    "name": "Zurich",
     "count": 2
    },
    {
@@ -2369,6 +2505,10 @@
    },
    {
     "name": "AIA",
+    "count": 1
+   },
+   {
+    "name": "AIG",
     "count": 1
    },
    {
@@ -2544,6 +2684,10 @@
     "count": 1
    },
    {
+    "name": "Aon Strategy and Technology Group",
+    "count": 1
+   },
+   {
     "name": "Applied Research Associates",
     "count": 1
    },
@@ -2596,7 +2740,7 @@
     "count": 1
    },
    {
-    "name": "Association of Mortgage Investors",
+    "name": "Assurant",
     "count": 1
    },
    {
@@ -2616,6 +2760,10 @@
     "count": 1
    },
    {
+    "name": "Australian Reinsurance Pool Corporation",
+    "count": 1
+   },
+   {
     "name": "Australian Securities & Investments Commission",
     "count": 1
    },
@@ -2629,10 +2777,6 @@
    },
    {
     "name": "BC Hydro",
-    "count": 1
-   },
-   {
-    "name": "BCG",
     "count": 1
    },
    {
@@ -2680,7 +2824,15 @@
     "count": 1
    },
    {
+    "name": "Basel Committee on Banking Supervision",
+    "count": 1
+   },
+   {
     "name": "Battelle",
+    "count": 1
+   },
+   {
+    "name": "Bayview Asset Management",
     "count": 1
    },
    {
@@ -2888,6 +3040,10 @@
     "count": 1
    },
    {
+    "name": "CCRIF (Caribbean Catastrophic Risk Insurance Facility)",
+    "count": 1
+   },
+   {
     "name": "CEPREDENAC",
     "count": 1
    },
@@ -2960,6 +3116,14 @@
     "count": 1
    },
    {
+    "name": "California Business and Consumer Services Agency",
+    "count": 1
+   },
+   {
+    "name": "California Department of Financial Protection and Innovation",
+    "count": 1
+   },
+   {
     "name": "California Department of Forestry and Fire Protection (CalFire)",
     "count": 1
    },
@@ -2980,6 +3144,10 @@
     "count": 1
    },
    {
+    "name": "California Mortgage Bankers Association",
+    "count": 1
+   },
+   {
     "name": "California State University",
     "count": 1
    },
@@ -2996,6 +3164,10 @@
     "count": 1
    },
    {
+    "name": "California Western School of Law",
+    "count": 1
+   },
+   {
     "name": "California Wildfire Safety Advisory Board",
     "count": 1
    },
@@ -3008,11 +3180,19 @@
     "count": 1
    },
    {
+    "name": "Canadian Institute of Actuaries",
+    "count": 1
+   },
+   {
     "name": "Candid",
     "count": 1
    },
    {
     "name": "Capitals Coalition",
+    "count": 1
+   },
+   {
+    "name": "Carbon Disclosure Project",
     "count": 1
    },
    {
@@ -3029,6 +3209,10 @@
    },
    {
     "name": "Carnegie Science",
+    "count": 1
+   },
+   {
+    "name": "Casualty Actuarial Society",
     "count": 1
    },
    {
@@ -3057,10 +3241,6 @@
    },
    {
     "name": "Center for Innovation in Risk",
-    "count": 1
-   },
-   {
-    "name": "Center for Insurance Policy and Research",
     "count": 1
    },
    {
@@ -3101,6 +3281,10 @@
    },
    {
     "name": "Certainteed",
+    "count": 1
+   },
+   {
+    "name": "Charles Bridge Re 2026 DAC",
     "count": 1
    },
    {
@@ -3200,7 +3384,7 @@
     "count": 1
    },
    {
-    "name": "City of Hoboken",
+    "name": "City of Gulf Breeze",
     "count": 1
    },
    {
@@ -3213,10 +3397,6 @@
    },
    {
     "name": "City of Kansas City",
-    "count": 1
-   },
-   {
-    "name": "City of Los Angeles",
     "count": 1
    },
    {
@@ -3249,6 +3429,10 @@
    },
    {
     "name": "City of St. Augustine",
+    "count": 1
+   },
+   {
+    "name": "City of St. Petersburg",
     "count": 1
    },
    {
@@ -3304,10 +3488,6 @@
     "count": 1
    },
    {
-    "name": "Climate Proof",
-    "count": 1
-   },
-   {
     "name": "Climate Risk and Early Warning Systems (CREWS) Fund",
     "count": 1
    },
@@ -3325,6 +3505,10 @@
    },
    {
     "name": "Climate.us",
+    "count": 1
+   },
+   {
+    "name": "ClimateWise",
     "count": 1
    },
    {
@@ -3364,6 +3548,10 @@
     "count": 1
    },
    {
+    "name": "Coastal Protection and Restoration Authority",
+    "count": 1
+   },
+   {
     "name": "Coastal Resource Management Council",
     "count": 1
    },
@@ -3380,7 +3568,19 @@
     "count": 1
    },
    {
+    "name": "Colorado Department of Natural Resources",
+    "count": 1
+   },
+   {
     "name": "Colorado General Assembly",
+    "count": 1
+   },
+   {
+    "name": "Colorado Legislative Council Staff",
+    "count": 1
+   },
+   {
+    "name": "Colorado Strategic Wildfire Action Program (COSWAP)",
     "count": 1
    },
    {
@@ -3408,6 +3608,10 @@
     "count": 1
    },
    {
+    "name": "Commonwealth and Development Office",
+    "count": 1
+   },
+   {
     "name": "Community Development Financial Institutions Fund",
     "count": 1
    },
@@ -3416,15 +3620,15 @@
     "count": 1
    },
    {
+    "name": "Compass",
+    "count": 1
+   },
+   {
     "name": "Compass PTS JV",
     "count": 1
    },
    {
     "name": "Con Edison",
-    "count": 1
-   },
-   {
-    "name": "Congressional Budget Office",
     "count": 1
    },
    {
@@ -3496,6 +3700,10 @@
     "count": 1
    },
    {
+    "name": "Copernicus Climate Data Store",
+    "count": 1
+   },
+   {
     "name": "Copernicus Global Land Service",
     "count": 1
    },
@@ -3504,15 +3712,7 @@
     "count": 1
    },
    {
-    "name": "CoreLogic",
-    "count": 1
-   },
-   {
     "name": "Corporación Andina de Fomento (CAF)",
-    "count": 1
-   },
-   {
-    "name": "Cotality",
     "count": 1
    },
    {
@@ -3604,7 +3804,15 @@
     "count": 1
    },
    {
+    "name": "Danish Hydraulic Institute",
+    "count": 1
+   },
+   {
     "name": "Danovo Energy Solutions",
+    "count": 1
+   },
+   {
+    "name": "Dartmouth",
     "count": 1
    },
    {
@@ -3613,6 +3821,10 @@
    },
    {
     "name": "Data Foundation",
+    "count": 1
+   },
+   {
+    "name": "Data for Progress",
     "count": 1
    },
    {
@@ -3636,7 +3848,15 @@
     "count": 1
    },
    {
+    "name": "Department of Energy",
+    "count": 1
+   },
+   {
     "name": "Department of Treasury",
+    "count": 1
+   },
+   {
+    "name": "Department of Water and Power of the City of Los Angeles",
     "count": 1
    },
    {
@@ -3688,6 +3908,10 @@
     "count": 1
    },
    {
+    "name": "Dow Jones & Co.",
+    "count": 1
+   },
+   {
     "name": "Down To Earth",
     "count": 1
    },
@@ -3708,6 +3932,10 @@
     "count": 1
    },
    {
+    "name": "ECMWF",
+    "count": 1
+   },
+   {
     "name": "ECONADAPT",
     "count": 1
    },
@@ -3725,6 +3953,10 @@
    },
    {
     "name": "ERM",
+    "count": 1
+   },
+   {
+    "name": "EY",
     "count": 1
    },
    {
@@ -3860,6 +4092,10 @@
     "count": 1
    },
    {
+    "name": "Euler ILS Partners",
+    "count": 1
+   },
+   {
     "name": "European Central Bank (ECB)",
     "count": 1
    },
@@ -3916,6 +4152,10 @@
     "count": 1
    },
    {
+    "name": "Every Fire Survivor's Network",
+    "count": 1
+   },
+   {
     "name": "Exemplary Forestry Management",
     "count": 1
    },
@@ -3937,6 +4177,10 @@
    },
    {
     "name": "FINCONS SPA",
+    "count": 1
+   },
+   {
+    "name": "FINRA",
     "count": 1
    },
    {
@@ -3976,15 +4220,15 @@
     "count": 1
    },
    {
+    "name": "Federal Credit Policy Council",
+    "count": 1
+   },
+   {
     "name": "Federal Deposit Insurance Corporation (FDIC)",
     "count": 1
    },
    {
     "name": "Federal Highway Administration",
-    "count": 1
-   },
-   {
-    "name": "Federal Home Loan Banks",
     "count": 1
    },
    {
@@ -4033,6 +4277,10 @@
    },
    {
     "name": "Finis Terrae University",
+    "count": 1
+   },
+   {
+    "name": "Fire Adapted Colorado",
     "count": 1
    },
    {
@@ -4088,6 +4336,10 @@
     "count": 1
    },
    {
+    "name": "Florida State Board of Administration",
+    "count": 1
+   },
+   {
     "name": "Florida TaxWatch",
     "count": 1
    },
@@ -4109,6 +4361,10 @@
    },
    {
     "name": "Forest Carbon",
+    "count": 1
+   },
+   {
+    "name": "Forest Restoration and Wildfire Risk Mitigation (FRWRM)",
     "count": 1
    },
    {
@@ -4161,6 +4417,10 @@
    },
    {
     "name": "G20 South African Presidency",
+    "count": 1
+   },
+   {
+    "name": "GAREAT",
     "count": 1
    },
    {
@@ -4240,6 +4500,10 @@
     "count": 1
    },
    {
+    "name": "Glacier Monitoring in Switzerland (GLAMOS)",
+    "count": 1
+   },
+   {
     "name": "Glasgow Financial Alliance for Net Zero",
     "count": 1
    },
@@ -4269,6 +4533,10 @@
    },
    {
     "name": "Global Environment Facility (GEF)",
+    "count": 1
+   },
+   {
+    "name": "Global Facility for Disaster Reduction and Relief",
     "count": 1
    },
    {
@@ -4321,6 +4589,10 @@
    },
    {
     "name": "Government of Jamaica",
+    "count": 1
+   },
+   {
+    "name": "Government of Mexico",
     "count": 1
    },
    {
@@ -4381,6 +4653,10 @@
    },
    {
     "name": "Guy Carpenter and Co. LLC",
+    "count": 1
+   },
+   {
+    "name": "Guy Carpenter and Company",
     "count": 1
    },
    {
@@ -4505,6 +4781,10 @@
    },
    {
     "name": "Howden Insurance",
+    "count": 1
+   },
+   {
+    "name": "Hub International",
     "count": 1
    },
    {
@@ -4668,11 +4948,11 @@
     "count": 1
    },
    {
-    "name": "Impax Asset Management",
+    "name": "Impact Forecasting",
     "count": 1
    },
    {
-    "name": "Inc.",
+    "name": "Impax Asset Management",
     "count": 1
    },
    {
@@ -4788,6 +5068,10 @@
     "count": 1
    },
    {
+    "name": "Insurance Fairness Project",
+    "count": 1
+   },
+   {
     "name": "Insurance Information Institute (Triple-I)",
     "count": 1
    },
@@ -4804,6 +5088,14 @@
     "count": 1
    },
    {
+    "name": "Insurance.com",
+    "count": 1
+   },
+   {
+    "name": "Insurify",
+    "count": 1
+   },
+   {
     "name": "Integral Consulting",
     "count": 1
    },
@@ -4813,10 +5105,6 @@
    },
    {
     "name": "Integrated Design & Engineering Holdings Co.",
-    "count": 1
-   },
-   {
-    "name": "Intercontinental Exchange",
     "count": 1
    },
    {
@@ -4849,6 +5137,10 @@
    },
    {
     "name": "International Drought Resilience Alliance",
+    "count": 1
+   },
+   {
+    "name": "International Emissions Trading Association",
     "count": 1
    },
    {
@@ -4980,7 +5272,7 @@
     "count": 1
    },
    {
-    "name": "KBRA",
+    "name": "KCUR",
     "count": 1
    },
    {
@@ -5000,6 +5292,14 @@
     "count": 1
    },
    {
+    "name": "Kansas",
+    "count": 1
+   },
+   {
+    "name": "Kansas City",
+    "count": 1
+   },
+   {
     "name": "Karen Clark & Company",
     "count": 1
    },
@@ -5008,7 +5308,15 @@
     "count": 1
    },
    {
+    "name": "Kaw Valley Drainage District",
+    "count": 1
+   },
+   {
     "name": "Kedge Business School",
+    "count": 1
+   },
+   {
+    "name": "Keller Williams Gulf Coast",
     "count": 1
    },
    {
@@ -5072,11 +5380,23 @@
     "count": 1
    },
    {
+    "name": "Lane Construction",
+    "count": 1
+   },
+   {
     "name": "Leadenhall Capital Partners",
     "count": 1
    },
    {
     "name": "Lean & Green Michigan",
+    "count": 1
+   },
+   {
+    "name": "Least Developed Countries Fund",
+    "count": 1
+   },
+   {
+    "name": "Legislative Analyst's Office",
     "count": 1
    },
    {
@@ -5144,6 +5464,10 @@
     "count": 1
    },
    {
+    "name": "Los Angeles Unified School District",
+    "count": 1
+   },
+   {
     "name": "Los Padres National Forest",
     "count": 1
    },
@@ -5152,7 +5476,15 @@
     "count": 1
    },
    {
+    "name": "Louisiana Citizens Property Insurance Corporation",
+    "count": 1
+   },
+   {
     "name": "Louisiana Governor's Office of Homeland Security and Emergency Preparedness (GOHSEP)",
+    "count": 1
+   },
+   {
+    "name": "Louisiana Legislature",
     "count": 1
    },
    {
@@ -5161,6 +5493,10 @@
    },
    {
     "name": "Louisiana Office of Community Development (OCD)",
+    "count": 1
+   },
+   {
+    "name": "Louisiana Recovery Authority Support Foundation",
     "count": 1
    },
    {
@@ -5228,11 +5564,23 @@
     "count": 1
    },
    {
+    "name": "Man Group",
+    "count": 1
+   },
+   {
     "name": "Mandala Partners",
     "count": 1
    },
    {
     "name": "Marin County Fire Department",
+    "count": 1
+   },
+   {
+    "name": "MarketWatch",
+    "count": 1
+   },
+   {
+    "name": "Marsh & McLennan Innovation Centre",
     "count": 1
    },
    {
@@ -5273,6 +5621,10 @@
    },
    {
     "name": "Mercator Research Institute on Global Commons and Climate Change",
+    "count": 1
+   },
+   {
+    "name": "Merritt Research Services",
     "count": 1
    },
    {
@@ -5344,6 +5696,14 @@
     "count": 1
    },
    {
+    "name": "Missouri",
+    "count": 1
+   },
+   {
+    "name": "Missouri Department of Commerce and Insurance",
+    "count": 1
+   },
+   {
     "name": "Mitsubishi UFJ Financial Group",
     "count": 1
    },
@@ -5392,11 +5752,11 @@
     "count": 1
    },
    {
-    "name": "MunicipalBonds.com",
+    "name": "Municipal Improvement Corporation of the City of Los Angeles",
     "count": 1
    },
    {
-    "name": "My Safe Florida Home",
+    "name": "MunicipalBonds.com",
     "count": 1
    },
    {
@@ -5417,6 +5777,10 @@
    },
    {
     "name": "NASA Center for Climate Simulation",
+    "count": 1
+   },
+   {
+    "name": "NASA Earth Exchange",
     "count": 1
    },
    {
@@ -5441,10 +5805,6 @@
    },
    {
     "name": "NOAA Climate Prediction Center",
-    "count": 1
-   },
-   {
-    "name": "NOAA National Centers for Environmental Information",
     "count": 1
    },
    {
@@ -5564,11 +5924,19 @@
     "count": 1
    },
    {
+    "name": "National Hurricane Center",
+    "count": 1
+   },
+   {
     "name": "National Institute of Building Sciences (NIBS)",
     "count": 1
    },
    {
     "name": "National Institutes of Health",
+    "count": 1
+   },
+   {
+    "name": "National Interagency Fire Center",
     "count": 1
    },
    {
@@ -5633,6 +6001,10 @@
    },
    {
     "name": "Nature Climate Change",
+    "count": 1
+   },
+   {
+    "name": "Nature Coast Re Ltd.",
     "count": 1
    },
    {
@@ -5724,11 +6096,19 @@
     "count": 1
    },
    {
+    "name": "New York City Mayor's Office of Climate and Environmental Justice",
+    "count": 1
+   },
+   {
     "name": "New York City Panel on Climate Change",
     "count": 1
    },
    {
     "name": "New York Legislature",
+    "count": 1
+   },
+   {
+    "name": "New York Metropolitan Transportation Authority",
     "count": 1
    },
    {
@@ -5841,6 +6221,10 @@
    },
    {
     "name": "Office of the Comptroller of the Currency",
+    "count": 1
+   },
+   {
+    "name": "Office of the Governor of California",
     "count": 1
    },
    {
@@ -5964,6 +6348,10 @@
     "count": 1
    },
    {
+    "name": "Pacific Forest Trust",
+    "count": 1
+   },
+   {
     "name": "Pacific Gas and Electric",
     "count": 1
    },
@@ -5972,11 +6360,19 @@
     "count": 1
    },
    {
+    "name": "Pacific Research Institute",
+    "count": 1
+   },
+   {
     "name": "Pan American Health Organization",
     "count": 1
    },
    {
     "name": "Pano AI",
+    "count": 1
+   },
+   {
+    "name": "Paragon Strategic Solutions",
     "count": 1
    },
    {
@@ -6008,7 +6404,15 @@
     "count": 1
    },
    {
+    "name": "Pennsylvania Insurance Department",
+    "count": 1
+   },
+   {
     "name": "People's Bank of China",
+    "count": 1
+   },
+   {
+    "name": "Personal Insurance Federation of California",
     "count": 1
    },
    {
@@ -6036,6 +6440,14 @@
     "count": 1
    },
    {
+    "name": "Plenum Investments",
+    "count": 1
+   },
+   {
+    "name": "Plenum Investments AG",
+    "count": 1
+   },
+   {
     "name": "Plymouth Rock Assurance",
     "count": 1
    },
@@ -6057,10 +6469,6 @@
    },
    {
     "name": "Ponderosa",
-    "count": 1
-   },
-   {
-    "name": "Pool Re",
     "count": 1
    },
    {
@@ -6220,7 +6628,15 @@
     "count": 1
    },
    {
+    "name": "QBE",
+    "count": 1
+   },
+   {
     "name": "QBE Insurance",
+    "count": 1
+   },
+   {
+    "name": "Quadrant Information Services",
     "count": 1
    },
    {
@@ -6308,6 +6724,10 @@
     "count": 1
    },
    {
+    "name": "RealClearMarkets",
+    "count": 1
+   },
+   {
     "name": "Reask",
     "count": 1
    },
@@ -6321,10 +6741,6 @@
    },
    {
     "name": "Regenerate Strategies LLC",
-    "count": 1
-   },
-   {
-    "name": "Reinsurance Association of America",
     "count": 1
    },
    {
@@ -6361,10 +6777,6 @@
    },
    {
     "name": "Resilient Analytics",
-    "count": 1
-   },
-   {
-    "name": "Resilient Cities Catalyst",
     "count": 1
    },
    {
@@ -6428,15 +6840,15 @@
     "count": 1
    },
    {
-    "name": "S&P Global Market Intelligence",
-    "count": 1
-   },
-   {
     "name": "S.B.R. Government Women's College",
     "count": 1
    },
    {
     "name": "SCAPE",
+    "count": 1
+   },
+   {
+    "name": "SCOR Investment Partners",
     "count": 1
    },
    {
@@ -6465,6 +6877,10 @@
    },
    {
     "name": "SUSEP",
+    "count": 1
+   },
+   {
+    "name": "SafePoint",
     "count": 1
    },
    {
@@ -6580,6 +6996,14 @@
     "count": 1
    },
    {
+    "name": "Society of Actuaries",
+    "count": 1
+   },
+   {
+    "name": "Society of Actuaries Research Institute",
+    "count": 1
+   },
+   {
     "name": "Sola Foundation",
     "count": 1
    },
@@ -6628,15 +7052,15 @@
     "count": 1
    },
    {
-    "name": "Spanish National Research Council (CSIC)",
-    "count": 1
-   },
-   {
     "name": "Spatial Finance Initiative",
     "count": 1
    },
    {
     "name": "Spatial Risk Systems",
+    "count": 1
+   },
+   {
+    "name": "Special Climate Change Fund",
     "count": 1
    },
    {
@@ -6680,6 +7104,10 @@
     "count": 1
    },
    {
+    "name": "State of Colorado",
+    "count": 1
+   },
+   {
     "name": "State of Connecticut",
     "count": 1
    },
@@ -6717,6 +7145,10 @@
    },
    {
     "name": "Strata Advisors",
+    "count": 1
+   },
+   {
+    "name": "Sun Life",
     "count": 1
    },
    {
@@ -6764,6 +7196,10 @@
     "count": 1
    },
    {
+    "name": "Swiss Insurance Association",
+    "count": 1
+   },
+   {
     "name": "Swiss National Science Foundation",
     "count": 1
    },
@@ -6792,7 +7228,15 @@
     "count": 1
    },
    {
+    "name": "TRIP",
+    "count": 1
+   },
+   {
     "name": "Tailwind Climate",
+    "count": 1
+   },
+   {
+    "name": "Tailwind Futures",
     "count": 1
    },
    {
@@ -6968,10 +7412,6 @@
     "count": 1
    },
    {
-    "name": "The Wharton School",
-    "count": 1
-   },
-   {
     "name": "Thomson Reuters (ASSET4)",
     "count": 1
    },
@@ -7048,7 +7488,7 @@
     "count": 1
    },
    {
-    "name": "Travelers",
+    "name": "Travelers Insurance Institute",
     "count": 1
    },
    {
@@ -7092,10 +7532,6 @@
     "count": 1
    },
    {
-    "name": "U.S. Congress",
-    "count": 1
-   },
-   {
     "name": "U.S. Department of Commerce",
     "count": 1
    },
@@ -7104,7 +7540,7 @@
     "count": 1
    },
    {
-    "name": "U.S. Department of Housing and Urban Development (HUD)",
+    "name": "U.S. Department of the Treasury Federal Insurance Office",
     "count": 1
    },
    {
@@ -7117,10 +7553,6 @@
    },
    {
     "name": "U.S. General Services Administration",
-    "count": 1
-   },
-   {
-    "name": "U.S. Global Change Research Program",
     "count": 1
    },
    {
@@ -7152,6 +7584,10 @@
     "count": 1
    },
    {
+    "name": "U.S. Treasury Federal Insurance Office",
+    "count": 1
+   },
+   {
     "name": "U.S. Virgin Islands Department of Planning and Natural Resources",
     "count": 1
    },
@@ -7180,6 +7616,10 @@
     "count": 1
    },
    {
+    "name": "UK Foreign",
+    "count": 1
+   },
+   {
     "name": "UK International Development",
     "count": 1
    },
@@ -7201,6 +7641,10 @@
    },
    {
     "name": "UN OCHA",
+    "count": 1
+   },
+   {
+    "name": "UN Standing Committee on Finance",
     "count": 1
    },
    {
@@ -7228,7 +7672,7 @@
     "count": 1
    },
    {
-    "name": "US Army Corps of Engineers",
+    "name": "US Bureau of Reclamation",
     "count": 1
    },
    {
@@ -7260,6 +7704,14 @@
     "count": 1
    },
    {
+    "name": "US Geological Survey",
+    "count": 1
+   },
+   {
+    "name": "US Securities and Exchange Commission",
+    "count": 1
+   },
+   {
     "name": "USAID Climate Adaptation Support Activity (CASA)",
     "count": 1
    },
@@ -7272,11 +7724,11 @@
     "count": 1
    },
    {
-    "name": "USGS",
+    "name": "Underwriters Laboratories",
     "count": 1
    },
    {
-    "name": "Underwriters Laboratories",
+    "name": "Unified Government of Wyandotte County and Kansas City",
     "count": 1
    },
    {
@@ -7405,6 +7857,10 @@
    },
    {
     "name": "University of California San Diego",
+    "count": 1
+   },
+   {
+    "name": "University of Cambridge Institute for Sustainability Leadership",
     "count": 1
    },
    {
@@ -7568,6 +8024,10 @@
     "count": 1
    },
    {
+    "name": "University of Wisconsin - Madison",
+    "count": 1
+   },
+   {
     "name": "Université Grenoble Alpes",
     "count": 1
    },
@@ -7589,6 +8049,10 @@
    },
    {
     "name": "VERT",
+    "count": 1
+   },
+   {
+    "name": "VIG Re",
     "count": 1
    },
    {
@@ -7716,10 +8180,6 @@
     "count": 1
    },
    {
-    "name": "Wildlife Conservation Society",
-    "count": 1
-   },
-   {
     "name": "Willis",
     "count": 1
    },
@@ -7733,6 +8193,10 @@
    },
    {
     "name": "World Business Council for Sustainable Development",
+    "count": 1
+   },
+   {
+    "name": "World Climate Research Programme",
     "count": 1
    },
    {
@@ -7753,10 +8217,6 @@
    },
    {
     "name": "Wuuii",
-    "count": 1
-   },
-   {
-    "name": "XDI",
     "count": 1
    },
    {
@@ -7789,10 +8249,6 @@
    },
    {
     "name": "Zhejiang University",
-    "count": 1
-   },
-   {
-    "name": "Zurich",
     "count": 1
    },
    {
@@ -7839,15 +8295,760 @@
   "access": [
    {
     "name": "source",
-    "count": 787
+    "count": 820
    },
    {
     "name": "paywall",
-    "count": 56
+    "count": 57
    }
   ]
  },
  "records": [
+  {
+   "nnn": 978,
+   "title": "The Weekly: Colorado Is Giving Wildfire Prevention Its Own Recurring Revenue",
+   "authors": "The Epicenter",
+   "date": "2026-11-20",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "State / Local / Community Resilience Finance",
+    "Nature-Based Solutions & Natural Capital"
+   ],
+   "geographies": [
+    "US"
+   ],
+   "institutions": [
+    "The Epicenter",
+    "The Resiliency Company",
+    "State of Colorado",
+    "Colorado Strategic Wildfire Action Program (COSWAP)",
+    "Forest Restoration and Wildfire Risk Mitigation (FRWRM)",
+    "Fire Adapted Colorado",
+    "Cotality",
+    "Colorado Legislative Council Staff",
+    "Colorado Department of Natural Resources"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.epicenterinsights.com/the-weekly-colorado-is-giving-wildfire-prevention-its-own-recurring-revenue/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The lead article reports that Colorado voters approved Proposition 137 by 52-48% on November 3, redirecting about $175 million a year of existing sales tax revenue on sporting goods to forest management, wildfire mitigation and watershed projects. About half, roughly $83 million a year, goes to four state programs, about four times current state spending on wildfire mitigation and forest management. It explains how recurring revenue gives grantees and contractors a predictable pipeline for fuels reduction, and the trade-off of shrinking TABOR refunds. The remainder of the issue is a roundup of other articles on wildfire building standards, insurance and buyouts.",
+   "insights": [
+    "Proposition 137 passed 52-48% and redirects about $175 million a year of sporting goods sales tax revenue to wildfire mitigation, forest management and watershed projects.",
+    "About $83 million a year goes to COSWAP, FRWRM, Healthy Forests and Vibrant Communities, and Wildfire Ready Watersheds, roughly four times current state spending on this work.",
+    "In fiscal 2025-26 FRWRM received roughly $20 million of grant requests but disbursed only $8.5 million; COSWAP drew $13.3 million of applications and paid out $6.9 million.",
+    "Colorado has some 300,000 properties with moderate or greater wildfire risk and a combined replacement cost of $146 billion, according to Cotality.",
+    "Because the revenue is exempt from TABOR, Legislative Council Staff expects a $175 million reduction in refunds for tax year 2027, or $26 to $83 per single filer; money starts flowing in the budget year beginning July 2027."
+   ],
+   "keywords": [
+    "wildfire mitigation",
+    "Colorado Proposition 137",
+    "dedicated revenue",
+    "sales tax",
+    "forest thinning",
+    "fuels reduction",
+    "COSWAP",
+    "TABOR",
+    "ballot measure",
+    "state resilience funding",
+    "defensible space"
+   ],
+   "has_attachment": false,
+   "publisher": "The Epicenter"
+  },
+  {
+   "nnn": 977,
+   "title": "Climate-Risk Intelligence May Be Serving Too Narrow a Market",
+   "authors": "XDI (Lead Consultant, Resilience; the author's name is not captured in the printout)",
+   "date": "2026-11-19",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Climate Risk Data / Models / Analytics",
+    "Blended / Catalytic / Outcomes-Based Finance",
+    "State / Local / Community Resilience Finance"
+   ],
+   "geographies": [
+    "Global",
+    "US"
+   ],
+   "institutions": [
+    "XDI",
+    "The Epicenter",
+    "BCG",
+    "Tailwind Futures",
+    "Center for Disaster Philanthropy",
+    "Dartmouth",
+    "New York City Mayor's Office of Climate and Environmental Justice"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.epicenterinsights.com/climate-risk-intelligence-may-be-serving-too-narrow-a-market/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This opinion post argues that the climate-risk intelligence industry, estimated by BCG at $1 billion to $1.5 billion in 2024, serves too narrow a market of banks and institutional investors rather than cities and communities making resilience investments. It frames the debate over commercial risk-washing versus public provision and proposes an open-access layer of climate-risk intelligence, using the opening of GPS as a precedent. It suggests blended funding, with public and philanthropic capital paying for foundational capabilities and commercial providers building analytics on top and returning part of their revenue. It calls for serious investment so open intelligence becomes reliable infrastructure.",
+   "insights": [
+    "BCG estimates the climate-risk intelligence industry at $1 billion to $1.5 billion in 2024, growing 25-30% a year.",
+    "The UN Adaptation Gap Report puts developing-country adaptation needs at some $305 billion annually by 2035, or $420 billion with inflation; US government demand for adaptation and resilience is around $285 billion according to Tailwind Futures.",
+    "CDP found that cities which identified adaptation benefits ahead of time reported taking four times as many adaptation actions.",
+    "GPS produced some $1.4 trillion in US benefits between 1984 and 2017 after the civilian signal degradation was switched off in 2000, the precedent offered for an open-access risk layer.",
+    "The proposed blended model has public and philanthropic funders pay for foundational climate-risk building blocks, with commercial providers building bespoke analytics and APIs on top and returning a portion of revenues to sustain the base layer."
+   ],
+   "keywords": [
+    "climate-risk intelligence",
+    "risk-washing",
+    "open access",
+    "public good",
+    "blended finance",
+    "resilience investment",
+    "cities",
+    "adaptation gap",
+    "GPS precedent",
+    "heat vulnerability index",
+    "risk analytics market"
+   ],
+   "has_attachment": false,
+   "publisher": "The Epicenter"
+  },
+  {
+   "nnn": 976,
+   "title": "Cat Bond Issuance Can Reach $25bn in 2026, Market Size to Exceed $70bn Soon: SCOR IP",
+   "authors": "Artemis",
+   "date": "2026-11-19",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "institutions": [
+    "SCOR Investment Partners",
+    "Artemis",
+    "IBRD",
+    "Government of Mexico"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.artemis.bm/news/cat-bond-issuance-can-reach-25bn-in-2026-market-size-to-exceed-70bn-soon-scor-ip/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-issuance-can-reach-25bn-in-2026-market-size-to-exceed-70bn-soon-scor-ip",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The article reports a SCOR Investment Partners paper finding that a strong El Nino made 2026 the quietest Atlantic hurricane season since 1983, keeping insured losses benign while the East Pacific had its most active season on record. Against that backdrop SCOR IP expects primary cat bond issuance to reach a record above USD 25 billion in 2026 and the cat bond market to exceed USD 70 billion, taking the broader ILS market above USD 150 billion. It notes cat bond spreads declined in Q3 2026 and expects property catastrophe reinsurance rates to soften at the January 2027 renewals. An Artemis update records pipeline-inclusive issuance above $25.27 billion by 20 November.",
+   "insights": [
+    "The 2026 Atlantic season had ten named storms by October 30th, only one becoming a hurricane, and an ACE index of 19, the quietest since 1983, which SCOR IP attributes to an exceptionally strong El Nino.",
+    "The East Pacific had its most active season on record with eleven major hurricanes; Polo and Simon threatened Mexico's $175 million IBRD CAR Mexico 2024 (Pacific) cat bond but neither triggered a payout.",
+    "SCOR IP expects primary cat bond issuance to push full-year 2026 volumes to a record above USD 25 billion and the cat bond market to exceed USD 70 billion, with the ILS market above USD 150 billion.",
+    "Early indications for the 1.1 property catastrophe renewals point to rate reductions in the high-single-digit to low-teens range.",
+    "By the morning of November 20th, Artemis saw 2026 issuance including the pipeline above $25.27 billion across 144A and private cat bonds."
+   ],
+   "keywords": [
+    "catastrophe bond",
+    "SCOR Investment Partners",
+    "El Nino",
+    "Atlantic hurricane season",
+    "ILS market size",
+    "cat bond spreads",
+    "reinsurance renewals",
+    "industry loss warranties",
+    "parametric cat bond",
+    "issuance record"
+   ],
+   "has_attachment": false,
+   "publisher": "Artemis"
+  },
+  {
+   "nnn": 975,
+   "title": "Cat Bond Issuance Hits $20bn at Fastest Pace in 2026, Market Size Exceeds $66bn for First Time",
+   "authors": "Artemis",
+   "date": "2026-11-17",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "institutions": [
+    "Artemis",
+    "SafePoint",
+    "Nature Coast Re Ltd.",
+    "VIG Re",
+    "Charles Bridge Re 2026 DAC"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.artemis.bm/news/cat-bond-issuance-hits-20bn-at-fastest-pace-in-2026-market-size-exceeds-66bn-for-first-time/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-issuance-hits-20bn-at-fastest-pace-in-2026-market-size-exceeds-66bn-for-first-time",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The article reports that settled catastrophe bond issuance tracked by Artemis passed $20 billion in 2026 one week ahead of the 2025 pace, and that outstanding cat bond risk capital exceeded $66 billion for the first time. With a pipeline of a further $3.286 billion, projected full-year issuance stood at almost $23.66 billion, still short of the 2025 record of $25.6 billion. It records the faster pace for Rule 144A and property-only cat bonds and attributes the volume to sponsors locking in multi-year reinsurance from capital markets at attractive rates.",
+   "insights": [
+    "As of November 17th 2026, Artemis tracked over $20.37 billion of settled cat bond issuance across 144A and private deals, rising to $20.8bn by the end of the week.",
+    "The 2025 market reached $20 billion of settled issuance on November 25th, so the 2026 milestone came one week earlier; 2025 set a full-year record of $25.6 billion.",
+    "Rule 144A property-only cat bond issuance was scheduled to reach $20 billion on November 23rd, against December 16th in 2025.",
+    "Outstanding cat bond market size exceeded $66 billion for the first time ($66.4bn by end of week), $4.69 billion or almost 8% growth in 2026 so far.",
+    "The pipeline held $3.286 billion of notes due to settle in 2026, against $1.52 billion of cat bonds set to mature before year end, implying further growth in market size."
+   ],
+   "keywords": [
+    "catastrophe bond",
+    "issuance record",
+    "market size",
+    "Rule 144A",
+    "private cat bonds",
+    "pipeline",
+    "risk capital outstanding",
+    "property catastrophe",
+    "reinsurance capacity",
+    "insurance-linked securities"
+   ],
+   "has_attachment": false,
+   "publisher": "Artemis"
+  },
+  {
+   "nnn": 983,
+   "title": "The Weekly: Kansas City Came Within 4 Inches of Disaster in 1993. Its New Levees Just Finished Years Early.",
+   "authors": "The Epicenter",
+   "date": "2026-11-13",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Federal Resilience Policy & Funding",
+    "Infrastructure & Real Estate Resilience",
+    "Resilience Returns & the Economic Case",
+    "State / Local / Community Resilience Finance"
+   ],
+   "geographies": [
+    "US",
+    "Missouri",
+    "Minnesota"
+   ],
+   "institutions": [
+    "The Epicenter",
+    "The Resiliency Company",
+    "U.S. Army Corps of Engineers",
+    "Lane Construction",
+    "American Society of Civil Engineers",
+    "Kaw Valley Drainage District",
+    "Unified Government of Wyandotte County and Kansas City",
+    "Kansas",
+    "Kansas City",
+    "Missouri",
+    "National Oceanic and Atmospheric Administration",
+    "Climate Central",
+    "KCUR",
+    "U.S. Congress"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.epicenterinsights.com/the-weekly-kansas-city-came-within-4-inches-of-disaster-in-1993-its-new-levees-just-finished-years-early/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The piece explains how the Kansas Citys Levees Project, a $529 million upgrade of flood defenses along the Kansas and Missouri rivers by the U.S. Army Corps of Engineers and local partners, finished on time and under budget. It attributes the speed to full upfront federal funding through the Bipartisan Budget Act of 2018, which cut design from five years to two and the construction target to seven years. It argues that high value for money and early local engagement made the project viable, and contrasts it with the cost-shared Fargo-Moorhead diversion, where a court injunction raised costs. It notes that levees do not address rain-driven flooding, which Wyandotte County plans to tackle with a $900 million sewer and stormwater replacement.",
+   "insights": [
+    "Congress funded the whole $529 million project at once through the Bipartisan Budget Act of 2018, which made $15 billion available nationwide for flood and storm risk reduction.",
+    "With full funding, design took two years instead of five and the construction target fell to seven years, against an original estimate of about 15 years.",
+    "The upgraded levees protect more than 27,000 residents, 2,700 businesses and structures and nearly $10 billion in property and infrastructure across nearly 17 miles of levees and floodwalls.",
+    "Kansas River levees were raised 2 to 7 feet to protect against a 650-year flood (roughly a 0.15% annual chance), up from a 330-year standard.",
+    "Federal money covers only about $750 million of the $3.2 billion Fargo-Moorhead diversion, where a 2017 injunction stopped construction for more than a year and contributed to a 25% cost increase.",
+    "Wyandotte County and Kansas City, Kansas, plan to replace aging sewer and stormwater systems over 25 years for $900 million."
+   ],
+   "keywords": [
+    "levees",
+    "flood risk reduction",
+    "Kansas City",
+    "Army Corps of Engineers",
+    "Bipartisan Budget Act of 2018",
+    "upfront funding",
+    "cost-benefit",
+    "Great Flood of 1993",
+    "local sponsors",
+    "stormwater",
+    "cost sharing",
+    "infrastructure delivery"
+   ],
+   "has_attachment": false,
+   "publisher": "The Epicenter"
+  },
+  {
+   "nnn": 982,
+   "title": "Cat Bond Market Breadth Expands, Issuance Concentrates in 1% to 3% EL Range: Euler ILS Partners",
+   "authors": "Artemis",
+   "date": "2026-11-12",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "institutions": [
+    "Euler ILS Partners",
+    "Artemis"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.artemis.bm/news/cat-bond-market-breadth-expands-issuance-concentrates-in-1-to-3-el-range-euler-ils-partners/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-market-breadth-expands-issuance-concentrates-in-1-to-3-el-range-euler-ils-partners",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The article reports Euler ILS Partners' post-Q3 2026 review showing the catastrophe bond market grew 17.3% year-on-year in size while the number of outstanding deals rose 20% to 402, widening investor choice. Market metrics point to softening, with the average coupon down 9.2% to 7.14% and the average spread down 21.6% to 5.05%. Issuance has concentrated in the 1% to 3% expected loss range, raising the average expected loss of outstanding bonds by 12.5% to 2.4%. US hurricane risk still accounts for about 75% of exposure.",
+   "insights": [
+    "The cat bond market grew 17.3% year-on-year after Q3 2026 and the number of deals outstanding rose 20% to 402.",
+    "The average coupon fell 9.2% to 7.14% and the average spread fell 21.6% year-on-year to 5.05%.",
+    "The share of issuance in the 1% to 3% expected loss range rose from 37% in 2018 to 64% in 2026 YTD, and the weighted average expected loss of 2026 issuance so far was 2.67%.",
+    "The average expected loss of outstanding cat bonds rose 12.5% to 2.4%, up from 2.29% at end Q1 2026 and 2.31% at end Q2.",
+    "US hurricane risk represents about 75% of exposure, flat with Q2 and up from 74% at end Q1, with US earthquake the next-largest segment."
+   ],
+   "keywords": [
+    "catastrophe bond",
+    "expected loss",
+    "market breadth",
+    "spreads",
+    "coupon",
+    "soft market",
+    "Euler ILS Partners",
+    "US hurricane",
+    "peril composition",
+    "insurance-linked securities"
+   ],
+   "has_attachment": false,
+   "publisher": "Artemis"
+  },
+  {
+   "nnn": 980,
+   "title": "Cat Bond Market Primed for Growth as Perils, Sponsors and Capacity Expands: Man Group",
+   "authors": "Artemis (reporting an article by Andre Rzym and Tarek Abou Zeid of Man Group)",
+   "date": "2026-11-11",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "institutions": [
+    "Man Group",
+    "Artemis",
+    "Swiss Re",
+    "Pool Re",
+    "GAREAT",
+    "TRIP",
+    "IBRD",
+    "FINRA"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.artemis.bm/news/cat-bond-market-primed-for-growth-as-perils-sponsors-and-capacity-expands-man-group/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-market-primed-for-growth-as-perils-sponsors-and-capacity-expands-man-group",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The article reports a Man Group paper arguing the catastrophe bond market is well placed for further growth, provided pricing stays attractive to investors and sponsors. It notes cat bond returns have been positive almost every year since 2002, with 2022 the main exception, and that market capitalisation grew from around USD0.5 billion to USD63 billion at about 23% a year. Growth drivers include climate change, inflation and urbanisation raising insured losses, plus new perils such as cyber and terrorism. It also cautions against claims that particular perils or parametric bonds are underpriced and describes the buy-and-hold, seasonal nature of trading.",
+   "insights": [
+    "Cat bond returns have been positive almost every year since 2002; the exception was 2022, when the Swiss Re Index fell 2.15%, mainly due to Hurricane Ian.",
+    "In a portfolio of 100 equally weighted holdings a triggering event may cause only a 1-2% loss, which a net expected annual return of 8% could absorb within a few months.",
+    "Market capitalisation grew from around USD0.5 billion in 2002 to USD63 billion, about 23% a year, still far smaller than the US high-yield bond market above USD1 trillion.",
+    "Terrorism cat bonds date from 2003 (Golden Goal Finance), with Pool Re in 2019, GAREAT in 2024 and TRIP with US terrorism cover in 2026; the first cyber cat bonds came in 2023 and Man Group sees cyber possibly becoming a third peak peril.",
+    "Cat bonds commonly have terms of around three years against one year for traditional reinsurance, giving sponsors multi-year cover."
+   ],
+   "keywords": [
+    "catastrophe bond",
+    "Man Group",
+    "market growth",
+    "diversification",
+    "multi-year cover",
+    "cyber cat bond",
+    "terrorism risk",
+    "parametric trigger",
+    "pricing",
+    "secondary market",
+    "TRACE"
+   ],
+   "has_attachment": false,
+   "publisher": "Artemis"
+  },
+  {
+   "nnn": 991,
+   "title": "The Weekly: Voters Back Resilience When the Project and the Price Are Clear",
+   "authors": "The Epicenter",
+   "date": "2026-11-06",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "State / Local / Community Resilience Finance",
+    "Capital Markets / Credit / Risk Pricing",
+    "Infrastructure & Real Estate Resilience"
+   ],
+   "geographies": [
+    "US",
+    "Florida",
+    "Louisiana",
+    "Rhode Island",
+    "Texas",
+    "California",
+    "North Carolina"
+   ],
+   "institutions": [
+    "The Epicenter",
+    "The Resiliency Company",
+    "City of St. Petersburg",
+    "Climate Proof",
+    "Federal Emergency Management Agency",
+    "North Carolina Department of Environmental Quality",
+    "Pennsylvania Insurance Department"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.epicenterinsights.com/the-weekly-voters-back-resilience-when-the-project-and-the-price-are-clear/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This issue of The Weekly tracks 57 state and local ballot measures with a direct or indirect link to climate resilience on the ballot in Tuesday's elections, which also decided control of Congress; of these, 34 had passed, three had failed and 20 were still being counted. It finds that renewals of existing resilience measures and financing schemes passed with large majorities while new levies were a harder sell. It details flood and storm bonds approved in St. Petersburg, Arkansas and Rhode Island, wildfire measures in California and Colorado, and tax-base changes in Florida and North Carolina that could reduce the revenue available for future resilience spending. A short news roundup on FEMA grants, flood risk disclosure and wildfire exposure follows.",
+   "insights": [
+    "St. Petersburg, Florida voters approved a $600 million bond to harden stormwater, wastewater and drinking-water systems, repaid through a new property levy of about $96 a year per $100,000 of taxable value; the city's SPAR plan calls for $2.7 billion in capital spending between 2027 and 2050.",
+    "Arkansas Issue 4 passed with 56%, authorizing up to $500 million in state general obligation bonds for water, drainage, flood control and wetlands projects, usable to match federal State Revolving Fund money.",
+    "Rhode Island's $55 million Green Economy Bond drew 67% and will seed a Resilient Rhody Infrastructure Fund with $25 million in matching grants and low-cost loans for municipal flood, erosion and stormwater projects.",
+    "Los Angeles Measure FD, a half-cent sales levy for the fire department, passed with around 54% and would raise about $345 million a year.",
+    "Florida Amendment 3 passed with about 62%, raising the homestead exemption to $250,000 by 2028; economists estimate local governments could lose nearly $12 billion a year from 2030 without replacement revenue.",
+    "A North Carolina amendment limiting local property levy growth passed with about 60%; one estimate puts the cost of a hypothetical 2% cap at about $588 million a year for counties and $362 million for the 75 largest municipalities."
+   ],
+   "keywords": [
+    "ballot measures",
+    "resilience bonds",
+    "general obligation bonds",
+    "stormwater",
+    "flood control",
+    "wildfire prevention",
+    "property tax",
+    "homestead exemption",
+    "local government finance",
+    "St. Petersburg",
+    "Resilient Rhody",
+    "sales tax levy"
+   ],
+   "has_attachment": false,
+   "publisher": "The Epicenter"
+  },
+  {
+   "nnn": 989,
+   "title": "Cat Bond Risk Spreads Fall to Lowest Level Since 2017, as Tightening Continued in October: Plenum",
+   "authors": "Artemis",
+   "date": "2026-11-05",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "institutions": [
+    "Artemis",
+    "Plenum Investments"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.artemis.bm/news/cat-bond-risk-spreads-fall-to-lowest-level-since-2017-as-tightening-continued-in-october-plenum/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-risk-spreads-fall-to-lowest-level-since-2017-as-tightening-continued-in-october-plenum",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The article reports Plenum Investments data showing that catastrophe bond insurance risk spreads fell further in October 2026 to their lowest level since August 2017, as seasonal hurricane-season tightening continued. The overall coupon yield fell to 8.41% while the market's expected loss rose, indicating slightly more risk is being assumed. It explains that collateral yield keeps total coupons far above the 2016 soft-market lows, and that return over expected loss remains well above the level then. It expects spreads to widen again from December, with the question being how lower-priced new issuance affects market yield.",
+   "insights": [
+    "By October 30th 2026 the overall cat bond coupon yield had fallen to 8.41%, from 8.74% on September 25th.",
+    "The insurance risk spread stood at 4.33%, down roughly 13% on the same time last year and the lowest since August 2017.",
+    "Expected loss rose from 2.25% on October 31st 2025 to 2.55% on October 30th 2026.",
+    "Return over expected loss was 5.86% on October 30th, down from 6.24% on September 25th, compared with below 2% in the 2016 soft market.",
+    "Collateral yield of 4.08% plus the 4.33% risk spread gives the 8.41% total coupon; in 2016 the total yield fell to around 3.70%.",
+    "Plenum reported spreads narrowed a further 5% in October, with total returns of 8.4% in USD, 7.0% in EUR and 4.2% in CHF."
+   ],
+   "keywords": [
+    "catastrophe bonds",
+    "risk spreads",
+    "coupon yield",
+    "expected loss",
+    "insurance-linked securities",
+    "Plenum Investments",
+    "seasonality",
+    "soft market",
+    "collateral yield",
+    "reinsurance pricing"
+   ],
+   "has_attachment": false,
+   "publisher": "Artemis"
+  },
+  {
+   "nnn": 994,
+   "title": "Cat Bond Risk Spreads May Decrease 10% in 2027, but Market Healthy and Growing: Plenum",
+   "authors": "Artemis",
+   "date": "2026-10-30",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global",
+    "US",
+    "California"
+   ],
+   "institutions": [
+    "Plenum Investments AG",
+    "Artemis"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.artemis.bm/news/cat-bond-risk-spreads-may-decrease-10-in-2027-but-market-healthy-and-growing-plenum/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-risk-spreads-may-decrease-10-in-2027-but-market-healthy-and-growing-plenum",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "Executives of Plenum Investments AG, speaking in a webinar reported by Artemis, said catastrophe bond risk spreads have tightened around 15% compared with last year and may decline a further 10% in 2027, while the market remains healthy and growing. They expected the market to surpass $70 billion by the end of the quarter, with many new sponsors. Plenum described the Atlantic hurricane season as the quietest on record by hurricane counts and ACE, attributed largely to El Nino, and argued that the strong El Nino would not raise cat bond market risk because the peril regions it affects, such as California flood, are largely not covered by cat bonds. Spread changes differ by segment, with large decreases in California wildfire.",
+   "insights": [
+    "Cat bond spreads have tightened around 15% compared with last year, driven in part by a loss-free hurricane season, and Plenum expects a further decrease of around 10% in 2027.",
+    "Plenum expects the cat bond market to surpass the $70 billion mark at the end of the quarter.",
+    "Artemis is tracking only the second year ever in which cat bond issuance will exceed $20 billion.",
+    "Spreads have come down significantly in California wildfire but remain at very high levels, while some segments are seeing spreads increase.",
+    "Plenum says California flood risk is not meaningfully covered by the cat bond market, so the strong El Nino is not expected to raise cat bond market risk.",
+    "Plenum expects spreads to stay around 5% over the upcoming 12-month period and describes cat bonds as floating-rate instruments that hedge against rising interest rates."
+   ],
+   "keywords": [
+    "catastrophe bonds",
+    "risk spreads",
+    "insurance-linked securities",
+    "Plenum Investments",
+    "softening market",
+    "El Nino",
+    "Atlantic hurricane season",
+    "California wildfire",
+    "new sponsors",
+    "market size",
+    "floating rate"
+   ],
+   "has_attachment": false,
+   "publisher": "Artemis"
+  },
+  {
+   "nnn": 990,
+   "title": "Experts Say Climate Change Is Impacting Home Insurance: Do Homeowners See It?",
+   "authors": "United Policyholders",
+   "date": "2026-10-28",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer"
+   ],
+   "geographies": [
+    "US"
+   ],
+   "institutions": [
+    "United Policyholders",
+    "Insurance.com",
+    "Congressional Budget Office",
+    "U.S. Department of the Treasury Federal Insurance Office",
+    "Personal Insurance Federation of California"
+   ],
+   "permissions": "Open Access",
+   "url": "https://uphelp.org/experts-say-climate-change-is-impacting-home-insurance-do-homeowners-see-it/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The article reports a 2026 Insurance.com survey showing that most US homeowners either do not link climate change to rising homeowners insurance rates or are unsure of the link. It contrasts that perception with a 2024 Congressional Budget Office report and a 2025 Federal Insurance Office report, both finding that climate-related costs are pushing premiums up. It finds that most homeowners have not raised their coverage to keep up with rebuilding costs, and that insurers are shifting costs to policyholders through weather-specific deductibles. It explains that catastrophe models, claims history and reinsurance costs drive premiums in ways policyholders rarely see.",
+   "insights": [
+    "43% of surveyed homeowners believe climate change is impacting the home insurance market, 32% say it is not, and 25% are unsure.",
+    "Of homeowners who saw a rate increase in the past year, 41% attribute it to climate change.",
+    "69% of homeowners have made no change to their coverage; 9% have increased coverage levels and 11% have added flood or windstorm coverage.",
+    "23% of respondents say weather-related risk has made it harder to get appropriate coverage, while 49% say it has not.",
+    "Insurers are passing costs to homeowners through weather-specific deductibles, commonly for hail and windstorms, as noted by United Policyholders.",
+    "Rex Frazier of the Personal Insurance Federation of California says homeowners tend to buy only the coverage their mortgage requires because of rising costs."
+   ],
+   "keywords": [
+    "homeowners insurance",
+    "climate change",
+    "consumer survey",
+    "premium increases",
+    "underinsurance",
+    "rebuilding costs",
+    "weather deductibles",
+    "catastrophe models",
+    "reinsurance costs",
+    "Federal Insurance Office"
+   ],
+   "has_attachment": false,
+   "publisher": "United Policyholders"
+  },
+  {
+   "nnn": 993,
+   "title": "The Weekly: Hurricane Isaias Is a Test of the Gulf Coast's Bet on Hardened Homes",
+   "authors": "The Epicenter",
+   "date": "2026-10-16",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Infrastructure & Real Estate Resilience",
+    "Insurance / Risk Transfer",
+    "State / Local / Community Resilience Finance"
+   ],
+   "geographies": [
+    "US",
+    "Florida",
+    "Alabama",
+    "California"
+   ],
+   "institutions": [
+    "The Epicenter",
+    "The Resiliency Company",
+    "Cotality",
+    "Swiss Re",
+    "My Safe Florida Home",
+    "Strengthen Alabama Homes",
+    "Insurance Institute for Business & Home Safety",
+    "Alabama Department of Insurance",
+    "City of Gulf Breeze"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.epicenterinsights.com/the-weekly-hurricane-isaias-is-a-test-of-the-gulf-coasts-bet-on-hardened-homes/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This issue of The Weekly uses Hurricane Isaias, a Category 2 storm that made landfall on the Florida Panhandle on October 9, as a test of Gulf Coast investment in hardened homes and infrastructure. It sets out how coastal population and property value growth have driven hurricane costs, using reconstruction cost value figures for the storm's warning area and the nation. It describes Florida's My Safe Florida Home grants, Alabama's Strengthen Alabama Homes grants and FORTIFIED premium discounts, and a utility undergrounding project in Gulf Breeze, and says claims data will show whether retrofit programmes can scale fast enough. A short roundup covers the LA fires review, federal resilience retreat, disclosure versus preparedness, and California FAIR Plan growth.",
+   "insights": [
+    "Cotality estimated post-landfall insured wind and storm surge losses from Isaias at $2 billion to $3 billion.",
+    "Between 1970 and 2020 the population of US coastal counties grew by 40 million people, about 46%.",
+    "Before landfall, 777,000 homes across eight counties under a hurricane warning faced moderate or greater wind risk, with a combined projected reconstruction cost of $241.6 billion.",
+    "Florida's My Safe Florida Home programme offers up to $10,000 per household and has provided more than 41,000 grants totaling almost $400 million.",
+    "Most Alabama carriers offer wind premium discounts of up to 55% for FORTIFIED homes, and an Alabama Department of Insurance analysis found 55% to 74% lower loss frequency for FORTIFIED construction during Hurricane Sally.",
+    "Gulf Breeze, Florida finished a $7.2 million utility undergrounding project, removing 70 utility poles and nearly two miles of overhead wire."
+   ],
+   "keywords": [
+    "Hurricane Isaias",
+    "home hardening",
+    "FORTIFIED standard",
+    "My Safe Florida Home",
+    "Strengthen Alabama Homes",
+    "reconstruction cost value",
+    "coastal exposure",
+    "insured losses",
+    "premium discounts",
+    "utility undergrounding",
+    "Gulf Coast"
+   ],
+   "has_attachment": false,
+   "publisher": "The Epicenter"
+  },
+  {
+   "nnn": 985,
+   "title": "California Orders Lenders to Report on Handling of Insurance Payouts to LA Fire Survivors",
+   "authors": "United Policyholders",
+   "date": "2026-10-15",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Policy / Regulation / Supervision",
+    "State / Local / Community Resilience Finance"
+   ],
+   "geographies": [
+    "US",
+    "California"
+   ],
+   "institutions": [
+    "United Policyholders",
+    "California Business and Consumer Services Agency",
+    "California Department of Financial Protection and Innovation",
+    "California Mortgage Bankers Association",
+    "Office of the Governor of California",
+    "Pacific Gas & Electric",
+    "Every Fire Survivor's Network"
+   ],
+   "permissions": "Open Access",
+   "url": "https://uphelp.org/california-orders-lenders-to-report-on-handling-of-insurance-payouts-to-la-fire-survivors/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The article reports that California's Business and Consumer Services Agency and Department of Financial Protection and Innovation ordered mortgage lenders, including banks and credit unions, to report how they have handled insurance payouts to survivors of the 2025 Los Angeles-area fires. The aim is to speed release of insurance proceeds that lenders hold before passing them to homeowners, after more than 160 complaints about delays. It places the order in a sequence of state actions, including a July directive to collect data on slow lenders and a law requiring interest on held payouts. Survivor advocates describe how staged releases and disputes with contractors delay rebuilding.",
+   "insights": [
+    "DFPI has received more than 160 complaints about payment delays or other issues since January 2025, and lenders have two weeks to submit their reports.",
+    "The Palisades and Eaton fires destroyed more than 16,000 homes and other structures, and very few have been rebuilt.",
+    "In July Gov. Newsom ordered the state to collect data on lenders that take longer than 10 days to distribute insurance proceeds and fail to develop a plan to speed payments.",
+    "A law signed the previous year requires banks and credit unions to pay homeowners interest on insurance payments they hold.",
+    "Lenders release insurance payouts in batches at stages of rebuilding, and disagreements with contractors over completed work have delayed payments."
+   ],
+   "keywords": [
+    "insurance proceeds",
+    "mortgage lenders",
+    "wildfire recovery",
+    "Los Angeles fires",
+    "DFPI",
+    "consumer protection",
+    "Eaton Fire",
+    "Palisades Fire",
+    "payout delays",
+    "rebuilding",
+    "California regulation"
+   ],
+   "has_attachment": false,
+   "publisher": "United Policyholders"
+  },
+  {
+   "nnn": 981,
+   "title": "California Mandates Bigger Rebuild Cushions as Voters Demand the Right to Sue Insurers",
+   "authors": "United Policyholders (no author named)",
+   "date": "2026-10-08",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Policy / Regulation / Supervision"
+   ],
+   "geographies": [
+    "US",
+    "California"
+   ],
+   "institutions": [
+    "United Policyholders",
+    "California Department of Insurance",
+    "California Western School of Law",
+    "Data for Progress",
+    "Insurance Fairness Project",
+    "Pacific Research Institute",
+    "Verisk",
+    "CoreLogic",
+    "Hub International"
+   ],
+   "permissions": "Open Access",
+   "url": "https://uphelp.org/california-mandates-bigger-rebuild-cushions-as-voters-demand-the-right-to-sue-insurers/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The article explains California's SB 876, signed by Governor Newsom on Sept. 27, which requires home insurers to offer extended replacement cost coverage of at least 50% above the dwelling limit and to give updated replacement cost estimates at new business and renewal, alongside claims-handling reforms. Using Kenneth Klein's analysis of Department of Insurance claims data, it argues the offer alone may not close underinsurance because insurers' rebuild estimates are the main driver of shortfalls. It sets out alternatives lawmakers passed over, reports a national poll showing strong voter support for a right to sue insurers, and draws implications for agents and brokers.",
+   "insights": [
+    "Klein's analysis of 74,070 fire claims on owner-occupied California homes from 2018 to 2023 found 71.3% of destroyed homes underinsured, by about 19% on average.",
+    "Point-of-sale reconstruction estimates came in below the final incurred loss in 75% to 95% of cases, with an average miss of more than 30%, so a 50% cushion on a 30% low estimate covers only about 105% of rebuilding cost.",
+    "A United Policyholders survey of 675 households found only 7% of total-loss respondents had enough insurance to rebuild; shortfalls averaged 36% in the Eaton Fire and 46% in the Palisades Fire.",
+    "SB 876 takes effect Jan. 1, 2027, doubles fair-claims penalties during a declared emergency, and requires disaster recovery plans and status reports within 15 days of an adjuster change.",
+    "A Data for Progress poll of 1,444 likely voters found 84% support for letting individuals sue insurers that deny, delay or underpay home insurance claims, and 82% for those that cancel coverage or raise prices without warning."
+   ],
+   "keywords": [
+    "underinsurance",
+    "extended replacement cost",
+    "SB 876",
+    "California",
+    "wildfire",
+    "homeowners insurance",
+    "claims handling",
+    "right to sue",
+    "rebuild estimates",
+    "insurance regulation",
+    "Palisades Fire",
+    "Eaton Fire"
+   ],
+   "has_attachment": false,
+   "publisher": "United Policyholders"
+  },
   {
    "nnn": 953,
    "title": "Wave Extremes Diverge From Mean Conditions Under Climate Change",
@@ -7911,6 +9112,59 @@
    ],
    "has_attachment": true,
    "publisher": null
+  },
+  {
+   "nnn": 987,
+   "title": "Cities Face $1 Trillion in Deferred Infrastructure Costs. Building Resilience Requires Pricing That Exposure.",
+   "authors": "The Epicenter",
+   "date": "2026-10-01",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Capital Markets / Credit / Risk Pricing",
+    "Infrastructure & Real Estate Resilience",
+    "State / Local / Community Resilience Finance",
+    "Climate Risk Data / Models / Analytics"
+   ],
+   "geographies": [
+    "US",
+    "Florida"
+   ],
+   "institutions": [
+    "The Epicenter",
+    "The Resiliency Company",
+    "Merritt Research Services",
+    "Government Finance Officers Association"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.epicenterinsights.com/cities-face-1-trillion-in-deferred-infrastructure-costs-building-resilience-requires-pricing-that-exposure/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The article reports Richard Ciccarone's analysis that US cities may carry more than $1 trillion in infrastructure liabilities from deferred maintenance that are invisible to the municipal market and absent from credit metrics. Built from audited statements of nearly 2,000 cities, his Infrastructure Capital Asset burden metric shows the burden is heaviest in older or shrinking communities, and the article argues climate risk amplifies it. It cites Jacksonville, which invested after hurricanes Matthew and Irma, as the best-positioned large city. It describes the GFOA RiskReserves Tool, piloted with The Resiliency Company, which sizes local government reserve funds against modelled disaster, recession and FEMA reimbursement exposure.",
+   "insights": [
+    "US cities may carry more than $1 trillion in infrastructure liabilities not reflected in the credit metrics used by rating agencies and investors.",
+    "The Infrastructure Capital Asset burden metric was built from audited financial statements of nearly 2,000 US cities and excludes water, sewer and electric utilities.",
+    "Deferred infrastructure maintenance carries no legal funding requirement, so it accumulates without affecting credit ratings, unlike debt service or pensions.",
+    "Jacksonville has the lowest ICA burden among large cities, helped by repairs after Hurricanes Matthew (2016) and Irma (2017) and a $1.2 billion five-year capital improvement plan.",
+    "GFOA spent over a decade developing RiskReserve and partnered with The Resiliency Company on a tool that sizes reserves against disaster, recession, tax base and FEMA Public Assistance uncertainty, with a national platform targeted for the fourth quarter of 2026."
+   ],
+   "keywords": [
+    "deferred maintenance",
+    "infrastructure liabilities",
+    "municipal credit",
+    "ICA burden",
+    "Richard Ciccarone",
+    "rating agencies",
+    "reserve funds",
+    "RiskReserves",
+    "GFOA",
+    "Jacksonville",
+    "FEMA Public Assistance",
+    "catastrophe modelling"
+   ],
+   "has_attachment": false,
+   "publisher": "The Epicenter"
   },
   {
    "nnn": 898,
@@ -8116,6 +9370,72 @@
    ],
    "has_attachment": false,
    "publisher": "The Epicenter"
+  },
+  {
+   "nnn": 984,
+   "title": "Here’s Where Thousands of Homeowners Face Higher Insurance Bills After FEMA Updated Its Flood Maps",
+   "authors": "Aarthi Swaminathan",
+   "date": "2026-09-24",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Climate Risk Data / Models / Analytics",
+    "Capital Markets / Credit / Risk Pricing",
+    "Federal Resilience Policy & Funding"
+   ],
+   "geographies": [
+    "US",
+    "Florida",
+    "North Carolina",
+    "New York",
+    "Massachusetts"
+   ],
+   "institutions": [
+    "MarketWatch",
+    "Dow Jones & Co.",
+    "United Policyholders",
+    "Federal Emergency Management Agency",
+    "Cotality",
+    "Intercontinental Exchange",
+    "Insurify",
+    "MSCI",
+    "Federal Reserve Bank of Dallas",
+    "First Street Foundation",
+    "Federal Housing Administration",
+    "Keller Williams Gulf Coast",
+    "Compass"
+   ],
+   "permissions": "Open Access",
+   "url": "https://uphelp.org/heres-where-thousands-of-homeowners-face-higher-insurance-bills-after-fema-updated-its-flood-maps/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The article reports that FEMA's June flood map update, its biggest in five years, newly placed thousands of homes in high-risk Special Flood Hazard Areas, triggering flood insurance requirements for owners with federally backed mortgages. Using Cotality's analysis, it names the ten communities with the most newly mapped properties, led by Escambia County, Florida, and Pender County, North Carolina. It sets the change against rising insurance costs and a Dallas Fed projection that premium increases could push hundreds of thousands of additional mortgages a year into delinquency, with FHA borrowers most exposed. It also reports experts' view that FEMA maps remain backward-looking and leave much flood risk outside mapped zones.",
+   "insights": [
+    "About 2,300 properties in Escambia County and 678 in Pender County were newly mapped into a high-risk FEMA flood zone, according to Cotality.",
+    "In 2025 the average yearly cost of flood insurance was $957, ranging from $1,800 in West Virginia to $430 in Alaska, according to Insurify.",
+    "A structure in the high-risk SFHA has a 26% chance of flood damage over a 30-year mortgage, with a 1% annual flood probability.",
+    "Dallas Fed researchers project that continued premium increases could add 203,000 mortgages per year falling into delinquency between 2025 and 2055, based on First Street premium projections.",
+    "Home-insurance premiums account for about a tenth of a typical homeowner's monthly housing payment, according to ICE.",
+    "An MSCI researcher says that in some parts of the country an officially labelled 100-year rainfall event now happens every 30 years."
+   ],
+   "keywords": [
+    "FEMA flood maps",
+    "Special Flood Hazard Area",
+    "flood insurance",
+    "mandatory purchase",
+    "mortgage delinquency",
+    "FHA borrowers",
+    "Cotality",
+    "Escambia County",
+    "insurance affordability",
+    "force-placed insurance",
+    "rainfall intensity",
+    "Dallas Fed"
+   ],
+   "has_attachment": false,
+   "publisher": "United Policyholders"
   },
   {
    "nnn": 794,
@@ -8338,6 +9658,59 @@
    ],
    "has_attachment": true,
    "publisher": "Milken Institute"
+  },
+  {
+   "nnn": 988,
+   "title": "Why a CRD Is More Than a TIF – EIFD Sets the Floor, CRD Raises the Ceiling",
+   "authors": "Alexis M. Pelosi",
+   "date": "2026-09-01",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "State / Local / Community Resilience Finance",
+    "Policy / Regulation / Supervision",
+    "Capital Markets / Credit / Risk Pricing",
+    "Infrastructure & Real Estate Resilience"
+   ],
+   "geographies": [
+    "US",
+    "California"
+   ],
+   "institutions": [
+    "California Forward (CA FWD)",
+    "Resilient Cities Catalyst",
+    "California Legislature"
+   ],
+   "permissions": "Open Access",
+   "url": "https://cafwd.org/news/why-a-crd-is-more-than-a-tif-eifd-sets-the-floor-crd-raises-the-ceiling/?utm_source=rss&utm_medium=rss&utm_campaign=why-a-crd-is-more-than-a-tif-eifd-sets-the-floor-crd-raises-the-ceiling",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The post explains how California's Climate Resilience Districts differ from Enhanced Infrastructure Financing Districts, the tax increment financing framework on which they are built. It sets out that an EIFD can only capture property tax growth above a baseline to build infrastructure, while SB 852 gave CRDs special taxes, benefit assessments, property-related fees, non-TIF revenue and general obligation bonds, dedicated revenue and joint powers agreements. It identifies the authority to fund ongoing operations and maintenance as the most important addition, suited to recurring work such as prescribed burning. It also describes the guardrails, such as voter approval thresholds, that limit CRD tax authority.",
+   "insights": [
+    "An EIFD captures growth in property tax revenue above a baseline and can borrow against it, but cannot levy special taxes or property-related fees, issue general obligation or revenue bonds, or fund ongoing operations and maintenance.",
+    "SB 852 created CRDs in 2022, and the Senate Floor Analysis of 8/15/2022 described giving them every tool in the toolbox.",
+    "A CRD can levy a special tax, a benefit assessment or property-related fees (62307(a)), issue non-TIF revenue and general obligation bonds (62307(d)-(e)), receive dedicated revenue (62307(f)) and enter joint powers agreements (62307(k)).",
+    "The authority to fund operations and maintenance lets CRDs hire staff and sustain recurring interventions such as prescribed burning and vegetation management.",
+    "CRD tax authority remains bound by tax adoption rules, including two-thirds voter approval where the constitution requires it.",
+    "California Forward and Resilient Cities Catalyst run the Resilience District Incubator to help pilot communities assess whether a CRD fits."
+   ],
+   "keywords": [
+    "Climate Resilience District",
+    "EIFD",
+    "tax increment financing",
+    "SB 852",
+    "special tax",
+    "benefit assessment",
+    "general obligation bonds",
+    "revenue bonds",
+    "operations and maintenance",
+    "joint powers agreement",
+    "Resilience District Incubator",
+    "California"
+   ],
+   "has_attachment": false,
+   "publisher": "California Forward"
   },
   {
    "nnn": 960,
@@ -9051,6 +10424,60 @@
    ],
    "has_attachment": false,
    "publisher": "LinkedIn"
+  },
+  {
+   "nnn": 986,
+   "title": "The Other Half of California’s Wildfire Debate",
+   "authors": "Nuin-Tara Key",
+   "date": "2026-08-07",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "State / Local / Community Resilience Finance",
+    "Policy / Regulation / Supervision",
+    "Insurance / Risk Transfer",
+    "Adaptation Finance Flows & Capital Mobilization"
+   ],
+   "geographies": [
+    "US",
+    "California"
+   ],
+   "institutions": [
+    "California Forward (CA FWD)",
+    "California Legislature",
+    "California Earthquake Authority",
+    "Pacific Forest Trust",
+    "Legislative Analyst's Office"
+   ],
+   "permissions": "Open Access",
+   "url": "https://cafwd.org/news/the-other-half-of-californias-wildfire-debate/?utm_source=rss&utm_medium=rss&utm_campaign=the-other-half-of-californias-wildfire-debate",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The commentary argues that California's legislative debate over who pays for wildfire costs among utilities, ratepayers, survivors and insurance customers is only half of the question, and that sustained investment in risk reduction is the only way to bring costs down. It recounts how SB 254 restructured the state wildfire fund and required a California Earthquake Authority report on sharing disaster costs, and notes that the January 2025 Los Angeles fires came close to draining the fund. It documents a sharp fall in state wildfire mitigation funding, with prevention moved to the lowest cap-and-invest priority tier and Prop 4 bond money expected to run out. It calls for a durable cost and risk sharing framework built on risk reduction.",
+   "insights": [
+    "SB 254 restructured California's wildfire fund, adding up to $18 billion split between ratepayers and utility shareholders.",
+    "Since 2019 the state has invested an average of $590 million a year in wildfire mitigation, but this year could see the lowest level in a decade.",
+    "Current projections show roughly $38 million available for wildfire and forest programs next year, down from previous allocations of $200 million a year.",
+    "Prop 4 bond funding that has filled the gap is expected to run out by 2028-29.",
+    "The wildfire fund, built in 2019 to cover utility wildfire liability, came close to being drained by the January 2025 Los Angeles fires.",
+    "Wildfire prevention was moved to the lowest priority tier within cap-and-invest last year."
+   ],
+   "keywords": [
+    "wildfire fund",
+    "SB 254",
+    "cost allocation",
+    "utility liability",
+    "ratepayers",
+    "risk reduction",
+    "wildfire mitigation funding",
+    "cap-and-invest",
+    "Prop 4",
+    "California Earthquake Authority",
+    "insurance affordability"
+   ],
+   "has_attachment": false,
+   "publisher": "California Forward"
   },
   {
    "nnn": 932,
@@ -10301,6 +11728,54 @@
    "publisher": "The Epicenter"
   },
   {
+   "nnn": 996,
+   "title": "Catastrophe Bond Market Records That Were Set in Q2 2026",
+   "authors": "Artemis",
+   "date": "2026-07-01",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global",
+    "US",
+    "Florida"
+   ],
+   "institutions": [
+    "Artemis"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.artemis.bm/news/catastrophe-bond-market-records-that-were-set-in-q2-2026/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "Artemis reports that the second quarter of 2026 was the busiest and biggest single quarter in catastrophe bond market history, with records set for issuance, market size, monthly issuance, first-time sponsors and deal count. It attributes the activity to sponsors closing a large pipeline before the mid-year reinsurance renewals, with a meaningful US and Florida focus and many repeat sponsors expanding their use of cat bonds. Issuance outpaced a significant maturity wall, growing the outstanding market to a record, and participants expect further growth in the second half of 2026.",
+   "insights": [
+    "Rule 144A cat bond issuance reached just over $11.3 billion in Q2 2026, all property cat bonds, beating the previous record of just over $10.45 billion.",
+    "Including private deals, the outstanding cat bond market ended Q2 2026 at a record size of almost $65.6 billion despite a significant maturity wall.",
+    "May 2026 saw $6.93 billion of cat bond issuance, the biggest single month ever, about $1 billion above the May 2025 record of almost $5.93 billion.",
+    "Nine first-time sponsors issued debut cat bonds in Q2 2026, beating the previous record of 8 set in Q2 2025 and Q2 2007.",
+    "Artemis tracked 48 transactions in Q2 2026 against the previous record of 38 in Q2 2025, and May 2026 saw 20 new cat bonds settle against the prior record of 19."
+   ],
+   "keywords": [
+    "catastrophe bonds",
+    "Q2 2026",
+    "issuance records",
+    "Rule 144A",
+    "market size",
+    "maturity wall",
+    "first-time sponsors",
+    "mid-year renewals",
+    "reinsurance",
+    "insurance-linked securities",
+    "Florida"
+   ],
+   "has_attachment": false,
+   "publisher": "Artemis"
+  },
+  {
    "nnn": 942,
    "title": "Premium Discounts for Hurricane Loss Mitigation: A Guide for Consumers",
    "authors": "Florida Department of Financial Services",
@@ -10906,6 +12381,56 @@
    ],
    "has_attachment": false,
    "publisher": "The Epicenter"
+  },
+  {
+   "nnn": 992,
+   "title": "Smaller Citizens Secures Coverage for 2026 Hurricane Season",
+   "authors": "Citizens Property Insurance Corporation",
+   "date": "2026-06-23",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "US",
+    "Florida"
+   ],
+   "institutions": [
+    "Citizens Property Insurance Corporation",
+    "Florida Hurricane Catastrophe Fund",
+    "Florida Legislature"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.citizensfla.com/-/20260623-smaller-citizens-secures-coverage-for-2026-hurricane-season",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "Citizens Property Insurance Corporation, Florida's state-created insurer of last resort, secured $2.82 billion in reinsurance for the 2026 hurricane season, enough to pay claims after a 1-in-360-year hurricane without levying assessments on Florida insurance consumers. The release attributes the smaller programme and historically low probable maximum loss to legislative reforms, reduced litigation and a resurgent private market that cut Citizens' policy count. It sets out the layers of claims-paying capacity and notes that reinsurance rates fell nearly 30% over the past year amid ample capacity in both the catastrophe bond and traditional reinsurance markets.",
+   "insights": [
+    "The 2026 package of $2.82 billion lets Citizens pay claims after a 1-in-360-year hurricane without assessments on Florida insurance consumers.",
+    "The Board authorized up to $280 million for 2026 reinsurance; Citizens spent $276 million.",
+    "The package combines $1.29 billion in new coverage with $1.53 billion in existing coverage, plus a $5.34 billion surplus and $1.44 billion from the Florida Hurricane Catastrophe Fund, for at least $9.6 billion in claims-paying ability.",
+    "Citizens' policy count fell from 1.4 million in late 2023 to approximately 274,000, about 2% of the Florida residential property insurance market, as 20 new companies entered the state since 2022.",
+    "Reinsurance rates dropped nearly 30% over the past year.",
+    "The programme protects 77% of Citizens' surplus after a 1-in-100-year storm; Hurricane Andrew was about a 1-in-43-year event and Hurricane Ian about 1-in-20 to 1-in-25-year."
+   ],
+   "keywords": [
+    "Citizens Property Insurance",
+    "reinsurance",
+    "hurricane season",
+    "claims-paying capacity",
+    "assessments",
+    "Florida Hurricane Catastrophe Fund",
+    "probable maximum loss",
+    "catastrophe bonds",
+    "insurer of last resort",
+    "depopulation",
+    "Florida insurance reform"
+   ],
+   "has_attachment": false,
+   "publisher": "Citizens Property Insurance Corporation"
   },
   {
    "nnn": 343,
@@ -14241,6 +15766,58 @@
    ],
    "has_attachment": true,
    "publisher": "Trilliant Health"
+  },
+  {
+   "nnn": 1002,
+   "title": "Climate Resilience Isn't Just Good PR, It's Basic Economics",
+   "authors": "RealClearMarkets",
+   "date": "2026-04-18",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "State / Local / Community Resilience Finance",
+    "Federal Resilience Policy & Funding",
+    "Capital Markets / Credit / Risk Pricing",
+    "Infrastructure & Real Estate Resilience",
+    "Resilience Returns & the Economic Case"
+   ],
+   "geographies": [
+    "US",
+    "New Jersey"
+   ],
+   "institutions": [
+    "RealClearMarkets",
+    "City of Hoboken",
+    "S&P Global",
+    "Rebuild by Design"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.realclearmarkets.com/articles/2026/04/18/climate_resilience_isnt_just_good_pr_its_basic_economics_1177221.html",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "Written by a former two-term mayor of Hoboken, this opinion piece argues that climate resilience is a matter of economics rather than branding, and welcomes the federal decision to reopen funding for the Building Resilient Infrastructure and Communities (BRIC) program. It uses Hoboken's ResilienCity Park, other resiliency parks and Rebuild by Design to show how stormwater infrastructure reduced flooding, shortened recovery and protected property values and the tax base. It links these investments to credit quality, noting that S&P Global Ratings repeatedly affirmed Hoboken's AA+ rating in part on its resilience investments, and says federal grants must be combined with municipal bonds and local financing.",
+   "insights": [
+    "Hoboken's ResilienCity Park, built on a former chemical plant site, combines public space with underground detention and can hold roughly two million gallons of stormwater.",
+    "S&P Global Ratings repeatedly affirmed Hoboken's AA+ credit rating, citing its tax base, fiscal management and resilience investments as part of its approach to long-term environmental risk.",
+    "The author argues stronger credit lowers borrowing costs, so resilience planning can improve a city's financial position and not only its flood defenses.",
+    "Programs like BRIC let local governments act before disaster, since recovery is almost always more expensive than preparation.",
+    "Federal funding is only part of the answer; cities still need municipal bonds and other financing strategies to pay for major adaptation projects over time."
+   ],
+   "keywords": [
+    "BRIC",
+    "Hoboken",
+    "stormwater infrastructure",
+    "municipal credit rating",
+    "flood resilience",
+    "municipal bonds",
+    "tax base",
+    "resiliency parks",
+    "Rebuild by Design",
+    "local resilience finance"
+   ],
+   "has_attachment": false,
+   "publisher": null
   },
   {
    "nnn": 957,
@@ -20914,6 +22491,57 @@
    ],
    "has_attachment": true,
    "publisher": "Climate Policy Initiative"
+  },
+  {
+   "nnn": 1000,
+   "title": "Climate Adaptation Can't Wait: Making Resilience Visible, Valuable, and Investable",
+   "authors": "Environmental Defense Fund",
+   "date": "2025-12-17",
+   "year": 2025,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Adaptation Finance Flows & Capital Mobilization",
+    "Resilience Returns & the Economic Case",
+    "Climate Risk Data / Models / Analytics"
+   ],
+   "geographies": [
+    "Global",
+    "US",
+    "Florida",
+    "Alabama",
+    "Puerto Rico"
+   ],
+   "institutions": [
+    "Environmental Defense Fund"
+   ],
+   "permissions": "Open Access",
+   "url": "https://blogs.edf.org/climate411/2025/12/17/climate-adaptation-cant-wait-making-resilience-visible-valuable-and-investable/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This Environmental Defense Fund blog post argues that adaptation lags because of market failure: it has relied almost entirely on public funding, and markets do not price climate risk or reward resilience. It proposes applying the clean energy market-building playbook to adaptation through incentives, demand aggregation, standards and awareness, citing resilience bonds in Miami, Puerto Rico community solar mandates, the FORTIFIED Home program and state retrofit incentives. It concludes that building an adaptation market starts with high-precision, location-specific climate risk data paired with economic modelling of benefits and costs.",
+   "insights": [
+    "At COP30 countries agreed within 10 years to triple support to developing nations for their adaptation priorities.",
+    "The post states that every dollar spent on resilience yields ten times the return in avoided losses and economic benefits, and that adaptation investments can yield up to $10 for every $1 invested.",
+    "It identifies market failure as a core barrier: adaptation has relied almost entirely on public funding, and markets do not adequately price climate risk or value resilience.",
+    "Resilience bonds in cities like Miami are cited as linking infrastructure upgrades to reduced insurance premiums, offsetting part of the cost of flood protection.",
+    "States including Alabama, South Carolina and Florida offer homeowners incentives, grants and credits for retrofits meeting FORTIFIED Home standards.",
+    "EDF's dairy entrepreneur program in India, launched in 2024, has trained 120 rural entrepreneurs, with 130 more planned."
+   ],
+   "keywords": [
+    "adaptation finance",
+    "market failure",
+    "resilience bonds",
+    "FORTIFIED Home",
+    "demand aggregation",
+    "climate risk data",
+    "return on investment",
+    "COP30",
+    "private capital",
+    "adaptation market"
+   ],
+   "has_attachment": false,
+   "publisher": "Environmental Defense Fund"
   },
   {
    "nnn": 675,
@@ -27922,6 +29550,69 @@
    "publisher": "Springer"
   },
   {
+   "nnn": 998,
+   "title": "1H 2025 Global Catastrophe Recap",
+   "authors": "Aon",
+   "date": "2025-07-01",
+   "year": 2025,
+   "resource_type": "Report",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Climate Risk Data / Models / Analytics"
+   ],
+   "geographies": [
+    "Global",
+    "US",
+    "California",
+    "Missouri",
+    "Europe",
+    "Oceania",
+    "Asia"
+   ],
+   "institutions": [
+    "Aon",
+    "Insurance Institute for Business & Home Safety (IBHS)",
+    "Missouri Department of Commerce and Insurance",
+    "Storm Prediction Center",
+    "Swiss Insurance Association",
+    "Glacier Monitoring in Switzerland (GLAMOS)",
+    "Insurance Council of Australia",
+    "Australian Reinsurance Pool Corporation",
+    "Colorado State University",
+    "National Hurricane Center"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.aon.com/getmedia/01e165ae-1788-4997-a51b-9225bce850dd/1H-2025-Global-Catastrophe-Recap.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "Aon's half-year catastrophe review estimates global economic losses from natural disasters in the first half of 2025 at at least $162 billion and insured losses at at least $100 billion, the second-highest first-half insured total on record after 2011. More than 90 percent of global insured losses occurred in the United States, driven by the Palisades and Eaton wildfires and severe convective storm outbreaks, which pushed the global protection gap to a provisional 38 percent, the lowest first-half value on record. The report profiles record US tornado activity and uninsurance in St. Louis, the Blatten glacier collapse in Switzerland, an active Australian cyclone season and its reinsurance pool, and a quiet Atlantic but busy eastern Pacific hurricane season.",
+   "insights": [
+    "Global insured losses in 1H 2025 reached at least $100 billion against a 21st-century 1H average of $41 billion, while economic losses of at least $162 billion compare with a 1H average of $141 billion.",
+    "The global insurance protection gap was provisionally 38 percent, against a 21st-century average of 69 percent; in Myanmar insurers covered less than $100 million of $12 billion in economic damage.",
+    "The Palisades Fire ($32.0 billion economic, $23.0 billion insured) and Eaton Fire ($25.0 billion economic, $17.5 billion insured) were the costliest events of the half and the costliest wildfires on record globally.",
+    "An IBHS study found asphalt shingle roofs, which cover 75 percent of US single-family homes, can suffer wind damage 8 to 10 years after installation, with a 100 percent damage probability for a 10-year-old roof in winds over 100 mph.",
+    "Swiss insurers estimate the Blatten glacier collapse at CHF 320 million, and Switzerland's natural hazard insurance coverage exceeds 90 percent; all 300 residents were evacuated nine days before the collapse.",
+    "Cyclone Alfred caused about $900 million (AUD1.4 billion) in insured losses, and Australian rebuilding costs have risen 20 to 30 percent since 2022; the ARPC Cyclone Reinsurance Pool aims to lower reinsurance costs in northern Australia."
+   ],
+   "keywords": [
+    "catastrophe losses",
+    "insured losses",
+    "protection gap",
+    "severe convective storms",
+    "wildfire",
+    "tornadoes",
+    "uninsurance",
+    "reinsurance pool",
+    "glacier collapse",
+    "tropical cyclones",
+    "roof resilience",
+    "Aon"
+   ],
+   "has_attachment": true,
+   "publisher": null
+  },
+  {
    "nnn": 955,
    "title": "Assessing the Economic Benefits of Space Weather Mitigation Investment Decisions: Evidence From Aotearoa New Zealand",
    "authors": "Edward J. Oughton; Andrew Renton; Daniel H. Mac Marnus; Dennies Bor; Craig J. Rodger",
@@ -28478,6 +30169,64 @@
    ],
    "has_attachment": true,
    "publisher": "World Resources Institute"
+  },
+  {
+   "nnn": 999,
+   "title": "Climanomics Methodology",
+   "authors": "S&P Global Sustainable1",
+   "date": "2025-06-01",
+   "year": 2025,
+   "resource_type": "Report",
+   "themes": [
+    "Climate Risk Data / Models / Analytics",
+    "Disclosure / Metrics / Taxonomies",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "institutions": [
+    "S&P Global Sustainable1",
+    "S&P Global",
+    "Task Force on Climate-related Financial Disclosures (TCFD)",
+    "NASA Earth Exchange",
+    "World Resources Institute",
+    "Spanish National Research Council (CSIC)",
+    "Copernicus Climate Data Store",
+    "World Climate Research Programme",
+    "Intergovernmental Panel on Climate Change",
+    "ECMWF"
+   ],
+   "permissions": "Paywall / Proprietary",
+   "url": "https://portal.s1.spglobal.com/survey/documents/SPG_S1_Climanomics_Methodology.pdf",
+   "access": "paywall",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This document sets out the methodology behind S&P Global Sustainable1's Climanomics platform, which quantifies the financial impact of physical and transition climate risk on real assets and aggregates it to company and portfolio level across eight decades and four emissions scenarios. It describes the data sources and models for each physical hazard (extreme heat, drought, wildfire, coastal, fluvial and pluvial flooding, tropical cyclone, water stress, landslide, wind changes and heat stress), mostly built on downscaled CMIP6 projections. It explains how impact functions translate hazard changes into Modeled Average Annual Loss (MAAL) and how carbon pricing and other transition risks are modelled under SSP scenarios, in a framework aligned with the TCFD.",
+   "insights": [
+    "S&P Global has developed over 1,200 impact functions linked to over 270 asset types for Climanomics and related solutions.",
+    "Climanomics expresses financial impact as Modeled Average Annual Loss (MAAL), reported annually for each decadal period, as absolute risk in USD and relative risk as a percentage of asset value.",
+    "For office buildings, cooling energy demand is modelled to rise 5% per one-degree Celsius increase in average maximum temperature, HVAC lifespan to fall 6.76%, and workforce productivity to fall 1.14%.",
+    "CMIP6 draws on 132 climate models from 49 modelling institutions, against 61 models from 28 institutions in CMIP5, and its climate sensitivity range of 1.8 to 5.6 degrees C is higher than the earlier 1.5 to 4.5 degrees C.",
+    "Tropical cyclone projections are made only through the 2040s because of rapidly increasing uncertainty, with later decades held at the 2040s value.",
+    "Carbon price assumptions range from about $8/ton to $180/ton by 2100 under SSP3-7.0 and up to about $880/ton by 2100 under the RCP2.6 scenario."
+   ],
+   "keywords": [
+    "physical climate risk",
+    "Climanomics",
+    "Modeled Average Annual Loss",
+    "impact functions",
+    "CMIP6",
+    "SSP scenarios",
+    "TCFD",
+    "transition risk",
+    "carbon pricing",
+    "flood modelling",
+    "tropical cyclone",
+    "asset-level analytics"
+   ],
+   "has_attachment": false,
+   "publisher": "S&P Global"
   },
   {
    "nnn": 819,
@@ -30367,6 +32116,70 @@
    "publisher": "S&P Global"
   },
   {
+   "nnn": 995,
+   "title": "HCR 53 Creation of a Coastal Reinsurance Assistance Program",
+   "authors": "Louisiana Department of Insurance; Timothy J. Temple, Commissioner",
+   "date": "2025-03-01",
+   "year": 2025,
+   "resource_type": "Policy Brief",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Policy / Regulation / Supervision",
+    "State / Local / Community Resilience Finance"
+   ],
+   "geographies": [
+    "US",
+    "Louisiana",
+    "Florida"
+   ],
+   "institutions": [
+    "Louisiana Department of Insurance",
+    "Louisiana Legislature",
+    "Travelers Insurance Institute",
+    "Reinsurance Association of America",
+    "Florida Hurricane Catastrophe Fund",
+    "Florida State Board of Administration",
+    "Florida Office of Insurance Regulation",
+    "Citizens Property Insurance Corporation",
+    "Louisiana Citizens Property Insurance Corporation",
+    "Paragon Strategic Solutions",
+    "Louisiana Recovery Authority Support Foundation",
+    "Insurance Institute for Business and Home Safety",
+    "Federal Emergency Management Agency",
+    "Coastal Protection and Restoration Authority"
+   ],
+   "permissions": "Open Access",
+   "url": "https://ldi.la.gov/docs/default-source/documents/publicaffairs/reports/hcr-53---creation-of-a-coastal-reinsurance-assistance-program.pdf?sfvrsn=6f395a52_0",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "In response to House Concurrent Resolution 53 of 2024, the Louisiana Department of Insurance assesses whether Louisiana should create a Coastal Reinsurance Assistance Program modelled on the Travelers Coastal Wind Zone Plan and Florida's FORA, RAP and FHCF programs. It finds that a federal plan would expand federal regulation into state insurance oversight, an interstate compact would need an act of Congress, and Florida-style layers would cost Louisiana hundreds of millions of dollars with no existing administrative base. It concludes that public reinsurance concentrates financial risk in already exposed areas, recommends against public and federal reinsurance programs, and instead recommends dedicated funding for mitigation such as the Louisiana Fortify Homes Program and stronger building standards.",
+   "insights": [
+    "Florida funded FORA with up to $1 billion and RAP with up to $2 billion in general funds; LDI estimates comparable Louisiana programs at 20% of Florida's amounts would cost $200 million and $400 million.",
+    "RAP reimburses insurers 90% of covered losses above their RAP retention plus a 10% loss adjustment expense allowance, at no charge to the insurer, below the FHCF retention.",
+    "LDI concludes that state or regional reinsurance layers do not spread risk but create dangerous concentrations of financial risk in areas already prone to catastrophic physical risk.",
+    "The 2007 Paragon report assumed an initial state capital contribution of $100 million for a Louisiana Hurricane Catastrophe Fund and found it would take several years without a hurricane to withstand a major storm.",
+    "The Reinsurance Association of America letter states the Florida fund built up to $12.5 billion in 2022 and lost $10 billion of that when Hurricane Ian hit.",
+    "LDI recommends secure funding for the Louisiana Fortify Homes Program, stronger coastal building standards, federal resilience grants, and tax-deferred disaster savings accounts."
+   ],
+   "keywords": [
+    "public reinsurance",
+    "catastrophe fund",
+    "Louisiana",
+    "FORA",
+    "RAP",
+    "Florida Hurricane Catastrophe Fund",
+    "coastal wind",
+    "risk concentration",
+    "FORTIFIED roof",
+    "interstate compact",
+    "property insurance affordability",
+    "HCR 53"
+   ],
+   "has_attachment": true,
+   "publisher": "Louisiana Department of Insurance"
+  },
+  {
    "nnn": 852,
    "title": "Are Federal Climate-Resilience Investments Meeting the Need?",
    "authors": "Amanda Hermans; Yonah Freemark; Gabe Samuels; Tomi Rajninger; Sam Lieberman; Teddy Maginn",
@@ -31477,6 +33290,59 @@
    "publisher": "World Economic Forum"
   },
   {
+   "nnn": 974,
+   "title": "KBRA Places Several Los Angeles Area Ratings on Watch Downgrade",
+   "authors": "KBRA",
+   "date": "2025-01-16",
+   "year": 2025,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Capital Markets / Credit / Risk Pricing",
+    "State / Local / Community Resilience Finance",
+    "Infrastructure & Real Estate Resilience"
+   ],
+   "geographies": [
+    "US",
+    "California"
+   ],
+   "institutions": [
+    "KBRA",
+    "Department of Water and Power of the City of Los Angeles",
+    "City of Los Angeles",
+    "Municipal Improvement Corporation of the City of Los Angeles",
+    "Los Angeles Unified School District"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.kbra.com/publications/cWhzyVvz/kbra-places-several-los-angeles-area-ratings-on-watch-downgrade?format=web",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "KBRA places four Los Angeles area ratings on Watch Downgrade because of potential negative credit impacts from the January 2025 Los Angeles area wildfires. For the Department of Water and Power it cites inverse condemnation risk, under which liability could exceed commercial and self insurance reserves regardless of negligence, as well as higher costs and lower revenues. For the City's general obligation bonds it cites possible liability through the Department, unbudgeted expenditures, reduced liquidity and lower property tax revenue. KBRA judges it premature to change any ratings and leaves four other Los Angeles credits unchanged.",
+   "insights": [
+    "Ratings placed on Watch Downgrade: LADWP Power System Revenue Bonds (AA), LADWP Water System Revenue Bonds (AA+), City of Los Angeles General Obligation (AA+) and the Municipal Improvement Corporation of the City of Los Angeles (AA).",
+    "LADWP faces potential inverse condemnation liability regardless of negligence if its infrastructure is found to have contributed to wildfire damage, and KBRA considers that a claim could exceed its commercial and self insurance reserves.",
+    "Costs of infrastructure remediation and asset hardening not supported by federal or state funding could pressure rate affordability, add to leverage and disrupt LADWP's capital plan.",
+    "The City's General Fund could be strained by unbudgeted expenditures, reduced liquidity, and a decline in assessed values or delay in property tax collections.",
+    "Credits not placed on watch: Water and Wastewater senior lien (AA+/Stable) and subordinate lien (AA/Stable), Solid Waste Resources (AA/Stable) and Los Angeles Unified School District (AAA/Stable)."
+   ],
+   "keywords": [
+    "Los Angeles wildfires",
+    "credit rating",
+    "Watch Downgrade",
+    "municipal bonds",
+    "LADWP",
+    "inverse condemnation",
+    "wildfire liability",
+    "general obligation bonds",
+    "revenue bonds",
+    "utility credit risk",
+    "self insurance",
+    "KBRA"
+   ],
+   "has_attachment": false,
+   "publisher": "KBRA"
+  },
+  {
    "nnn": 849,
    "title": "Assessment of Climate-Related Vulnerabilities: Analytical Framework and Toolkit",
    "authors": "Financial Stability Board",
@@ -31706,6 +33572,62 @@
    ],
    "has_attachment": true,
    "publisher": "Science Advances"
+  },
+  {
+   "nnn": 1003,
+   "title": "Department of Housing and Urban Development: Resilience and Climate Initiatives",
+   "authors": "U.S. Department of Housing and Urban Development",
+   "date": "2025-01-01",
+   "year": 2025,
+   "resource_type": "Report",
+   "themes": [
+    "Federal Resilience Policy & Funding",
+    "Infrastructure & Real Estate Resilience",
+    "Resilience Returns & the Economic Case"
+   ],
+   "geographies": [
+    "US"
+   ],
+   "institutions": [
+    "U.S. Department of Housing and Urban Development (HUD)",
+    "Federal Housing Administration",
+    "NOAA National Centers for Environmental Information",
+    "National Institute of Building Sciences",
+    "Department of Energy",
+    "Environmental Protection Agency",
+    "Federal Emergency Management Agency",
+    "Federal Credit Policy Council",
+    "U.S. Global Change Research Program"
+   ],
+   "permissions": "Open Access",
+   "url": "https://archives.hud.gov/budget/fy25/2025_Resilience_and_Climate_Crosscut.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This chapter of HUD's 2025 President's Budget sets out the department's resilience and climate initiatives, requesting $407 million for climate resilience and energy and water efficiency in public and assisted housing. It allocates funds across the Indian Housing Block Grant, Choice Neighborhoods, the Rental Assistance Demonstration and research, and describes ongoing incentives such as Energy Performance Contracts and the FHA Green Mortgage Insurance Premium. It frames HUD-assisted, lower-income communities as especially vulnerable to climate hazards and cites mitigation benefit-cost evidence to justify anticipatory investment.",
+   "insights": [
+    "The 2025 Budget requests $407 million for climate initiatives: $150 million for Native American programs, $140 million for Choice Neighborhoods, $112 million for RAD and up to $5 million for research.",
+    "In calendar year 2023 the U.S. saw 28 weather and climate disasters with losses exceeding $1 billion, causing at least 492 direct or indirect fatalities.",
+    "Since 2016 the Green MIP has endorsed $61.5 billion in multifamily mortgage insurance for 2,275 developments with approximately 431,972 units, requiring a minimum 75 Energy Star score.",
+    "Since 2017 Congress has appropriated about $16 billion to HUD for mitigation, and the National Institute of Building Sciences estimates $6 saved per $1 of federal mitigation grants and an 11:1 benefit-cost ratio for model building codes.",
+    "HUD participates in the Federal Credit Policy Council's Climate Working Group on integrating climate-related financial risk into underwriting standards and loan terms for federal lending programs.",
+    "HUD's utility outlays consume as much as 14 percent of its total budget and produce an estimated 13.6 million metric tons of carbon emissions."
+   ],
+   "keywords": [
+    "HUD",
+    "federal budget",
+    "public housing",
+    "climate resilience",
+    "Green MIP",
+    "energy performance contracts",
+    "Choice Neighborhoods",
+    "Rental Assistance Demonstration",
+    "mitigation benefit-cost",
+    "Climate Action Plan",
+    "assisted housing"
+   ],
+   "has_attachment": true,
+   "publisher": null
   },
   {
    "nnn": 941,
@@ -37142,6 +39064,70 @@
    "publisher": "World Bank"
   },
   {
+   "nnn": 979,
+   "title": "Property Insurance and Disaster Risk: New Evidence from Mortgage Escrow Data",
+   "authors": "Benjamin J. Keys; Philip Mulder",
+   "date": "2024-06-01",
+   "year": 2024,
+   "resource_type": "Academic Paper",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing",
+    "Infrastructure & Real Estate Resilience",
+    "Climate Risk Data / Models / Analytics"
+   ],
+   "geographies": [
+    "US",
+    "Florida",
+    "California"
+   ],
+   "institutions": [
+    "National Bureau of Economic Research",
+    "The Wharton School",
+    "University of Pennsylvania",
+    "University of Wisconsin - Madison",
+    "First Street Foundation",
+    "CoreLogic",
+    "Federal Emergency Management Agency",
+    "Federal Housing Finance Agency",
+    "U.S. Treasury Federal Insurance Office",
+    "Guy Carpenter",
+    "National Association of Insurance Commissioners",
+    "Quadrant Information Services",
+    "Artemis"
+   ],
+   "permissions": "Open Access",
+   "url": "https://doi.org/10.3386/w32579",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "The paper builds a new dataset of over 74 million homeowners insurance premiums from 2014 to 2024, inferred from mortgage escrow payments, and a zipcode-level insurance premium index. It documents rapidly rising premiums and a doubling of the pass-through from disaster risk into premiums, and uses variation in correlated wildfire and hurricane exposure to show that a repricing of catastrophic risk in global reinsurance and cat bond markets accelerated this. The reinsurance shock is capitalized into home values, cutting prices by nearly $44,000 in the most catastrophe-exposed zipcodes, with larger effects where climate risk is projected to rise. It establishes a causal pass-through from secondary capital markets to primary premiums and house prices.",
+   "insights": [
+    "Average nominal annual premiums rose from $1,690 in 2017 to $2,750 in 2024, a 28% inflation-adjusted increase.",
+    "The premium associated with a one standard deviation increase in disaster risk rose from $220 in 2017 to $615 by 2024, explaining 20% of premium growth; construction costs explain 35% of the rise after 2017.",
+    "The reinsurance shock increased 2024 annual premiums by $425 and explains 45% of the increased pass-through of disaster risk in the top decile of catastrophe exposure, and led insurers to cancel policies in the most exposed counties.",
+    "Premium increases from the reinsurance shock reduced 2024 home values by an average of nearly $44,000 in top-decile catastrophe exposure zipcodes, implying a discount rate of about 1%.",
+    "Zipcodes highly exposed to increasing risk and in the top decile of catastrophe exposure saw a relative home price decline of 11%.",
+    "Escrow premium estimates match Treasury Federal Insurance Office data closely, with mean premiums of $1,808 (escrow) and $1,718 (Treasury)."
+   ],
+   "keywords": [
+    "homeowners insurance",
+    "mortgage escrow",
+    "insurance premiums",
+    "reinsurance prices",
+    "catastrophe bonds",
+    "pass-through",
+    "home prices",
+    "capitalization",
+    "wildfire",
+    "hurricane",
+    "disaster risk pricing",
+    "climate risk"
+   ],
+   "has_attachment": true,
+   "publisher": "National Bureau of Economic Research"
+  },
+  {
    "nnn": 570,
    "title": "U.S. Environmental Protection Agency 2024-2027 Climate Adaptation Plan",
    "authors": "United States Environmental Protection Agency",
@@ -38304,6 +40290,137 @@
    ],
    "has_attachment": true,
    "publisher": "arXiv"
+  },
+  {
+   "nnn": 1001,
+   "title": "Doubling Adaptation Finance: Efforts to Respond to the Call of the Glasgow Climate Pact",
+   "authors": "Contributing developed country Parties",
+   "date": "2024-01-01",
+   "year": 2024,
+   "resource_type": "Report",
+   "themes": [
+    "Adaptation Finance Flows & Capital Mobilization",
+    "Blended / Catalytic / Outcomes-Based Finance",
+    "Insurance / Risk Transfer"
+   ],
+   "geographies": [
+    "Global",
+    "Africa",
+    "Asia",
+    "Latin America",
+    "Caribbean",
+    "Oceania"
+   ],
+   "institutions": [
+    "OECD",
+    "UN Standing Committee on Finance",
+    "UK Foreign",
+    "Commonwealth and Development Office",
+    "Green Climate Fund",
+    "Adaptation Fund",
+    "Global Environment Facility",
+    "Least Developed Countries Fund",
+    "Special Climate Change Fund",
+    "African Development Bank",
+    "Asian Development Bank",
+    "European Bank for Reconstruction and Development",
+    "World Bank",
+    "International Monetary Fund",
+    "Global Facility for Disaster Reduction and Relief",
+    "Global Center on Adaptation"
+   ],
+   "permissions": "Open Access",
+   "url": "https://unfccc.int/sites/default/files/resource/Doubling%20Adaptation%20Finance_Efforts%20to%20Respond%20to%20the%20Call%20of%20the%20Glasgow%20Climate%20Pact.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "Prepared by a subset of developed country Parties in response to the Global Stocktake, this report assesses progress toward the Glasgow Climate Pact's call to at least double adaptation finance to developing countries from 2019 levels by 2025. Using OECD data, it finds developed countries provided and mobilized USD 32.4 billion in adaptation finance in 2022, 54% above 2019, and says efforts are on track to reach USD 40 billion by 2025. It describes actions across five areas (scaling up finance, enabling environments, development practice, strategic public finance and innovative approaches) and tabulates contributors' adaptation finance pledges.",
+   "insights": [
+    "Developed countries provided and mobilized USD 32.4 billion in adaptation finance in 2022, including USD 28.9 billion in international public finance, up roughly 23% over 2021 and 54% over 2019.",
+    "In 2022, USD 10.6 billion was bilateral, USD 18.3 billion multilateral and USD 3.5 billion private finance mobilized through public interventions.",
+    "Africa and Asia received 39% and 37% of adaptation finance from 2019 to 2022; in 2022 LDCs received more than USD 11.2 billion and SIDS over USD 1.6 billion.",
+    "In 2022 public adaptation finance comprised USD 11.6 billion in grants, USD 17.2 billion in loans and USD 100 million in equity, and 93% of bilateral loans between 2019 and 2022 were concessional.",
+    "MDBs collectively committed USD 27.7 billion for adaptation in 2023, and the GCF's Second Replenishment garnered over USD 12.8 billion in pledges for 2024-2027.",
+    "Innovative approaches include climate resilient debt clauses, which five MDBs committed to integrate at COP 28, debt-for-climate swaps such as a EUR 15 million Tunisian coastal protection swap, and the Adaptation Benefits Mechanism."
+   ],
+   "keywords": [
+    "adaptation finance",
+    "Glasgow Climate Pact",
+    "doubling",
+    "OECD data",
+    "multilateral development banks",
+    "concessional loans",
+    "private finance mobilization",
+    "climate resilient debt clauses",
+    "debt swaps",
+    "Global Shield",
+    "LDCs",
+    "SIDS"
+   ],
+   "has_attachment": true,
+   "publisher": null
+  },
+  {
+   "nnn": 997,
+   "title": "2024 Climate and Catastrophe Insight",
+   "authors": "Michal Lörinc; Ondřej Hotový; Antonio Elizondo; Tomáš Čejka",
+   "date": "2024-01-01",
+   "year": 2024,
+   "resource_type": "Report",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Climate Risk Data / Models / Analytics"
+   ],
+   "geographies": [
+    "Global",
+    "US",
+    "Hawaii",
+    "Europe",
+    "Asia",
+    "Latin America",
+    "Caribbean",
+    "Africa"
+   ],
+   "institutions": [
+    "Aon",
+    "Impact Forecasting",
+    "Aon Strategy and Technology Group",
+    "CCRIF (Caribbean Catastrophic Risk Insurance Facility)",
+    "International Emissions Trading Association",
+    "National Oceanic and Atmospheric Administration",
+    "USGS",
+    "National Interagency Fire Center"
+   ],
+   "permissions": "Open Access",
+   "url": "https://assets.aon.com/-/media/files/aon/reports/2024/climate-and-catastrophe-insights-report.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "Aon's 2024 Climate and Catastrophe Insight analyses the global natural disasters of 2023, estimating economic losses at $380 billion and insured losses at $118 billion, both above the 21st century average. It finds a record number of billion-dollar economic and insured loss events, driven by the growing frequency of medium-sized severe convective storms in the United States and Europe, while the Turkey and Syria earthquake sequence was the costliest single event. The global protection gap returned to average levels at 69%, with most US losses insured and most losses elsewhere uninsured. The report sets out regional and peril reviews, climate trends, and how insurers, parametric insurance and analytics can help close the protection gap and build resilience.",
+   "insights": [
+    "Global economic losses from 2023 natural disasters totaled $380 billion, 22% above the 21st century average, and insured losses $118 billion, 31% above that average.",
+    "There were 66 billion-dollar economic loss events and a record 37 billion-dollar insured loss events, against an insured average of 14 and a previous record of 30 set in 2020.",
+    "Severe convective storm accounted for approximately $70 billion of insured losses globally, or 59% of losses from all natural disasters.",
+    "The global protection gap was 69% in 2023, and 67% of global insured losses were recorded in the United States, where insured losses reached $80 billion.",
+    "At least 95,000 people died in 2023 natural catastrophes, the highest since 2010, with roughly 62% attributed to the Turkey and Syria earthquake sequence.",
+    "Aon's Strategy and Technology Group identified more than $20 billion in potential premium growth by 2030 related to environmental megatrends, and CCRIF parametric payouts in 2023 included $2.9 million for Antigua and Barbuda after Tropical Storm Philippe."
+   ],
+   "keywords": [
+    "natural catastrophe losses",
+    "insured losses",
+    "protection gap",
+    "severe convective storm",
+    "billion-dollar events",
+    "parametric insurance",
+    "Turkey and Syria earthquake",
+    "Hawaii wildfire",
+    "catastrophe database",
+    "climate trends",
+    "Impact Forecasting",
+    "2023 disasters"
+   ],
+   "has_attachment": true,
+   "publisher": "Aon"
   },
   {
    "nnn": 964,
@@ -39649,6 +41766,65 @@
    ],
    "has_attachment": true,
    "publisher": "Rebuild by Design"
+  },
+  {
+   "nnn": 971,
+   "title": "Analysis of U.S. Insurance Industry Climate Risk Financial Disclosures for Reporting Year 2021",
+   "authors": "Patrick Wiese; R. Dale Hall; Jennifer Gardner; Jeff Czajkowski",
+   "date": "2023-10-01",
+   "year": 2023,
+   "resource_type": "Report",
+   "themes": [
+    "Disclosure / Metrics / Taxonomies",
+    "Insurance / Risk Transfer",
+    "Policy / Regulation / Supervision",
+    "Climate Risk Data / Models / Analytics"
+   ],
+   "geographies": [
+    "US"
+   ],
+   "institutions": [
+    "Society of Actuaries Research Institute",
+    "Society of Actuaries",
+    "Center for Insurance Policy and Research",
+    "National Association of Insurance Commissioners",
+    "California Department of Insurance",
+    "Ceres",
+    "Task Force on Climate-related Financial Disclosures",
+    "American Academy of Actuaries",
+    "Canadian Institute of Actuaries",
+    "Casualty Actuarial Society"
+   ],
+   "permissions": "Open Access",
+   "url": "https://content.naic.org/sites/default/files/climate-risk-fin-disclosures-2021.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This Society of Actuaries Research Institute report analyses US insurers' climate risk disclosures for reporting year 2021, the first year the NAIC survey was aligned with the TCFD framework. Using human review of a stratified random sample of 52 disclosures, it combines a high-level qualitative scan, a basic risk-awareness analysis and a detailed scoring against the NAIC's voluntary questions. It finds that disclosure length and comprehensiveness rise with insurer size and vary strongly by line of business. P&C insurers show the most developed governance and modelling of climate risk, life insurers focus on investment risk, and health insurers' structures appear limited.",
+   "insights": [
+    "For reporting year 2021 there were 1539 firm-level filings but only 446 unique filings, containing over 5 million characters of text, about 2000 single-spaced pages.",
+    "About 40% of the 2021 disclosures contain less than 5000 characters, yet they collectively represent only 11% of total direct premiums.",
+    "The 52-disclosure sample captures about 40% of the total premium volume of the universe of disclosures.",
+    "56% of sampled health insurers discuss climate risks to their investment portfolios, but only 13% report attempts to assess or model them.",
+    "Nearly 90% of sampled P&C insurers identify climate-related underwriting risks and over 60% report assessing or modelling the impact, rising to nearly 100% and 73% when weighted by premiums.",
+    "50% of sampled life insurers identify climate-related underwriting risks but only 13% report assessing or modelling them, shifting to 78% and 4% when weighted by premiums."
+   ],
+   "keywords": [
+    "climate risk disclosure",
+    "NAIC",
+    "TCFD",
+    "insurers",
+    "property and casualty",
+    "life insurance",
+    "health insurance",
+    "underwriting risk",
+    "investment risk",
+    "actuarial research",
+    "reporting year 2021",
+    "governance"
+   ],
+   "has_attachment": true,
+   "publisher": "National Association of Insurance Commissioners"
   },
   {
    "nnn": 35,
@@ -43486,6 +45662,72 @@
    "publisher": "Springer"
   },
   {
+   "nnn": 970,
+   "title": "Research Report on Financial Stability Board's Task Force on Climate-Related Financial Disclosures (TCFD) and National Association of Insurance Commissioners (NAIC) Climate Risk Disclosure Survey Responses Compared Qualitatively and Quantitatively: Eight Companies in 2019—Twenty-Four Companies in 2020",
+   "authors": "Steve Jackson; American Academy of Actuaries Climate Change Joint Task Force, Climate-Related Financial Disclosures Work Group",
+   "date": "2022-01-10",
+   "year": 2022,
+   "resource_type": "Report",
+   "themes": [
+    "Disclosure / Metrics / Taxonomies",
+    "Policy / Regulation / Supervision",
+    "Insurance / Risk Transfer"
+   ],
+   "geographies": [
+    "US"
+   ],
+   "institutions": [
+    "American Academy of Actuaries",
+    "National Association of Insurance Commissioners",
+    "Financial Stability Board",
+    "Task Force on Climate-related Financial Disclosures",
+    "California Department of Insurance",
+    "S&P Global Market Intelligence",
+    "Carbon Disclosure Project",
+    "ClimateWise",
+    "University of Cambridge Institute for Sustainability Leadership",
+    "AIG",
+    "Allianz",
+    "Assurant",
+    "AXA",
+    "QBE",
+    "Swiss Re",
+    "Travelers",
+    "Zurich",
+    "Sun Life"
+   ],
+   "permissions": "Open Access",
+   "url": "https://content.naic.org/sites/default/files/inline-files/AcademyofActuariesReport.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This American Academy of Actuaries research report compares insurers' TCFD reports with their responses to the NAIC Climate Risk Disclosure Survey, to inform the NAIC Climate and Resiliency (EX) Task Force's proposed TCFD-based requirement. A qualitative comparison of eight companies' 2019 filings finds substantial overlap, with TCFD reports richer on governance, metrics and opportunities and NAIC responses richer on operational risk, underwriting risk and stakeholder engagement. A quantitative analysis of twenty-four 2020 TCFD filers finds their reports longer and more variable, and finds that these filers are larger, multi-line companies that were already filing unusually robust NAIC responses. It cautions against extrapolating from them and suggests drawing systematic questions from the CDP and ClimateWise surveys and providing training for those completing disclosures.",
+   "insights": [
+    "The median 2018 NAIC response by the twenty-four companies that later filed TCFD reports was 3,001 words, more than four times the 701-word median for all groups that responded.",
+    "Mean TCFD response length in 2020 was 13,048 words against 4,251 for the same companies' NAIC responses; excluding Sun Life, which submitted its entire annual report, the TCFD mean was 8,015 words.",
+    "The coefficient of variation was 0.88 for the twenty-four filers' NAIC responses, 1.46 for all 455 groups, and 1.92 for the TCFD filings (1.19 excluding Sun Life).",
+    "Eighteen of the twenty-four TCFD filers are in the top 25th percentile of their lines of business, and fourteen write business in more than one line.",
+    "Prior Academy research found 70% to 80% of companies filed narrow, less robust NAIC narratives, while TCFD responses came largely from the 20% to 30% already filing robust ones.",
+    "The NAIC survey had been required of companies writing more than $100 million in premiums in six states, and offered a TCFD report in lieu of the survey from the 2018 filings."
+   ],
+   "keywords": [
+    "TCFD",
+    "NAIC Climate Risk Disclosure Survey",
+    "insurer climate disclosure",
+    "climate risk governance",
+    "benchmarking",
+    "actuaries",
+    "insurance regulation",
+    "underwriting risk",
+    "Climate and Resiliency Task Force",
+    "disclosure quality",
+    "ClimateWise",
+    "CDP"
+   ],
+   "has_attachment": true,
+   "publisher": "National Association of Insurance Commissioners"
+  },
+  {
    "nnn": 906,
    "title": "Introduction to Disaster Risk Financing and CCRIF Parametric Insurance: Social Protection and Disaster Risk Financing",
    "authors": "CCRIF SPC",
@@ -44741,6 +46983,79 @@
    ],
    "has_attachment": false,
    "publisher": "Swiss Re"
+  },
+  {
+   "nnn": 972,
+   "title": "Climate and Natural Disaster Risk",
+   "authors": "Marsh McLennan (Guy Carpenter, Oliver Wyman, Marsh)",
+   "date": "2021-04-19",
+   "year": 2021,
+   "resource_type": "Report",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing",
+    "Policy / Regulation / Supervision",
+    "Climate Risk Data / Models / Analytics",
+    "Infrastructure & Real Estate Resilience",
+    "Federal Resilience Policy & Funding"
+   ],
+   "geographies": [
+    "US",
+    "California",
+    "New York"
+   ],
+   "institutions": [
+    "Marsh",
+    "Guy Carpenter",
+    "Oliver Wyman",
+    "Federal Housing Finance Agency",
+    "Fannie Mae",
+    "Freddie Mac",
+    "Federal Home Loan Banks",
+    "Federal Emergency Management Agency",
+    "National Flood Insurance Program",
+    "Federal Reserve Board",
+    "Bank of England",
+    "Basel Committee on Banking Supervision",
+    "US Securities and Exchange Commission",
+    "Bayview Asset Management",
+    "New York Metropolitan Transportation Authority",
+    "Association of Mortgage Investors",
+    "US Geological Survey",
+    "US Army Corps of Engineers",
+    "US Bureau of Reclamation"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.fhfa.gov/sites/default/files/discussion_topics/Attachments/1427/Climate%20and%20Natural%20Disaster%20Risk_4-19-2021_1700.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This Marsh McLennan paper for the Federal Housing Finance Agency sets out how climate change and natural disasters expose Fannie Mae, Freddie Mac and the Federal Home Loan Banks to credit risk and how that risk can be managed. It builds a taxonomy of direct, indirect and economic impacts and illustrates it with case studies on earthquake aftershocks, water scarcity, dam failure and urban wildfire conflagration. It reviews modelling techniques and data needs, proposes a phased supervisory approach including climate stress tests, and considers effects on affordable housing. It closes with risk management strategies: credit risk transfer, catastrophe reinsurance and parametric protection, and resilience bonds paired with community-based catastrophe insurance.",
+   "insights": [
+    "The Enterprises guarantee or are otherwise exposed to $5.5 trillion of single-family mortgages, 48 percent of outstanding housing debt, and none of their risk-reducing mechanisms directly considers the long-term impacts of climate change.",
+    "Bayview Asset Management issued two parametric earthquake catastrophe bonds (Sierra Ltd. Series 2019-1 and 2021-1) to hedge mortgage holdings, providing fully collateralized protection totaling $425 million.",
+    "The MTA's 2020 MetroCat Re issuance is designed to provide a $100 million cash influx when storm surge reaches a pre-agreed level at stations around New York Bay.",
+    "FEMA's NFIP has secured more than $6.5 billion in risk transfer protection since 2017, and its entire $1.042 billion inaugural reinsurance limit was recovered after Hurricane Harvey.",
+    "The Association of State Dam Officials estimates 15,500 dams with high-hazard potential and $70 billion to rehabilitate them.",
+    "A resilience bond paired with community-based catastrophe insurance could bank premium reductions from verified risk reduction to service the bond, though no resilience bond issuance has yet been consummated."
+   ],
+   "keywords": [
+    "FHFA",
+    "Fannie Mae",
+    "Freddie Mac",
+    "mortgage credit risk",
+    "credit risk transfer",
+    "catastrophe bonds",
+    "parametric insurance",
+    "climate stress testing",
+    "catastrophe modeling",
+    "resilience bonds",
+    "community-based catastrophe insurance",
+    "wildfire",
+    "affordable housing"
+   ],
+   "has_attachment": true,
+   "publisher": "Federal Housing Finance Agency"
   },
   {
    "nnn": 916,
@@ -48728,6 +51043,75 @@
    ],
    "has_attachment": true,
    "publisher": "Refocus Partners"
+  },
+  {
+   "nnn": 973,
+   "title": "The Value of Coastal Wetlands for Flood Damage Reduction in the Northeastern USA",
+   "authors": "Siddharth Narayan; Michael W. Beck; Paul Wilson; Christopher J. Thomas; Alexandra Guerrero; Christine C. Shepard; Borja G. Reguero; Guillermo Franco; Jane Carter Ingram; Dania Trespalacios",
+   "date": "2017-08-01",
+   "year": 2017,
+   "resource_type": "Academic Paper",
+   "themes": [
+    "Nature-Based Solutions & Natural Capital",
+    "Resilience Returns & the Economic Case",
+    "Climate Risk Data / Models / Analytics",
+    "Insurance / Risk Transfer"
+   ],
+   "geographies": [
+    "US",
+    "New Jersey",
+    "New York",
+    "Connecticut",
+    "Massachusetts",
+    "Maine",
+    "North Carolina",
+    "Rhode Island"
+   ],
+   "institutions": [
+    "University of California Santa Cruz",
+    "The Nature Conservancy",
+    "RMS",
+    "Inc.",
+    "Marsh & McLennan Innovation Centre",
+    "Guy Carpenter and Company",
+    "Wildlife Conservation Society",
+    "EY",
+    "Danish Hydraulic Institute",
+    "US Army Corps of Engineers",
+    "Federal Emergency Management Agency",
+    "U.S. Geological Survey",
+    "New Jersey Department of Environmental Protection"
+   ],
+   "permissions": "Open Access",
+   "url": "https://doi.org/10.1038/s41598-017-09269-z",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This study uses industry-standard high-resolution flood and loss models to quantify how coastal wetlands in the northeastern USA reduce flood damage. A regional study estimates that wetlands avoided more than US $625 Million in direct flood damages across 12 states during Hurricane Sandy. A local study of Barnegat Bay in Ocean County, New Jersey, using 2000 synthetic storms, estimates a 16% average reduction in annual flood losses for properties behind salt marshes. The authors argue that measuring these benefits with the risk modelling industry is crucial for pricing risk accurately and aligning conservation with risk reduction.",
+   "insights": [
+    "Wetlands avoided more than US $625 Million in flood damages across 12 coastal states during Hurricane Sandy, a little over 1% of total damage, and reduced damages by an average of 11% across the 707 zip-codes flooded.",
+    "In New Jersey wetlands avoided nearly US $430 Million, 3% of the state's losses; in New York they saved nearly US $140 Million, 0.4% of losses, despite covering only 2% of the land area.",
+    "In Maryland wetlands reduced the state's total Sandy damages by 29.03%, the largest relative reduction among the 12 states.",
+    "Properties behind a salt marsh in Barnegat Bay save 16% in flood losses every year on average, with reductions of 18% on average and up to 70% at elevations from -0.5 m to +1.5 m.",
+    "Wetlands reduced flood heights on 2228.94 km of major roads, by 0.06 m on average across 2000 km of roadways.",
+    "Wetlands increased flood heights and damages in 20% of the region, through damming and channelisation where properties sit between the wetlands and the incoming surge."
+   ],
+   "keywords": [
+    "coastal wetlands",
+    "salt marshes",
+    "Hurricane Sandy",
+    "flood damage reduction",
+    "nature-based solutions",
+    "avoided losses",
+    "catastrophe modeling",
+    "storm surge",
+    "Barnegat Bay",
+    "Ocean County",
+    "ecosystem services",
+    "risk modelling industry"
+   ],
+   "has_attachment": true,
+   "publisher": "Springer Nature"
   },
   {
    "nnn": 598,

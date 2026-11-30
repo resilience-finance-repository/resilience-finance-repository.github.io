@@ -1,10 +1,10 @@
 {
   "_readme": "Which PDF source URLs may be framed, so site/viewer.html can offer to render them. Written by scripts/check_pdf_embedding.py, never by hand and never by the exporter. `embeddable: null` is UNCONFIRMED, a recorded outcome rather than a soft no, and the page treats it exactly as it treats a refusal: no button. A blocked frame renders blank, which is why this is measured rather than assumed.",
-  "generated_utc": "2026-11-23T14:53:51Z",
-  "payload_generated_utc": "2026-11-23T14:52:53Z",
+  "generated_utc": "2026-11-30T14:17:03Z",
+  "payload_generated_utc": "2026-11-30T14:16:16Z",
   "counts": {
-    "embeddable": 84,
-    "refused": 49,
+    "embeddable": 89,
+    "refused": 52,
     "unconfirmed": 9
   },
   "records": {
@@ -717,6 +717,46 @@
       "embeddable": null,
       "reason": "HTTP 403, unconfirmed",
       "host_url": "https://www.climatebonds.net/files/documents/publications/Financing-Climate-Adaptation-and-Resilience.pdf"
+    },
+    "970": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://content.naic.org/sites/default/files/inline-files/AcademyofActuariesReport.pdf"
+    },
+    "971": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://content.naic.org/sites/default/files/climate-risk-fin-disclosures-2021.pdf"
+    },
+    "972": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://www.fhfa.gov/sites/default/files/discussion_topics/Attachments/1427/Climate%20and%20Natural%20Disaster%20Risk_4-19-2021_1700.pdf"
+    },
+    "995": {
+      "embeddable": false,
+      "reason": "X-Frame-Options: SAMEORIGIN",
+      "host_url": "https://ldi.la.gov/docs/default-source/documents/publicaffairs/reports/hcr-53---creation-of-a-coastal-reinsurance-assistance-program.pdf?sfvrsn=6f395a52_0"
+    },
+    "997": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://assets.aon.com/-/media/files/aon/reports/2024/climate-and-catastrophe-insights-report.pdf"
+    },
+    "998": {
+      "embeddable": false,
+      "reason": "X-Frame-Options: SAMEORIGIN",
+      "host_url": "https://www.aon.com/getmedia/01e165ae-1788-4997-a51b-9225bce850dd/1H-2025-Global-Catastrophe-Recap.pdf"
+    },
+    "1001": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://unfccc.int/sites/default/files/resource/Doubling%20Adaptation%20Finance_Efforts%20to%20Respond%20to%20the%20Call%20of%20the%20Glasgow%20Climate%20Pact.pdf"
+    },
+    "1003": {
+      "embeddable": false,
+      "reason": "X-Frame-Options: SAMEORIGIN",
+      "host_url": "https://archives.hud.gov/budget/fy25/2025_Resilience_and_Climate_Crosscut.pdf"
     }
   }
 }
