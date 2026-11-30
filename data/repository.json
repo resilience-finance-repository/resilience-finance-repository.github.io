@@ -1,20 +1,20 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-11-30T14:19:42Z",
+ "generated_utc": "2026-11-30T14:57:20Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
   "recorded_basis": "measured at export time"
  },
  "counts": {
-  "records": 876,
-  "with_link": 876,
+  "records": 859,
+  "with_link": 859,
   "without_link": 0,
-  "with_attachment": 462,
-  "open_access": 819,
+  "with_attachment": 454,
+  "open_access": 803,
   "access_states": {
-   "source": 819,
-   "paywall": 57
+   "source": 803,
+   "paywall": 56
   },
   "year_min": 2012,
   "year_max": 2026
@@ -23,15 +23,15 @@
   "resource_type": [
    {
     "name": "Report",
-    "count": 302
+    "count": 299
    },
    {
     "name": "News Article / Blog Post",
-    "count": 300
+    "count": 296
    },
    {
     "name": "Academic Paper",
-    "count": 134
+    "count": 129
    },
    {
     "name": "Case Study / Deal Profile",
@@ -43,7 +43,7 @@
    },
    {
     "name": "Initiative / Finance Model",
-    "count": 31
+    "count": 26
    },
    {
     "name": "Podcast",
@@ -69,108 +69,108 @@
   "theme": [
    {
     "name": "Insurance / Risk Transfer",
-    "count": 341
+    "count": 339
    },
    {
     "name": "State / Local / Community Resilience Finance",
-    "count": 255
+    "count": 254
    },
    {
     "name": "Infrastructure & Real Estate Resilience",
-    "count": 243
+    "count": 240
    },
    {
     "name": "Capital Markets / Credit / Risk Pricing",
-    "count": 207
+    "count": 206
    },
    {
     "name": "Climate Risk Data / Models / Analytics",
-    "count": 176
+    "count": 173
    },
    {
     "name": "Adaptation Finance Flows & Capital Mobilization",
-    "count": 167
-   },
-   {
-    "name": "Policy / Regulation / Supervision",
     "count": 161
    },
    {
+    "name": "Policy / Regulation / Supervision",
+    "count": 158
+   },
+   {
     "name": "Resilience Returns & the Economic Case",
-    "count": 156
+    "count": 154
    },
    {
     "name": "Blended / Catalytic / Outcomes-Based Finance",
-    "count": 132
+    "count": 131
    },
    {
     "name": "Nature-Based Solutions & Natural Capital",
-    "count": 123
+    "count": 120
    },
    {
     "name": "Federal Resilience Policy & Funding",
-    "count": 101
+    "count": 99
    },
    {
     "name": "Disclosure / Metrics / Taxonomies",
-    "count": 98
+    "count": 97
    }
   ],
   "geography": [
    {
     "name": "US",
-    "count": 593
+    "count": 582
    },
    {
     "name": "Global",
-    "count": 322
+    "count": 316
    },
    {
     "name": "California",
-    "count": 145
+    "count": 143
    },
    {
     "name": "Florida",
-    "count": 102
+    "count": 101
    },
    {
     "name": "Europe",
-    "count": 56
+    "count": 55
    },
    {
     "name": "Asia",
-    "count": 45
+    "count": 42
    },
    {
     "name": "Africa",
-    "count": 42
-   },
-   {
-    "name": "Latin America",
-    "count": 42
-   },
-   {
-    "name": "Texas",
     "count": 40
    },
    {
-    "name": "New York",
-    "count": 36
+    "name": "Latin America",
+    "count": 39
+   },
+   {
+    "name": "Texas",
+    "count": 39
    },
    {
     "name": "Louisiana",
     "count": 35
    },
    {
-    "name": "Caribbean",
-    "count": 28
+    "name": "New York",
+    "count": 34
    },
    {
-    "name": "North Carolina",
-    "count": 28
+    "name": "Caribbean",
+    "count": 27
    },
    {
     "name": "Alabama",
+    "count": 26
+   },
+   {
+    "name": "North Carolina",
     "count": 26
    },
    {
@@ -179,7 +179,7 @@
    },
    {
     "name": "Oceania",
-    "count": 16
+    "count": 15
    },
    {
     "name": "Massachusetts",
@@ -195,7 +195,7 @@
    },
    {
     "name": "Hawaii",
-    "count": 10
+    "count": 9
    },
    {
     "name": "Washington",
@@ -241,19 +241,19 @@
   "institution": [
    {
     "name": "Federal Emergency Management Agency",
-    "count": 122
+    "count": 120
    },
    {
     "name": "The Resiliency Company",
-    "count": 96
+    "count": 95
    },
    {
     "name": "World Bank",
-    "count": 85
+    "count": 84
    },
    {
     "name": "The Epicenter",
-    "count": 63
+    "count": 61
    },
    {
     "name": "Swiss Re",
@@ -265,18 +265,14 @@
    },
    {
     "name": "The Nature Conservancy",
-    "count": 37
-   },
-   {
-    "name": "National Oceanic and Atmospheric Administration",
     "count": 36
    },
    {
-    "name": "Insurance Institute for Business & Home Safety",
-    "count": 31
+    "name": "National Oceanic and Atmospheric Administration",
+    "count": 34
    },
    {
-    "name": "World Resources Institute",
+    "name": "Insurance Institute for Business & Home Safety",
     "count": 30
    },
    {
@@ -284,11 +280,15 @@
     "count": 29
    },
    {
-    "name": "OECD",
+    "name": "World Resources Institute",
     "count": 28
    },
    {
     "name": "Moody's",
+    "count": 27
+   },
+   {
+    "name": "OECD",
     "count": 27
    },
    {
@@ -320,10 +320,6 @@
     "count": 21
    },
    {
-    "name": "University of Miami",
-    "count": 21
-   },
-   {
     "name": "California Department of Insurance",
     "count": 20
    },
@@ -333,6 +329,10 @@
    },
    {
     "name": "Brookings Institution",
+    "count": 19
+   },
+   {
+    "name": "University of Miami",
     "count": 19
    },
    {
@@ -349,10 +349,6 @@
    },
    {
     "name": "S&P Global",
-    "count": 18
-   },
-   {
-    "name": "Environmental Defense Fund",
     "count": 17
    },
    {
@@ -360,7 +356,7 @@
     "count": 16
    },
    {
-    "name": "Intergovernmental Panel on Climate Change",
+    "name": "Environmental Defense Fund",
     "count": 16
    },
    {
@@ -388,7 +384,7 @@
     "count": 15
    },
    {
-    "name": "Inter-American Development Bank",
+    "name": "Intergovernmental Panel on Climate Change",
     "count": 15
    },
    {
@@ -396,15 +392,15 @@
     "count": 15
    },
    {
-    "name": "California FAIR Plan",
-    "count": 14
-   },
-   {
     "name": "Center for Disaster Philanthropy",
     "count": 14
    },
    {
     "name": "Financial Stability Board",
+    "count": 14
+   },
+   {
+    "name": "Inter-American Development Bank",
     "count": 14
    },
    {
@@ -421,6 +417,10 @@
    },
    {
     "name": "Asian Development Bank",
+    "count": 13
+   },
+   {
+    "name": "California FAIR Plan",
     "count": 13
    },
    {
@@ -452,10 +452,6 @@
     "count": 12
    },
    {
-    "name": "Probable Futures",
-    "count": 12
-   },
-   {
     "name": "US Department of the Treasury",
     "count": 12
    },
@@ -464,15 +460,7 @@
     "count": 12
    },
    {
-    "name": "Blue Forest",
-    "count": 11
-   },
-   {
-    "name": "Center for Coastal Climate Resilience at UC Santa Cruz",
-    "count": 11
-   },
-   {
-    "name": "U.S. Environmental Protection Agency",
+    "name": "Probable Futures",
     "count": 11
    },
    {
@@ -481,6 +469,14 @@
    },
    {
     "name": "Allstate",
+    "count": 10
+   },
+   {
+    "name": "Blue Forest",
+    "count": 10
+   },
+   {
+    "name": "Center for Coastal Climate Resilience at UC Santa Cruz",
     "count": 10
    },
    {
@@ -504,12 +500,12 @@
     "count": 10
    },
    {
-    "name": "Verisk",
+    "name": "U.S. Environmental Protection Agency",
     "count": 10
    },
    {
-    "name": "Climate Central",
-    "count": 9
+    "name": "Verisk",
+    "count": 10
    },
    {
     "name": "Federal Reserve Board",
@@ -534,6 +530,10 @@
    {
     "name": "U.S. Army Corps of Engineers",
     "count": 9
+   },
+   {
+    "name": "Climate Central",
+    "count": 8
    },
    {
     "name": "Department of Housing and Urban Development",
@@ -608,10 +608,6 @@
     "count": 7
    },
    {
-    "name": "Center for Climate and Energy Solutions (C2ES)",
-    "count": 7
-   },
-   {
     "name": "Global Environment Facility",
     "count": 7
    },
@@ -629,10 +625,6 @@
    },
    {
     "name": "Miami-Dade County",
-    "count": 7
-   },
-   {
-    "name": "NDC Partnership",
     "count": 7
    },
    {
@@ -680,6 +672,10 @@
     "count": 6
    },
    {
+    "name": "Center for Climate and Energy Solutions (C2ES)",
+    "count": 6
+   },
+   {
     "name": "Columbia University",
     "count": 6
    },
@@ -696,10 +692,6 @@
     "count": 6
    },
    {
-    "name": "Hannover Re",
-    "count": 6
-   },
-   {
     "name": "Headwaters Economics",
     "count": 6
    },
@@ -713,6 +705,10 @@
    },
    {
     "name": "McKinsey & Company",
+    "count": 6
+   },
+   {
+    "name": "NDC Partnership",
     "count": 6
    },
    {
@@ -756,23 +752,11 @@
     "count": 5
    },
    {
-    "name": "Appleby",
-    "count": 5
-   },
-   {
-    "name": "Bloomberg L.P.",
-    "count": 5
-   },
-   {
     "name": "Bloomberg Philanthropies",
     "count": 5
    },
    {
     "name": "CAL FIRE",
-    "count": 5
-   },
-   {
-    "name": "Chubb",
     "count": 5
    },
    {
@@ -808,11 +792,7 @@
     "count": 5
    },
    {
-    "name": "Georgetown Climate Center",
-    "count": 5
-   },
-   {
-    "name": "IDB Invest",
+    "name": "Hannover Re",
     "count": 5
    },
    {
@@ -856,10 +836,6 @@
     "count": 5
    },
    {
-    "name": "U.S. Census Bureau",
-    "count": 5
-   },
-   {
     "name": "U.S. Commodity Futures Trading Commission",
     "count": 5
    },
@@ -896,11 +872,19 @@
     "count": 5
    },
    {
+    "name": "Appleby",
+    "count": 4
+   },
+   {
     "name": "Arup",
     "count": 4
    },
    {
     "name": "Bloomberg Intelligence",
+    "count": 4
+   },
+   {
+    "name": "Bloomberg L.P.",
     "count": 4
    },
    {
@@ -913,6 +897,10 @@
    },
    {
     "name": "Center for American Progress",
+    "count": 4
+   },
+   {
+    "name": "Chubb",
     "count": 4
    },
    {
@@ -941,6 +929,14 @@
    },
    {
     "name": "Florida Department of Environmental Protection",
+    "count": 4
+   },
+   {
+    "name": "Georgetown Climate Center",
+    "count": 4
+   },
+   {
+    "name": "IDB Invest",
     "count": 4
    },
    {
@@ -1004,15 +1000,15 @@
     "count": 4
    },
    {
+    "name": "U.S. Census Bureau",
+    "count": 4
+   },
+   {
     "name": "U.S. Department of Energy",
     "count": 4
    },
    {
     "name": "U.S. Securities and Exchange Commission",
-    "count": 4
-   },
-   {
-    "name": "University of California",
     "count": 4
    },
    {
@@ -1048,10 +1044,6 @@
     "count": 3
    },
    {
-    "name": "Arch Capital",
-    "count": 3
-   },
-   {
     "name": "Asian Infrastructure Investment Bank",
     "count": 3
    },
@@ -1061,10 +1053,6 @@
    },
    {
     "name": "Battery Park City Authority",
-    "count": 3
-   },
-   {
-    "name": "Beazley",
     "count": 3
    },
    {
@@ -1113,14 +1101,6 @@
    },
    {
     "name": "CoreLogic",
-    "count": 3
-   },
-   {
-    "name": "Delft University of Technology",
-    "count": 3
-   },
-   {
-    "name": "Deltares",
     "count": 3
    },
    {
@@ -1224,10 +1204,6 @@
     "count": 3
    },
    {
-    "name": "MSCI",
-    "count": 3
-   },
-   {
     "name": "Massachusetts Institute of Technology",
     "count": 3
    },
@@ -1284,10 +1260,6 @@
     "count": 3
    },
    {
-    "name": "Pacific Gas & Electric",
-    "count": 3
-   },
-   {
     "name": "Principles for Responsible Banking",
     "count": 3
    },
@@ -1328,10 +1300,6 @@
     "count": 3
    },
    {
-    "name": "The Lightsmith Group",
-    "count": 3
-   },
-   {
     "name": "US Army Corps of Engineers",
     "count": 3
    },
@@ -1353,6 +1321,10 @@
    },
    {
     "name": "University of Alabama Center for Risk and Insurance Research",
+    "count": 3
+   },
+   {
+    "name": "University of California",
     "count": 3
    },
    {
@@ -1412,10 +1384,6 @@
     "count": 2
    },
    {
-    "name": "AiDash",
-    "count": 2
-   },
-   {
     "name": "Altadena Collective",
     "count": 2
    },
@@ -1452,11 +1420,11 @@
     "count": 2
    },
    {
-    "name": "Arizona State University",
+    "name": "Arch Capital",
     "count": 2
    },
    {
-    "name": "Artemis.bm",
+    "name": "Arizona State University",
     "count": 2
    },
    {
@@ -1473,6 +1441,10 @@
    },
    {
     "name": "Barclays",
+    "count": 2
+   },
+   {
+    "name": "Beazley",
     "count": 2
    },
    {
@@ -1501,10 +1473,6 @@
    },
    {
     "name": "CCRIF SPC",
-    "count": 2
-   },
-   {
-    "name": "CDEMA",
     "count": 2
    },
    {
@@ -1660,7 +1628,15 @@
     "count": 2
    },
    {
+    "name": "Delft University of Technology",
+    "count": 2
+   },
+   {
     "name": "Delos",
+    "count": 2
+   },
+   {
+    "name": "Deltares",
     "count": 2
    },
    {
@@ -1768,10 +1744,6 @@
     "count": 2
    },
    {
-    "name": "Germania Insurance",
-    "count": 2
-   },
-   {
     "name": "Global Facility for Disaster Reduction and Recovery (GFDRR)",
     "count": 2
    },
@@ -1792,19 +1764,11 @@
     "count": 2
    },
    {
-    "name": "Groupama",
-    "count": 2
-   },
-   {
     "name": "HR&A Advisors",
     "count": 2
    },
    {
     "name": "Hail No",
-    "count": 2
-   },
-   {
-    "name": "Hartford Fire Insurance",
     "count": 2
    },
    {
@@ -1928,7 +1892,7 @@
     "count": 2
    },
    {
-    "name": "MAPFRE Re",
+    "name": "MSCI",
     "count": 2
    },
    {
@@ -1949,10 +1913,6 @@
    },
    {
     "name": "Miami-Dade County Office of Resilience",
-    "count": 2
-   },
-   {
-    "name": "Migdal Insurance",
     "count": 2
    },
    {
@@ -1981,10 +1941,6 @@
    },
    {
     "name": "National Association of Realtors",
-    "count": 2
-   },
-   {
-    "name": "National Center for Atmospheric Research",
     "count": 2
    },
    {
@@ -2056,7 +2012,7 @@
     "count": 2
    },
    {
-    "name": "Oregon State University",
+    "name": "Pacific Gas & Electric",
     "count": 2
    },
    {
@@ -2117,10 +2073,6 @@
    },
    {
     "name": "Redfin",
-    "count": 2
-   },
-   {
-    "name": "Refinitiv",
     "count": 2
    },
    {
@@ -2208,10 +2160,6 @@
     "count": 2
    },
    {
-    "name": "Steve Evans Ltd.",
-    "count": 2
-   },
-   {
     "name": "Swedish International Development Cooperation Agency",
     "count": 2
    },
@@ -2225,6 +2173,10 @@
    },
    {
     "name": "The Geneva Association",
+    "count": 2
+   },
+   {
+    "name": "The Lightsmith Group",
     "count": 2
    },
    {
@@ -2520,10 +2472,6 @@
     "count": 1
    },
    {
-    "name": "ASTM International",
-    "count": 1
-   },
-   {
     "name": "AXA Climate",
     "count": 1
    },
@@ -2576,6 +2524,10 @@
     "count": 1
    },
    {
+    "name": "AiDash",
+    "count": 1
+   },
+   {
     "name": "Air Liquide",
     "count": 1
    },
@@ -2612,15 +2564,7 @@
     "count": 1
    },
    {
-    "name": "American Association of State Highway and Transportation Officials",
-    "count": 1
-   },
-   {
     "name": "American Coastal Insurance",
-    "count": 1
-   },
-   {
-    "name": "American Concrete Institute",
     "count": 1
    },
    {
@@ -2709,6 +2653,10 @@
    },
    {
     "name": "Army Corps of Engineers",
+    "count": 1
+   },
+   {
+    "name": "Artemis.bm",
     "count": 1
    },
    {
@@ -2836,10 +2784,6 @@
     "count": 1
    },
    {
-    "name": "Berhampur University",
-    "count": 1
-   },
-   {
     "name": "Berkeley",
     "count": 1
    },
@@ -2928,10 +2872,6 @@
     "count": 1
    },
    {
-    "name": "Brennan Center for Justice",
-    "count": 1
-   },
-   {
     "name": "Bristol Bay Native Association",
     "count": 1
    },
@@ -3016,10 +2956,6 @@
     "count": 1
    },
    {
-    "name": "CAPRADE",
-    "count": 1
-   },
-   {
     "name": "CARE International",
     "count": 1
    },
@@ -3032,7 +2968,7 @@
     "count": 1
    },
    {
-    "name": "CEPREDENAC",
+    "name": "CDEMA",
     "count": 1
    },
    {
@@ -3160,10 +3096,6 @@
     "count": 1
    },
    {
-    "name": "Campus Mérida",
-    "count": 1
-   },
-   {
     "name": "Canadian Institute of Actuaries",
     "count": 1
    },
@@ -3225,10 +3157,6 @@
    },
    {
     "name": "Center for Public Enterprise",
-    "count": 1
-   },
-   {
-    "name": "Center for Research and Advanced Studies",
     "count": 1
    },
    {
@@ -3480,10 +3408,6 @@
     "count": 1
    },
    {
-    "name": "Climate.us",
-    "count": 1
-   },
-   {
     "name": "ClimateWise",
     "count": 1
    },
@@ -3577,10 +3501,6 @@
    },
    {
     "name": "Commodity Futures Trading Commission (CFTC)",
-    "count": 1
-   },
-   {
-    "name": "Commonwealth Scientific Industrial Research Organisation",
     "count": 1
    },
    {
@@ -3716,10 +3636,6 @@
     "count": 1
    },
    {
-    "name": "Covéa",
-    "count": 1
-   },
-   {
     "name": "Covéa Group",
     "count": 1
    },
@@ -3792,15 +3708,7 @@
     "count": 1
    },
    {
-    "name": "Data Foundation",
-    "count": 1
-   },
-   {
     "name": "Data for Progress",
-    "count": 1
-   },
-   {
-    "name": "Davis",
     "count": 1
    },
    {
@@ -3948,10 +3856,6 @@
     "count": 1
    },
    {
-    "name": "EcoAdapt",
-    "count": 1
-   },
-   {
     "name": "Ecole des Ponts ParisTech",
     "count": 1
    },
@@ -3981,10 +3885,6 @@
    },
    {
     "name": "Elemental Impact",
-    "count": 1
-   },
-   {
-    "name": "Elkhorn Slough National Estuarine Research Reserve",
     "count": 1
    },
    {
@@ -4025,10 +3925,6 @@
    },
    {
     "name": "Environmental Change Institute",
-    "count": 1
-   },
-   {
-    "name": "Environmental Data and Governance Initiative",
     "count": 1
    },
    {
@@ -4097,10 +3993,6 @@
    },
    {
     "name": "European Space Agency",
-    "count": 1
-   },
-   {
-    "name": "European Union (Horizon Europe)",
     "count": 1
    },
    {
@@ -4464,6 +4356,10 @@
     "count": 1
    },
    {
+    "name": "Germania Insurance",
+    "count": 1
+   },
+   {
     "name": "Glacier Monitoring in Switzerland (GLAMOS)",
     "count": 1
    },
@@ -4505,10 +4401,6 @@
    },
    {
     "name": "Global Infrastructure Facility",
-    "count": 1
-   },
-   {
-    "name": "Global Reporting Initiative",
     "count": 1
    },
    {
@@ -4608,6 +4500,10 @@
     "count": 1
    },
    {
+    "name": "Groupama",
+    "count": 1
+   },
+   {
     "name": "Grupo Bimbo",
     "count": 1
    },
@@ -4656,6 +4552,10 @@
     "count": 1
    },
    {
+    "name": "Hartford Fire Insurance",
+    "count": 1
+   },
+   {
     "name": "Harvard Graduate School of Design",
     "count": 1
    },
@@ -4665,10 +4565,6 @@
    },
    {
     "name": "Harvard Law School Forum on Corporate Governance",
-    "count": 1
-   },
-   {
-    "name": "Harvard Library Innovation Lab",
     "count": 1
    },
    {
@@ -4705,10 +4601,6 @@
    },
    {
     "name": "High-Level Panel for a Sustainable Ocean Economy",
-    "count": 1
-   },
-   {
-    "name": "Hog Island Oyster Company",
     "count": 1
    },
    {
@@ -4885,10 +4777,6 @@
    },
    {
     "name": "Iberdrola",
-    "count": 1
-   },
-   {
-    "name": "Iberostar Hotels",
     "count": 1
    },
    {
@@ -5268,10 +5156,6 @@
     "count": 1
    },
    {
-    "name": "Kedge Business School",
-    "count": 1
-   },
-   {
     "name": "Keller Williams Gulf Coast",
     "count": 1
    },
@@ -5472,6 +5356,10 @@
     "count": 1
    },
    {
+    "name": "MAPFRE Re",
+    "count": 1
+   },
+   {
     "name": "MDB Task Force on Mobilization",
     "count": 1
    },
@@ -5620,6 +5508,10 @@
     "count": 1
    },
    {
+    "name": "Migdal Insurance",
+    "count": 1
+   },
+   {
     "name": "Mila Quebec AI Institute",
     "count": 1
    },
@@ -5661,10 +5553,6 @@
    },
    {
     "name": "Monash University",
-    "count": 1
-   },
-   {
-    "name": "Mote Marine Laboratory",
     "count": 1
    },
    {
@@ -5792,19 +5680,15 @@
     "count": 1
    },
    {
-    "name": "National Academies of Sciences",
-    "count": 1
-   },
-   {
     "name": "National Adaptation Forum",
     "count": 1
    },
    {
-    "name": "National Center for Climate Change Strategy and International Cooperation",
+    "name": "National Center for Atmospheric Research",
     "count": 1
    },
    {
-    "name": "National Center for Ecological Analysis and Synthesis",
+    "name": "National Center for Climate Change Strategy and International Cooperation",
     "count": 1
    },
    {
@@ -6044,15 +5928,7 @@
     "count": 1
    },
    {
-    "name": "New York Legislature",
-    "count": 1
-   },
-   {
     "name": "New York Metropolitan Transportation Authority",
-    "count": 1
-   },
-   {
-    "name": "New York State",
     "count": 1
    },
    {
@@ -6188,10 +6064,6 @@
     "count": 1
    },
    {
-    "name": "Open Environment Data Project",
-    "count": 1
-   },
-   {
     "name": "OpinioJuris",
     "count": 1
    },
@@ -6201,6 +6073,10 @@
    },
    {
     "name": "Orca Sciences LLC",
+    "count": 1
+   },
+   {
+    "name": "Oregon State University",
     "count": 1
    },
    {
@@ -6249,10 +6125,6 @@
    },
    {
     "name": "PBL Netherlands Environmental Assessment Agency",
-    "count": 1
-   },
-   {
-    "name": "PBS",
     "count": 1
    },
    {
@@ -6488,10 +6360,6 @@
     "count": 1
    },
    {
-    "name": "Public Environmental Data Partners",
-    "count": 1
-   },
-   {
     "name": "Public Financial Management",
     "count": 1
    },
@@ -6596,14 +6464,6 @@
     "count": 1
    },
    {
-    "name": "RILEM",
-    "count": 1
-   },
-   {
-    "name": "RMAGIR",
-    "count": 1
-   },
-   {
     "name": "RRG Capital Management",
     "count": 1
    },
@@ -6677,6 +6537,10 @@
    },
    {
     "name": "Reconstruction and Resiliency",
+    "count": 1
+   },
+   {
+    "name": "Refinitiv",
     "count": 1
    },
    {
@@ -6780,10 +6644,6 @@
     "count": 1
    },
    {
-    "name": "S.B.R. Government Women's College",
-    "count": 1
-   },
-   {
     "name": "SCAPE",
     "count": 1
    },
@@ -6793,10 +6653,6 @@
    },
    {
     "name": "SEC (U.S. Securities and Exchange Commission)",
-    "count": 1
-   },
-   {
-    "name": "SECORE International",
     "count": 1
    },
    {
@@ -6856,15 +6712,7 @@
     "count": 1
    },
    {
-    "name": "Santa Barbara",
-    "count": 1
-   },
-   {
     "name": "Santa Cruz",
-    "count": 1
-   },
-   {
-    "name": "Science for Nature and People Partnership",
     "count": 1
    },
    {
@@ -7068,7 +6916,7 @@
     "count": 1
    },
    {
-    "name": "Stevens Institute of Technology",
+    "name": "Steve Evans Ltd.",
     "count": 1
    },
    {
@@ -7125,10 +6973,6 @@
    },
    {
     "name": "SweetSense Inc.",
-    "count": 1
-   },
-   {
-    "name": "Swinomish Indian Tribal Community",
     "count": 1
    },
    {
@@ -7332,10 +7176,6 @@
     "count": 1
    },
    {
-    "name": "The Pennsylvania State University",
-    "count": 1
-   },
-   {
     "name": "The Phoenix Group",
     "count": 1
    },
@@ -7349,10 +7189,6 @@
    },
    {
     "name": "The Urban Resilience Fund (TURF)",
-    "count": 1
-   },
-   {
-    "name": "Thomson Reuters (ASSET4)",
     "count": 1
    },
    {
@@ -7429,10 +7265,6 @@
    },
    {
     "name": "Travelers Insurance Institute",
-    "count": 1
-   },
-   {
-    "name": "Trilliant Health",
     "count": 1
    },
    {
@@ -7852,10 +7684,6 @@
     "count": 1
    },
    {
-    "name": "University of Massachusetts Boston",
-    "count": 1
-   },
-   {
     "name": "University of Melbourne",
     "count": 1
    },
@@ -7876,19 +7704,11 @@
     "count": 1
    },
    {
-    "name": "University of Namibia",
-    "count": 1
-   },
-   {
     "name": "University of Nebraska",
     "count": 1
    },
    {
     "name": "University of New Haven",
-    "count": 1
-   },
-   {
-    "name": "University of New South Wales",
     "count": 1
    },
    {
@@ -7920,10 +7740,6 @@
     "count": 1
    },
    {
-    "name": "University of Rhode Island",
-    "count": 1
-   },
-   {
     "name": "University of South Carolina",
     "count": 1
    },
@@ -7945,10 +7761,6 @@
    },
    {
     "name": "University of Texas School of Public Affairs",
-    "count": 1
-   },
-   {
-    "name": "University of Toronto",
     "count": 1
    },
    {
@@ -8008,10 +7820,6 @@
     "count": 1
    },
    {
-    "name": "Van Oord Dredging and Marine Contractors",
-    "count": 1
-   },
-   {
     "name": "Vanderbilt University",
     "count": 1
    },
@@ -8045,10 +7853,6 @@
    },
    {
     "name": "Volatility and Risk Institute at NYU Stern",
-    "count": 1
-   },
-   {
-    "name": "Volkswagen",
     "count": 1
    },
    {
@@ -8243,11 +8047,11 @@
   "access": [
    {
     "name": "source",
-    "count": 819
+    "count": 803
    },
    {
     "name": "paywall",
-    "count": 57
+    "count": 56
    }
   ]
  },
@@ -15612,46 +15416,6 @@
    "publisher": "World Bank"
   },
   {
-   "nnn": 139,
-   "title": "2026 Behavioral Health Report",
-   "authors": "Katie Patton, Clara Petrucelli, Maggie Jackson, Austin Miller, Allison Oakes",
-   "date": "2026-04-20",
-   "year": 2026,
-   "resource_type": "Report",
-   "themes": [
-    "Resilience Returns & the Economic Case"
-   ],
-   "geographies": [
-    "US"
-   ],
-   "institutions": [
-    "Trilliant Health"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.trillianthealth.com/market-research/reports/2026-behavioral-health-report?utm_source=linkedin&utm_medium=paid&utm_campaign=2026%20Behavioral%20Health%20Report&hsa_acc=506296765&hsa_cam=973806283&hsa_grp=608705543&hsa_ad=1215707853&hsa_net=linkedin&hsa_ver=3&li_fat_id=cd629835-e14d-4f73-9188-f5f7713cb31b#intro",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "The 2026 Behavioral Health Report highlights a significant worsening of the behavioral health crisis in the U.S. since the COVID-19 pandemic, with nearly one in four adults experiencing mental illness and drastic increases in substance use mortality. It underscores disparities in treatment access, particularly among young adults and multiracial individuals, while emphasizing the rising demand for telehealth services amidst a backdrop of provider shortages and burnout. The projected economic impact of untreated mental health issues is substantial, calling for a coordinated response to enhance accessibility and effectiveness in behavioral health services.",
-   "insights": [
-    "The prevalence of mental illness has increased by 5.7 percentage points, affecting nearly 23.4% of adults in 2024.",
-    "Telehealth for behavioral health treatment accounted for 65.6% of all telehealth visits in 2024, representing a significant shift in care delivery.",
-    "Untreated mental illness is projected to impose a substantial economic burden on the U.S., estimated to exceed $477.5 billion annually.",
-    "Over 65% of adults cite financial barriers as a primary obstacle to accessing behavioral health services.",
-    "The shortage of psychiatrists is acute, with less than 10% of behavioral health providers being MDs or DOs, primarily led by master-level clinicians.",
-    "Emergency department visits for alcohol and substance use disorders grew from 33.8% to 39.1% between 2018 and 2024."
-   ],
-   "keywords": [
-    "mental health",
-    "substance use",
-    "telehealth",
-    "provider shortages",
-    "economic burden"
-   ],
-   "has_attachment": true,
-   "publisher": "Trilliant Health"
-  },
-  {
    "nnn": 1002,
    "title": "Climate Resilience Isn't Just Good PR, It's Basic Economics",
    "authors": "RealClearMarkets",
@@ -17023,65 +16787,6 @@
    "publisher": "The Epicenter"
   },
   {
-   "nnn": 757,
-   "title": "The Federal Climate Retreat and Rise of a New Adaptation Ecosystem",
-   "authors": "Marissa Knodel",
-   "date": "2026-03-13",
-   "year": 2026,
-   "resource_type": "News Article / Blog Post",
-   "themes": [
-    "Federal Resilience Policy & Funding",
-    "Climate Risk Data / Models / Analytics"
-   ],
-   "geographies": [
-    "US"
-   ],
-   "institutions": [
-    "The Resiliency Company",
-    "National Oceanic and Atmospheric Administration",
-    "Federal Emergency Management Agency",
-    "National Center for Atmospheric Research",
-    "Center for Climate and Energy Solutions (C2ES)",
-    "National Academies of Sciences",
-    "Public Environmental Data Partners",
-    "Environmental Data and Governance Initiative",
-    "Open Environment Data Project",
-    "Harvard Library Innovation Lab",
-    "Climate Central",
-    "Data Foundation",
-    "Climate.us",
-    "Georgetown Climate Center",
-    "Probable Futures",
-    "EcoAdapt"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.epicenterinsights.com/the-federal-climate-retreat-and-rise-of-a-new-adaptation-ecosystem/",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "Marissa Knodel describes how federal withdrawal from climate science and adaptation under the Trump administration, including retiring NOAA's billion-dollar disaster database and halting the National Climate Assessment, has left communities with a data and coordination gap. She documents a decentralized ecosystem forming in response across four spheres: preserving federal climate data, state and local resilience policy, climate literacy, and new networks for coordination. The piece closes with recommendations to protect databases, increase non-federal research funding and insulate climate programs from political swings.",
-   "insights": [
-    "The administration dismissed more than 400 scientific experts and authors, halting the next National Climate Assessment, and announced plans to close climate research programs at NCAR.",
-    "A coalition including Public Environmental Data Partners and Harvard's Library Innovation Lab has worked to preserve over 311,000 federal datasets.",
-    "Climate Central relaunched a version of NOAA's disaster database, and Climate.us was co-founded by former Climate.gov editor Rebecca Lindsey after she left in February 2025.",
-    "The Georgetown Climate Center tracker shows 12 states with Chief Resilience Officers, a statewide resilience plan in New York and a State Resilience Office funded in Maine."
-   ],
-   "keywords": [
-    "federal climate retreat",
-    "climate adaptation",
-    "climate data preservation",
-    "National Climate Assessment",
-    "NOAA",
-    "FEMA",
-    "state resilience policy",
-    "Chief Resilience Officers",
-    "climate literacy",
-    "adaptation networks"
-   ],
-   "has_attachment": false,
-   "publisher": "The Epicenter"
-  },
-  {
    "nnn": 278,
    "title": "S&P Global Ratings: Global Sustainable Bond Market to Consolidate in 2026 at $800-900 Billion",
    "authors": "",
@@ -17400,48 +17105,6 @@
    ],
    "has_attachment": false,
    "publisher": "Houma Times"
-  },
-  {
-   "nnn": 126,
-   "title": "Global Debt Report 2026: Sustaining Debt Market Resilience Under Growing Pressure",
-   "authors": "",
-   "date": "2026-03-04",
-   "year": 2026,
-   "resource_type": "Report",
-   "themes": [
-    "Adaptation Finance Flows & Capital Mobilization"
-   ],
-   "geographies": [
-    "Global"
-   ],
-   "institutions": [
-    "OECD"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.oecd.org/en/publications/global-debt-report-2026_e9d80efd-en.html",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "The Global Debt Report 2026 analyzes the resilience of global debt markets under increasing pressure from historical borrowing levels, shifting investor behaviors, and rising interest rates. With sovereign and corporate debts reaching record highs, the reliance on short-term funding has intensified, increasing refinancing risks. The report highlights the critical impacts of macroeconomic factors, including inflation and geopolitical tensions, on market stability and liquidity, while also noting the transformations in investor profiles and the growing role of non-bank financial institutions.",
-   "insights": [
-    "Global sovereign borrowing is projected to reach USD 18 trillion in 2026, with refinancing requirements at an all-time high for OECD countries.",
-    "Corporate borrowing levels have surged to USD 13.7 trillion, driven by capital-intensive demands, especially in the AI sector.",
-    "There is a significant increase in the reliance on Treasury bills for funding, reflecting a shift towards shorter maturities, which elevates refinancing risks.",
-    "Despite rising interest rates, corporate credit spreads remain low due to improved liquidity rather than enhanced credit quality.",
-    "A structural shift in the investor base is occurring, with more price-sensitive investors emerging, which may compromise market stability.",
-    "Elevated real yields signal concerns regarding the sustainability of fiscal paths, with median 10-year real yields reaching approximately 1.5%.",
-    "The presence of hedge funds in the bond markets is growing, potentially increasing liquidity but also raising volatility risks during market stress.",
-    "Governments and corporations are adjusting their debt issuance strategies towards shorter maturities, impacting risk management and payment burdens."
-   ],
-   "keywords": [
-    "debt sustainability",
-    "market stability",
-    "investor behavior",
-    "liquidity",
-    "geopolitical risks"
-   ],
-   "has_attachment": true,
-   "publisher": "OECD"
   },
   {
    "nnn": 755,
@@ -20642,72 +20305,6 @@
    ],
    "has_attachment": false,
    "publisher": "Swiss Re"
-  },
-  {
-   "nnn": 823,
-   "title": "Q4 2025 Catastrophe Bond & ILS Market Report",
-   "authors": "Artemis.bm",
-   "date": "2026-01-01",
-   "year": 2026,
-   "resource_type": "Report",
-   "themes": [
-    "Insurance / Risk Transfer",
-    "Capital Markets / Credit / Risk Pricing"
-   ],
-   "geographies": [
-    "Global",
-    "US",
-    "California",
-    "Florida",
-    "Texas",
-    "North Carolina"
-   ],
-   "institutions": [
-    "Artemis.bm",
-    "Steve Evans Ltd.",
-    "Appleby",
-    "California FAIR Plan",
-    "Beazley",
-    "Chubb",
-    "Hannover Re",
-    "Hartford Fire Insurance",
-    "Migdal Insurance",
-    "Germania Insurance",
-    "MAPFRE Re",
-    "Covéa",
-    "Groupama",
-    "Arch Capital"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.artemis.bm/news/catastrophe-bond-issuance-breaks-q4-and-full-year-records-market-grows-24-report/",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "The Artemis Q4 and full-year 2025 report documents the most active year in catastrophe bond history, with a record $25.6 billion of new issuance taking the outstanding market to a record $61.3 billion at year-end, growth of 24%. It analyses Q4 issuance of over $7 billion by trigger, peril, expected loss and pricing, records 15 new sponsors in 2025, and includes commentary from Appleby on expected continued momentum into 2026. Notable deals include the California FAIR Plan's $750 million wildfire bond and Beazley's $300 million cyber bond.",
-   "insights": [
-    "Full-year 2025 issuance reached a record $25.6 billion, up 45% year-on-year, and the first year above $20 billion.",
-    "The outstanding market grew by $11.9 billion, or 24%, to $61.3 billion at year-end 2025.",
-    "2025 saw 15 new sponsors, an annual record, including four first-time entrants in Q4.",
-    "The California FAIR Plan issued the largest ever wildfire cat bond, a $750 million deal, in Q4 2025.",
-    "Indemnity triggers accounted for 76%, or $5.3 billion, of Q4 issuance, and industry loss triggers 19%; Hannover Re's $240 million US earthquake deal used a parametric trigger.",
-    "Beazley sponsored the largest ever cyber cat bond at $300 million, and scheduled 2026 maturities are almost $14.7 billion."
-   ],
-   "keywords": [
-    "catastrophe bonds",
-    "insurance-linked securities",
-    "record issuance",
-    "California FAIR Plan",
-    "wildfire cat bond",
-    "cyber cat bond",
-    "indemnity trigger",
-    "parametric trigger",
-    "expected loss",
-    "reinsurance capital",
-    "new sponsors",
-    "risk transfer"
-   ],
-   "has_attachment": true,
-   "publisher": "Artemis"
   },
   {
    "nnn": 822,
@@ -28241,57 +27838,6 @@
    "publisher": "The Epicenter"
   },
   {
-   "nnn": 920,
-   "title": "Climate-Resilient Ports and Waterborne Transport Systems: Current Status and Future Prospects",
-   "authors": "Nadia Pourmohammad-Zia; Mark van Koningsveld",
-   "date": "2025-08-26",
-   "year": 2025,
-   "resource_type": "Academic Paper",
-   "themes": [
-    "Infrastructure & Real Estate Resilience",
-    "Climate Risk Data / Models / Analytics"
-   ],
-   "geographies": [
-    "Global",
-    "Europe",
-    "US"
-   ],
-   "institutions": [
-    "Delft University of Technology",
-    "Van Oord Dredging and Marine Contractors",
-    "European Union (Horizon Europe)",
-    "Deltares"
-   ],
-   "permissions": "Open Access",
-   "url": "https://arxiv.org/pdf/2508.19387",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This systematic review examines research on climate resilience in ports and their connected waterborne transport systems, covering 56 papers published from 2015 to 2025. It finds that research emphasises port infrastructure over supply chain resilience, gives limited attention to drought and compound events, and relies mainly on descriptive analysis and case studies. Advanced technologies such as digital twins, artificial intelligence and satellite monitoring remain underused, and research output is geographically uneven. The paper calls for systems-based approaches that integrate infrastructure, operations and supply chains, supported by participatory modelling and empirical validation.",
-   "insights": [
-    "The search yielded 131 papers; screening and reference-list browsing produced a final set of 56 papers.",
-    "The United States leads research output with 21 papers, followed by the Netherlands with 10, Spain with 7 and the United Kingdom with 6.",
-    "43% of papers focus on infrastructure, 39% on operations and 13% on whole supply chain resilience; port collaboration appears in only three papers.",
-    "33 of 56 papers take a general view of climate disruption; 16 address sea level rise and flooding, while only five address drought.",
-    "Four EU projects (CLARION, SAFARI Ports, CRISTAL and ReNEW) are cited as testing technologies such as digital twins for port and inland waterway resilience; CRISTAL aims to maintain 50% system capacity under extreme weather."
-   ],
-   "keywords": [
-    "ports",
-    "inland waterways",
-    "waterborne transport",
-    "climate resilience",
-    "systematic review",
-    "drought",
-    "sea level rise",
-    "digital twins",
-    "supply chain resilience",
-    "resilience indicators",
-    "PRISMA"
-   ],
-   "has_attachment": true,
-   "publisher": "arXiv"
-  },
-  {
    "nnn": 103,
    "title": "Global Landscape of Climate Finance 2025",
    "authors": "Baysa Naran, Varun Shankar, Pedro de Aragão Fernandes, James Dixon, Joe Burnett, Sasha Abraham, Sean Stout, Jake Connolly, Costanza Strinati",
@@ -31721,56 +31267,6 @@
    "publisher": "Consumer Federation of America"
   },
   {
-   "nnn": 707,
-   "title": "Ready and Resilient Americas",
-   "authors": "Inter-American Development Bank",
-   "date": "2025-03-29",
-   "year": 2025,
-   "resource_type": "Initiative / Finance Model",
-   "themes": [
-    "Insurance / Risk Transfer",
-    "Climate Risk Data / Models / Analytics",
-    "Adaptation Finance Flows & Capital Mobilization"
-   ],
-   "geographies": [
-    "Latin America",
-    "Caribbean"
-   ],
-   "institutions": [
-    "Inter-American Development Bank",
-    "IDB Invest",
-    "CEPREDENAC",
-    "CDEMA",
-    "CAPRADE",
-    "RMAGIR"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.iadb.org/en/who-we-are/topics/disaster-risk-management/initiatives/ready-and-resilient-americas",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "The IDB Group's page for Ready and Resilient Americas, a regional program to strengthen disaster resilience in Latin America and the Caribbean from 2025 to 2030. The IDB plans $10 million in non-reimbursable financing across three action areas: data for resilience, a regional response alliance, and financial solutions for risk transfer and resilience investment. It was launched on March 29, 2025 at the IDB and IDB Invest Annual Meetings in Santiago, Chile.",
-   "insights": [
-    "The IDB plans $10 million in non-reimbursable financing for the program between 2025 and 2030.",
-    "Its three action areas are data for resilience, a regional response alliance, and financial solutions to invest in resilience, transfer risk and secure assets.",
-    "The IDB cites $1.1 billion approved in risk programs and $4 billion in loans with flexible repayment clauses in the region.",
-    "The program convenes subregional disaster forums including CEPREDENAC, CDEMA, CAPRADE and RMAGIR.",
-    "It was launched on March 29, 2025 at the IDB and IDB Invest Annual Meetings in Santiago, Chile."
-   ],
-   "keywords": [
-    "Inter-American Development Bank",
-    "disaster risk management",
-    "Latin America and the Caribbean",
-    "regional program",
-    "risk transfer",
-    "disaster risk data",
-    "preparedness",
-    "non-reimbursable financing"
-   ],
-   "has_attachment": false,
-   "publisher": "Inter-American Development Bank"
-  },
-  {
    "nnn": 177,
    "title": "‘Not If, but When’: Cities Face Rising Climate Risk as Downgrade Jolts U.S. Municipal Bonds",
    "authors": "Gaye Taylor",
@@ -33620,60 +33116,6 @@
    "publisher": "Nature"
   },
   {
-   "nnn": 936,
-   "title": "Financial Inclusion and Financial Resilience: Insights from Current Literature and Future Research Agenda Through Bibliometric and Content Analysis Approach",
-   "authors": "Maheswar Sethi; Chandrika Prasad Das; Suman Bindu; Tushar Bisoyi",
-   "date": "2025-01-01",
-   "year": 2025,
-   "resource_type": "Academic Paper",
-   "themes": [
-    "Resilience Returns & the Economic Case"
-   ],
-   "geographies": [
-    "Global",
-    "Asia",
-    "Africa"
-   ],
-   "institutions": [
-    "Berhampur University",
-    "S.B.R. Government Women's College",
-    "World Bank",
-    "Kedge Business School",
-    "University of Namibia",
-    "University of New South Wales"
-   ],
-   "permissions": "Paywall / Proprietary",
-   "url": "https://link.springer.com/article/10.1007/s43621-025-00997-1",
-   "access": "paywall",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This review applies bibliometric and content analysis to 62 studies, published from 2009 to 2024, that address both financial inclusion and financial resilience. It maps publication growth, influential authors, journals, institutions and countries, and keyword clusters. It finds the field is small, fast growing since 2022 and weakly collaborative, with few studies on emerging economies including India. It identifies digital financial inclusion, fishing communities and people with uncertain incomes as under-researched.",
-   "insights": [
-    "The search across six databases yielded 62 documents after removing 41 duplicates, written by 175 authors, with an average of 16.74 citations per article.",
-    "Publications rose from 1 in 2009 and 9 in 2019 to 16 in 2023 and 16 in 2024 up to the collection date.",
-    "China (16 documents), the USA (10), India (9) and Malaysia (9) are the most productive countries.",
-    "Khan (2012), Financial Inclusion and Financial Stability: Are They Two Sides of the Same Coin?, is the most cited document with 306 citations.",
-    "By Lotka's law, 172 of 175 authors (98%) published only one paper in the field.",
-    "Keyword trend analysis shows economic resilience, COVID-19, microfinance and climate resilience emerging from 2024."
-   ],
-   "keywords": [
-    "financial inclusion",
-    "financial resilience",
-    "digital financial inclusion",
-    "bibliometric analysis",
-    "content analysis",
-    "economic resilience",
-    "microfinance",
-    "financial literacy",
-    "VOSviewer",
-    "fishing communities",
-    "India",
-    "SDGs"
-   ],
-   "has_attachment": false,
-   "publisher": "Springer"
-  },
-  {
    "nnn": 933,
    "title": "Near-Term Benefits from Investment in Climate Adaptation Complement Long-Term Economic Returns from Emissions Reduction",
    "authors": "Lei Duan; Angelo Carlino; Ken Caldeira",
@@ -35473,51 +34915,6 @@
    "publisher": "Quantified Ventures"
   },
   {
-   "nnn": 7,
-   "title": "Adaptation Finance and Investment",
-   "authors": "",
-   "date": "2025-01-01",
-   "year": 2025,
-   "resource_type": "Initiative / Finance Model",
-   "themes": [
-    "Adaptation Finance Flows & Capital Mobilization"
-   ],
-   "geographies": [
-    "Africa",
-    "Asia"
-   ],
-   "institutions": [
-    "World Resources Institute"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.wri.org/initiatives/adaptation-finance",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "The World Resources Institute's Adaptation Finance and Investment initiative focuses on integrating climate risks into financial and decision-making frameworks. Despite the economic benefits of adaptation, substantial financing is lacking, particularly in vulnerable countries. The initiative aims to enhance adaptation investments by collaborating with governments, private sectors, and financial institutions, supporting capacity-building, innovating financial instruments, and conducting essential research.",
-   "insights": [
-    "Every dollar invested in climate adaptation can yield returns of $2 to $10 across various sectors.",
-    "Many entities are not currently incorporating climate risks into their financial decisions.",
-    "Vulnerable countries often lack the capacity to make necessary adaptation investments.",
-    "WRI is developing programs to build long-term capacity within ministries in vulnerable countries.",
-    "A university curriculum initiative is in place to promote climate risk management education.",
-    "The Coalition for Climate Resilient Investment (CCRI) aims to mobilize private sector adaptation finance.",
-    "Innovative financial instruments are being developed to enhance private sector engagement in climate adaptation.",
-    "Research is ongoing to analyze the economics of adaptation investments and their benefits.",
-    "WRI collaborates with the IMF and World Bank to assist countries in managing climate risks.",
-    "Efforts are underway to align climate investments with international climate agreements."
-   ],
-   "keywords": [
-    "financial investment",
-    "capacity building",
-    "risk management",
-    "economic analysis",
-    "sustainable development"
-   ],
-   "has_attachment": false,
-   "publisher": "World Resources Institute"
-  },
-  {
    "nnn": 869,
    "title": "The 2024 Year In Review For Resiliency",
    "authors": "The Epicenter; Serena Shi; Alison Smart; Nabig Chaudhry; Shruti Shah; Matt Posner; Emilie Mazzacurati; Carolyn Kousky; Nick Wobbrock; Louie Woodall; Joe Rozza",
@@ -36154,62 +35551,6 @@
    "publisher": "The Epicenter"
   },
   {
-   "nnn": 946,
-   "title": "Concrete Infrastructure: Recent Advancements and Needs with a Focus on North America",
-   "authors": "P. Castro-Borges; O.B. Isgor; I.G. Ogunsanya; D.K. Panesar; P. Suraneni; J. Weiss",
-   "date": "2024-11-15",
-   "year": 2024,
-   "resource_type": "Academic Paper",
-   "themes": [
-    "Infrastructure & Real Estate Resilience"
-   ],
-   "geographies": [
-    "US",
-    "Latin America"
-   ],
-   "institutions": [
-    "Center for Research and Advanced Studies",
-    "Campus Mérida",
-    "Oregon State University",
-    "University of Toronto",
-    "University of Miami",
-    "RILEM",
-    "American Association of State Highway and Transportation Officials",
-    "ASTM International",
-    "American Concrete Institute",
-    "Intergovernmental Panel on Climate Change"
-   ],
-   "permissions": "Open Access",
-   "url": "https://doi.org/10.21809/rilemtechlett.2024.191",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This technical letter reviews how chlorides from deicing salts, marine exposure and admixed seawater damage reinforced concrete infrastructure across Mexico, the USA and Canada, at a time when specifications are moving from prescriptive to performance-based and clinker content is being cut to reduce carbon emissions. It explains the calcium oxychloride reaction behind joint damage in pavements, chloride zonation in marine concrete, corrosion threshold uncertainty for steel and stainless steel rebar, and the modelling tools now used for service-life prediction. It identifies research needs including long-term durability of novel cements and the effect of climate change on temperature, sea level and flooding, and therefore on chloride exposure and corrosion.",
-   "insights": [
-    "Concrete pavements damaged by deicing salt have needed substantial repairs at 10-15 years rather than 35 to 50 years, traced to calcium oxychloride (CAOXY) formation from CaCl2 and MgCl2.",
-    "Field examinations suggest limiting CAOXY to either 10 g/100 g or 15 g/100 g cement paste to limit damage.",
-    "ACI 318 allows a maximum of 1.00% admixed water-soluble chloride in concrete with conventional reinforcing steel in dry conditions, while ACI PRC 222R gives 0.25% by mass of cementitious material, and efforts are underway to reconcile them.",
-    "Chloride concentrations in Yucatán Peninsula marine exposure fluctuate with seasonal and climate conditions, so an assessment taken at a low-chloride period can give unconservative service-life projections.",
-    "Stainless steel rebar can delay corrosion by decades but has not been widely adopted because of political and economic reluctance to base designs on life cycle analysis."
-   ],
-   "keywords": [
-    "reinforced concrete",
-    "chloride-induced corrosion",
-    "deicing salts",
-    "calcium oxychloride",
-    "marine exposure",
-    "supplementary cementitious materials",
-    "low carbon concrete",
-    "performance-based specifications",
-    "critical chloride threshold",
-    "service life modelling",
-    "climate impacts",
-    "North America"
-   ],
-   "has_attachment": true,
-   "publisher": null
-  },
-  {
    "nnn": 861,
    "title": "Tokio Marine Group Partners With Resilient Cities Network to Accelerate Investments in Urban Resilience",
    "authors": "Resilient Cities Network",
@@ -36386,52 +35727,6 @@
    ],
    "has_attachment": true,
    "publisher": "International Chamber of Commerce"
-  },
-  {
-   "nnn": 715,
-   "title": "The Weekly: Voting, the Candidates, and Climate Disasters",
-   "authors": "The Epicenter",
-   "date": "2024-11-05",
-   "year": 2024,
-   "resource_type": "News Article / Blog Post",
-   "themes": [
-    "Federal Resilience Policy & Funding"
-   ],
-   "geographies": [
-    "US",
-    "North Carolina",
-    "California"
-   ],
-   "institutions": [
-    "The Epicenter",
-    "Brennan Center for Justice",
-    "Federal Emergency Management Agency"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.epicenterinsights.com/voting-the-candidates-and-climate-disasters/",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This short pre-election issue links climate disasters to the 2024 US election through four summarised news items. It reports that North Carolina's voting system proved resilient after Hurricane Helene because of earlier policies such as no-excuse absentee and early voting. It notes that disasters shift political views only slowly, that climate migration is largely missing from immigration debate, and that presidents hold direct power over post-disaster capital allocation through FEMA.",
-   "insights": [
-    "Of 80 early voting sites expected to open in disaster-impacted areas of Western North Carolina, only 4, in Buncombe County, could not open.",
-    "$5 million in state and federal emergency funding was used to support election communications and voting after Helene.",
-    "No single climate disaster shifts attitudes on its own, but cumulative experience can narrow the partisan gap on climate policy.",
-    "Trump indicated curtailing FEMA funds and suggested disaster funding to states could depend on political support, such as withholding wildfire support from California over water allocation.",
-    "Harris gave no explicit disaster or resilience plan but bolstered FEMA funds after Helene and Milton."
-   ],
-   "keywords": [
-    "2024 election",
-    "Hurricane Helene",
-    "voting infrastructure",
-    "North Carolina",
-    "FEMA funding",
-    "disaster politics",
-    "climate migration",
-    "public opinion"
-   ],
-   "has_attachment": false,
-   "publisher": "The Epicenter"
   },
   {
    "nnn": 910,
@@ -37257,60 +36552,6 @@
     "uninsured homes",
     "disaster costs",
     "resilience investment"
-   ],
-   "has_attachment": false,
-   "publisher": "The Epicenter"
-  },
-  {
-   "nnn": 712,
-   "title": "The Weekly: U.S. Bridges, Climate Superfund Bill, and Lahaina Homes Still Standing",
-   "authors": "The Epicenter",
-   "date": "2024-09-24",
-   "year": 2024,
-   "resource_type": "News Article / Blog Post",
-   "themes": [
-    "Infrastructure & Real Estate Resilience",
-    "Adaptation Finance Flows & Capital Mobilization",
-    "Policy / Regulation / Supervision"
-   ],
-   "geographies": [
-    "US",
-    "New York",
-    "Hawaii"
-   ],
-   "institutions": [
-    "The Epicenter",
-    "The Lightsmith Group",
-    "AiDash",
-    "New York Legislature",
-    "U.S. Census Bureau",
-    "PBS",
-    "Insurance Institute for Business & Home Safety"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.epicenterinsights.com/curated-insights-september-24-2024/",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This edition of The Weekly curates five items: Jay Koh of The Lightsmith Group on the investment case for adaptation, climate-driven deterioration of US bridges, New York's Climate Superfund Bill, climate disaster impacts on people with disabilities, and an IBHS study of homes that survived the Lahaina fire. It frames each as evidence that adaptation needs capital and that building to available standards reduces losses.",
-   "insights": [
-    "New York's Climate Superfund Bill, passed in June 2024, is expected to raise $3B per year for 25 years from the largest emitters, with a third invested in vulnerable communities.",
-    "One study found one in four steel bridges will collapse by 2050; the Bipartisan Infrastructure Law allocates $110B to repair US infrastructure including bridges.",
-    "Colorado officials estimate needing 5x the annual amount currently provided ($143B) to update affected infrastructure.",
-    "70% of deaf evacuees lived in unsanitary conditions for a month after a disaster versus 7% of hearing evacuees, per the U.S. Census Bureau.",
-    "The August 2023 Lahaina fire destroyed over 2,000 homes and buildings; IBHS found homes with certain materials and reduced vegetation were more likely to survive."
-   ],
-   "keywords": [
-    "adaptation investing",
-    "bridges",
-    "climate superfund",
-    "New York",
-    "Lahaina",
-    "wildfire",
-    "IBHS",
-    "disability",
-    "infrastructure",
-    "Lightsmith Group"
    ],
    "has_attachment": false,
    "publisher": "The Epicenter"
@@ -40123,59 +39364,6 @@
    "publisher": "World Economic Forum"
   },
   {
-   "nnn": 954,
-   "title": "Investigate the ESG Scoring Methodology",
-   "authors": "Zhi Chen",
-   "date": "2024-01-06",
-   "year": 2024,
-   "resource_type": "Academic Paper",
-   "themes": [
-    "Disclosure / Metrics / Taxonomies"
-   ],
-   "geographies": [
-    "US"
-   ],
-   "institutions": [
-    "Stevens Institute of Technology",
-    "Refinitiv",
-    "Thomson Reuters (ASSET4)",
-    "Bloomberg L.P.",
-    "MSCI",
-    "S&P Global",
-    "Pacific Gas & Electric",
-    "Volkswagen",
-    "U.S. Environmental Protection Agency",
-    "Global Reporting Initiative"
-   ],
-   "permissions": "Open Access",
-   "url": "https://arxiv.org/pdf/2312.00202",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "The paper examines how Refinitiv (ASSET4) aggregates 10 ESG category scores into an overall ESG score, using S&P 500 and Russell 2000 companies in several sectors over 2002 to 2020. Regressing overall scores on category scores gives adjusted R-squared values at or very close to 1, indicating that Refinitiv applies the same category weights to all companies within a business classification. The weights also appear constant across years, which the author attributes either to unchanged methods or to retroactive recalculation of past scores with new weights. The paper argues that undisclosed recalculation can lead to misinformation and misuse of the data.",
-   "insights": [
-    "The average pairwise correlation of overall ESG ratings across seven providers is 45%, against 99% for Moody's and S&P credit ratings.",
-    "Regressions of overall score on the 10 category scores by sector and year give adjusted R-squared values very close to 1, implying fixed sector weights.",
-    "In 2020, emissions carries a weight of 0.1727 for Energy-Fossil Fuels but 0.0308 for Software and IT Services.",
-    "ASSET4 builds scores from around 700 raw data points and covers over 4300 companies; the sample includes 51 energy-related companies.",
-    "Climate-linked ESG risk is illustrated by the January 2019 PG&E bankruptcy driven by wildfire liabilities in California."
-   ],
-   "keywords": [
-    "ESG ratings",
-    "ESG scoring methodology",
-    "Refinitiv",
-    "ASSET4",
-    "category weights",
-    "rating divergence",
-    "sustainable finance",
-    "energy sector",
-    "corporate social performance",
-    "ESG data"
-   ],
-   "has_attachment": true,
-   "publisher": "arXiv"
-  },
-  {
    "nnn": 1001,
    "title": "Doubling Adaptation Finance: Efforts to Respond to the Call of the Glasgow Climate Pact",
    "authors": "Contributing developed country Parties",
@@ -42459,71 +41647,6 @@
    "publisher": "Environmental Defense Fund"
   },
   {
-   "nnn": 945,
-   "title": "Culturing for Conservation: The Need for Timely Investments in Reef Aquaculture",
-   "authors": "April D. Ridlon; Edwin D. Grosholz; Boze Hancock; Margaret W. Miller; Aric Bickel; Halley E. Froehlich; Diego Lirman; F. Joseph Pollock; Hollie M. Putnam; Michael F. Tlusty; Tiffany J. Waters; Kerstin Wasson",
-   "date": "2023-04-25",
-   "year": 2023,
-   "resource_type": "Academic Paper",
-   "themes": [
-    "Nature-Based Solutions & Natural Capital"
-   ],
-   "geographies": [
-    "Global",
-    "US"
-   ],
-   "institutions": [
-    "Science for Nature and People Partnership",
-    "National Center for Ecological Analysis and Synthesis",
-    "University of California",
-    "Davis",
-    "The Nature Conservancy",
-    "University of Rhode Island",
-    "SECORE International",
-    "Santa Barbara",
-    "University of Miami",
-    "The Pennsylvania State University",
-    "University of Massachusetts Boston",
-    "Elkhorn Slough National Estuarine Research Reserve",
-    "Center for Coastal Climate Resilience at UC Santa Cruz",
-    "National Oceanic and Atmospheric Administration",
-    "Commonwealth Scientific Industrial Research Organisation",
-    "Mote Marine Laboratory",
-    "Swinomish Indian Tribal Community",
-    "Hog Island Oyster Company",
-    "Iberostar Hotels"
-   ],
-   "permissions": "Open Access",
-   "url": "https://doi.org/10.3389/fmars.2023.1069494",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This policy and practice review combines coral and oyster reef expertise to argue that conservation aquaculture should be developed now and used proactively, before reef populations collapse, rather than as a last-resort emergency measure. It sets out how to evaluate whether aquaculture is appropriate for a given reef, why monitoring should trigger early intervention, and how novel methods can build complex, multi-generational and multi-species reefs and raise the climate resilience of reef builders. It closes with seven recommendations and with the case for partnerships with Indigenous communities, tourism operators and commercial shellfish growers.",
-   "insights": [
-    "Oyster reefs have declined by over 85% globally, and 30 hard coral species plus the Meso-American, Continental Pacific and Caribbean coral systems are listed as endangered or critically endangered.",
-    "Early aquaculture intervention preserves wild genetic diversity and ecosystem function; the authors illustrate a trigger at below 30% coral cover and, for the Great Barrier Reef, a loss of live coral cover to below 20% remaining around 2008.",
-    "Box 3 gives seven recommendations, from proactive monitoring and proof-of-concept projects to testing methods that raise climate resilience and matching the scale of effort to conservation goals.",
-    "Through the Seven Iconic Reefs program, recreational divers outplanted over 1,300 Staghorn corals, and corals outplanted by divers had the same survivorship as those outplanted by scientific experts.",
-    "Hotels and other tourism interests now lead a large sector of coral restoration, which the authors say needs early engagement of scientists and managers and agreements that keep production driven by conservation goals."
-   ],
-   "keywords": [
-    "conservation aquaculture",
-    "coral reef",
-    "oyster reef",
-    "reef resilience",
-    "reef restoration",
-    "climate resilience",
-    "shoreline protection",
-    "Indigenous co-management",
-    "monitoring",
-    "coral gardening",
-    "public-private partnerships",
-    "Seven Iconic Reefs"
-   ],
-   "has_attachment": true,
-   "publisher": "Frontiers"
-  },
-  {
    "nnn": 840,
    "title": "Climate Stress Testing",
    "authors": "Viral V. Acharya; Richard Berner; Robert Engle; Hyeyoon Jung; Johannes Stroebel; Xuran Zeng; Yihao Zhao",
@@ -43952,48 +43075,6 @@
    ],
    "has_attachment": true,
    "publisher": "UN Office for Disaster Risk Reduction"
-  },
-  {
-   "nnn": 589,
-   "title": "New York Voters Pass Historic 2022 Environmental Bond Act",
-   "authors": "Environmental Defense Fund",
-   "date": "2022-11-09",
-   "year": 2022,
-   "resource_type": "News Article / Blog Post",
-   "themes": [
-    "State / Local / Community Resilience Finance",
-    "Nature-Based Solutions & Natural Capital"
-   ],
-   "geographies": [
-    "US",
-    "New York"
-   ],
-   "institutions": [
-    "Environmental Defense Fund",
-    "New York State"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.edf.org/media/new-york-voters-pass-historic-2022-environmental-bond-act",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "An Environmental Defense Fund press release of 9 November 2022 on New York voters' passage of the Clean Water, Clean Air and Green Jobs Environmental Bond Act the previous day. At $4.2 billion it is the largest environmental bond act in New York State history and was the largest measure on any ballot anywhere in the nation in 2022, and it is expected to support environmental improvements preserving, enhancing and restoring the state's natural resources while creating more than 84,000 local jobs. The release credits a coalition of more than three hundred environmental organisations, unions and business groups, and carries a statement from Kate Boicourt, EDF's Director of Climate Resilient Coasts and Watersheds for New York and New Jersey, framing the vote as New Yorkers saying yes to clean water, clean air, reduced flooding, environmental justice and jobs.",
-   "insights": [
-    "A $4.2 billion voter-approved general obligation bond, authorised by referendum rather than raised in a market, which makes the instrument accountable to the people who will service it.",
-    "Reduced flooding is one of five stated purposes alongside clean water, clean air, environmental justice and jobs, so the resilience share of the $4.2 billion is undetermined here. That multi-purpose structure is what gets an environmental bond passed and what makes its resilience benefit hard to attribute.",
-    "This is a stakeholder statement rather than the instrument's own documentation. The Environmental Defense Fund was part of the coalition that campaigned for the act, so the framing of the result is an advocate's."
-   ],
-   "keywords": [
-    "environmental bond act",
-    "general obligation bond",
-    "ballot measure",
-    "New York State",
-    "green jobs",
-    "flood reduction",
-    "voter authorisation"
-   ],
-   "has_attachment": false,
-   "publisher": "Environmental Defense Fund"
   },
   {
    "nnn": 509,
@@ -45933,96 +45014,6 @@
    ],
    "has_attachment": false,
    "publisher": "Quantified Ventures"
-  },
-  {
-   "nnn": 42,
-   "title": "Blue Forest Asset Management (BFAM)",
-   "authors": "",
-   "date": "2022-01-01",
-   "year": 2022,
-   "resource_type": "Initiative / Finance Model",
-   "themes": [
-    "Blended / Catalytic / Outcomes-Based Finance",
-    "Nature-Based Solutions & Natural Capital"
-   ],
-   "geographies": [
-    "US"
-   ],
-   "institutions": [
-    "Blue Forest"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.blueforest.org/finance/blue-forest-asset-management/",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "Blue Forest Asset Management (BFAM) focuses on accelerating forest restoration through sustainable, community-based economic initiatives. The organization connects investors to diverse mission-aligned opportunities, while engaging in investments across the entire forestry value chain to enhance capacity for restoration and wildfire risk reduction, fostering workforce development in rural areas.",
-   "insights": [
-    "BFAM prioritizes sustainable forest restoration and community-based economic development.",
-    "The organization connects investors with mission-aligned investment opportunities beyond traditional projects.",
-    "Investments are made across the entire forestry value chain, from harvesting to utilization.",
-    "BFAM aims to build system capacity for achieving forest restoration and wildfire risk reduction goals.",
-    "The initiative promotes regenerative natural resource stewardship.",
-    "Workforce development and sustainable employment for rural communities are key components of BFAM's strategy.",
-    "BFAM highlights the importance of both scaling restoration work and developing a supportive economic framework.",
-    "The California Wildfire Innovation Fund (CWIF) is one of BFAM's related investment strategies."
-   ],
-   "keywords": [
-    "forest restoration",
-    "sustainable employment",
-    "investments",
-    "community development",
-    "wildfire risk"
-   ],
-   "has_attachment": false,
-   "publisher": "Blue Forest"
-  },
-  {
-   "nnn": 8,
-   "title": "Finance for Developing Country Climate Action",
-   "authors": "",
-   "date": "2022-01-01",
-   "year": 2022,
-   "resource_type": "Initiative / Finance Model",
-   "themes": [
-    "Adaptation Finance Flows & Capital Mobilization",
-    "Policy / Regulation / Supervision"
-   ],
-   "geographies": [
-    "Asia",
-    "Latin America",
-    "Oceania"
-   ],
-   "institutions": [
-    "World Resources Institute"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.wri.org/initiatives/finance-developing-country-climate-action",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "The 'Finance for Developing Country Climate Action' project aims to promote financial support for climate initiatives in developing countries by addressing key capacity bottlenecks and facilitating access to multilateral climate funds. It works closely with national institutions to enhance coordination, decision-making, and alignment of climate-compatible projects with finance flows, which is essential for meeting Paris Agreement goals.",
-   "insights": [
-    "Developing countries often lack sufficient finance for climate action.",
-    "Identifying capacity bottlenecks at the national level is crucial for mobilizing finance.",
-    "Accessing multilateral climate funds is a key focus of the project.",
-    "Effective institutional coordination and decision-making is vital for climate finance.",
-    "The project aims to match climate-compatible projects with available finance flows.",
-    "Support is provided to finance and environment ministries in developing countries.",
-    "International finance mobilization is essential for enabling low-carbon pathways.",
-    "Knowledge products and tools are developed to help overcome financial constraints.",
-    "Collaboration with specialized climate funds enhances project implementation.",
-    "Past initiatives include analyzing funding strategies and the impacts of global events on climate finances."
-   ],
-   "keywords": [
-    "capacity building",
-    "low-carbon pathways",
-    "multilateral funds",
-    "sustainable development",
-    "financial mobilization"
-   ],
-   "has_attachment": false,
-   "publisher": "World Resources Institute"
   },
   {
    "nnn": 838,
@@ -51417,51 +50408,6 @@
    ],
    "has_attachment": true,
    "publisher": "University of North Carolina School of Law"
-  },
-  {
-   "nnn": 9,
-   "title": "NDC Partnership",
-   "authors": "",
-   "date": "2016-01-01",
-   "year": 2016,
-   "resource_type": "Initiative / Finance Model",
-   "themes": [
-    "Adaptation Finance Flows & Capital Mobilization",
-    "Policy / Regulation / Supervision"
-   ],
-   "geographies": [
-    "Global"
-   ],
-   "institutions": [
-    "NDC Partnership"
-   ],
-   "permissions": "Open Access",
-   "url": "https://ndcpartnership.org/",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "The NDC Partnership is a global coalition aimed at accelerating climate action by supporting countries in implementing their Nationally Determined Contributions (NDCs) under the Paris Agreement. With over 260 members, including countries and institutions, it mobilizes tailored support for developing countries to enhance their climate and development efforts. The partnership emphasizes coordinated resources, collective impact, and the integration of climate ambitions into national agendas.",
-   "insights": [
-    "The NDC Partnership was established in 2016 to address the implementation of the Paris Agreement.",
-    "It has more than 260 members, including developed and developing countries as well as various institutions.",
-    "The partnership has mobilized over USD 1.8 billion in technical assistance and capacity building support.",
-    "Countries define their needs, and the partnership coordinates tailored support from its members.",
-    "The NDC Partnership focuses on supporting three key pathways: implementation, finance, and ambition.",
-    "The partnership serves as a neutral broker to facilitate resource deployment and best practice sharing.",
-    "It recognizes the diverse needs of its members and tailors support accordingly.",
-    "The governance structure includes Co-Chairs and a Steering Committee for strategic guidance.",
-    "The aim is to ensure that support aligns with national priorities to improve efficiency and effectiveness.",
-    "The NDC Partnership plays a crucial role in linking climate action with sustainable development goals."
-   ],
-   "keywords": [
-    "coalition",
-    "sustainability",
-    "partnership",
-    "support",
-    "governance"
-   ],
-   "has_attachment": true,
-   "publisher": "NDC Partnership"
   },
   {
    "nnn": 600,
