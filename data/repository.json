@@ -1,19 +1,19 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-11-30T14:16:16Z",
+ "generated_utc": "2026-11-30T14:19:42Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
   "recorded_basis": "measured at export time"
  },
  "counts": {
-  "records": 877,
-  "with_link": 877,
+  "records": 876,
+  "with_link": 876,
   "without_link": 0,
-  "with_attachment": 463,
-  "open_access": 820,
+  "with_attachment": 462,
+  "open_access": 819,
   "access_states": {
-   "source": 820,
+   "source": 819,
    "paywall": 57
   },
   "year_min": 2012,
@@ -31,7 +31,7 @@
    },
    {
     "name": "Academic Paper",
-    "count": 135
+    "count": 134
    },
    {
     "name": "Case Study / Deal Profile",
@@ -85,7 +85,7 @@
    },
    {
     "name": "Climate Risk Data / Models / Analytics",
-    "count": 177
+    "count": 176
    },
    {
     "name": "Adaptation Finance Flows & Capital Mobilization",
@@ -123,7 +123,7 @@
    },
    {
     "name": "Global",
-    "count": 323
+    "count": 322
    },
    {
     "name": "California",
@@ -356,11 +356,11 @@
     "count": 17
    },
    {
-    "name": "Intergovernmental Panel on Climate Change",
-    "count": 17
+    "name": "California Forward",
+    "count": 16
    },
    {
-    "name": "California Forward",
+    "name": "Intergovernmental Panel on Climate Change",
     "count": 16
    },
    {
@@ -884,10 +884,6 @@
     "count": 5
    },
    {
-    "name": "University of California Santa Cruz",
-    "count": 5
-   },
-   {
     "name": "University of Oxford",
     "count": 5
    },
@@ -929,10 +925,6 @@
    },
    {
     "name": "Deloitte",
-    "count": 4
-   },
-   {
-    "name": "Deltares",
     "count": 4
    },
    {
@@ -1020,11 +1012,11 @@
     "count": 4
    },
    {
-    "name": "Universidad de Cantabria",
+    "name": "University of California",
     "count": 4
    },
    {
-    "name": "University of California",
+    "name": "University of California Santa Cruz",
     "count": 4
    },
    {
@@ -1125,6 +1117,10 @@
    },
    {
     "name": "Delft University of Technology",
+    "count": 3
+   },
+   {
+    "name": "Deltares",
     "count": 3
    },
    {
@@ -1349,6 +1345,10 @@
    },
    {
     "name": "United States Army Corps of Engineers",
+    "count": 3
+   },
+   {
+    "name": "Universidad de Cantabria",
     "count": 3
    },
    {
@@ -1821,10 +1821,6 @@
    },
    {
     "name": "IBRD",
-    "count": 2
-   },
-   {
-    "name": "IHCantabria",
     "count": 2
    },
    {
@@ -2360,10 +2356,6 @@
     "count": 2
    },
    {
-    "name": "Universidade de Lisboa",
-    "count": 2
-   },
-   {
     "name": "University College London",
     "count": 2
    },
@@ -2385,10 +2377,6 @@
    },
    {
     "name": "University of Georgia",
-    "count": 2
-   },
-   {
-    "name": "University of Melbourne",
     "count": 2
    },
    {
@@ -3092,10 +3080,6 @@
     "count": 1
    },
    {
-    "name": "CSIRO",
-    "count": 1
-   },
-   {
     "name": "Ca' Foscari University of Venice",
     "count": 1
    },
@@ -3232,10 +3216,6 @@
     "count": 1
    },
    {
-    "name": "Center for Coastal Climate Resilience",
-    "count": 1
-   },
-   {
     "name": "Center for Conservation and Restoration",
     "count": 1
    },
@@ -3269,10 +3249,6 @@
    },
    {
     "name": "Central University of Finance and Economics",
-    "count": 1
-   },
-   {
-    "name": "Centre for Climate Research Singapore",
     "count": 1
    },
    {
@@ -3692,10 +3668,6 @@
     "count": 1
    },
    {
-    "name": "Coordinated Ocean Wave Climate Project (COWCLIP)",
-    "count": 1
-   },
-   {
     "name": "Copernicus",
     "count": 1
    },
@@ -3872,10 +3844,6 @@
     "count": 1
    },
    {
-    "name": "Deutscher Wetterdienst",
-    "count": 1
-   },
-   {
     "name": "Development Bank of Jamaica",
     "count": 1
    },
@@ -4049,10 +4017,6 @@
    },
    {
     "name": "Environment & Sustainability",
-    "count": 1
-   },
-   {
-    "name": "Environment and Climate Change Canada",
     "count": 1
    },
    {
@@ -4856,11 +4820,11 @@
     "count": 1
    },
    {
-    "name": "IHCantabria (Environmental Hydraulics Institute)",
+    "name": "IHCantabria",
     "count": 1
    },
    {
-    "name": "IHE Delft Institute for Water Education",
+    "name": "IHCantabria (Environmental Hydraulics Institute)",
     "count": 1
    },
    {
@@ -4964,10 +4928,6 @@
     "count": 1
    },
    {
-    "name": "Indian National Centre for Ocean Information Services",
-    "count": 1
-   },
-   {
     "name": "Industrial Economics Inc.",
     "count": 1
    },
@@ -5041,10 +5001,6 @@
    },
    {
     "name": "Instituto Clima e Sociedade",
-    "count": 1
-   },
-   {
-    "name": "Instituto Dom Luiz",
     "count": 1
    },
    {
@@ -5356,10 +5312,6 @@
     "count": 1
    },
    {
-    "name": "Kyoto University",
-    "count": 1
-   },
-   {
     "name": "LAist",
     "count": 1
    },
@@ -5616,19 +5568,11 @@
     "count": 1
    },
    {
-    "name": "Mercator Ocean International",
-    "count": 1
-   },
-   {
     "name": "Mercator Research Institute on Global Commons and Climate Change",
     "count": 1
    },
    {
     "name": "Merritt Research Services",
-    "count": 1
-   },
-   {
-    "name": "Meteorological Service Singapore",
     "count": 1
    },
    {
@@ -5945,10 +5889,6 @@
    },
    {
     "name": "National Ocean Service",
-    "count": 1
-   },
-   {
-    "name": "National Oceanography Centre",
     "count": 1
    },
    {
@@ -7828,6 +7768,10 @@
     "count": 1
    },
    {
+    "name": "Universidade de Lisboa",
+    "count": 1
+   },
+   {
     "name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
     "count": 1
    },
@@ -7909,6 +7853,10 @@
    },
    {
     "name": "University of Massachusetts Boston",
+    "count": 1
+   },
+   {
+    "name": "University of Melbourne",
     "count": 1
    },
    {
@@ -8295,7 +8243,7 @@
   "access": [
    {
     "name": "source",
-    "count": 820
+    "count": 819
    },
    {
     "name": "paywall",
@@ -9048,70 +8996,6 @@
    ],
    "has_attachment": false,
    "publisher": "United Policyholders"
-  },
-  {
-   "nnn": 953,
-   "title": "Wave Extremes Diverge From Mean Conditions Under Climate Change",
-   "authors": "Hector Lobeto; Gil Lemos; Mercè Casas-Prat; Mark Hemer; Alberto Meucci; Nobuhito Mori; Rajesh Kumar; Alvaro Semedo; Leah Cicon; Benoit Pouliot; Melisa Menendez; Inigo J. Losada; Mikhail Dobrynin; Remya PG; Mithun Sundhar B; Tomoya Shimura; Stephane Law Chune; Meenakshi Sreejith; Lucy Bricheno; Ben Timmermans; Claire Trenham; Ian Young; David Gutierrez-Barcelo; Borja Reguero; Sofia Caires",
-   "date": "2026-10-08",
-   "year": 2026,
-   "resource_type": "Academic Paper",
-   "themes": [
-    "Climate Risk Data / Models / Analytics"
-   ],
-   "geographies": [
-    "Global"
-   ],
-   "institutions": [
-    "IHCantabria",
-    "Universidad de Cantabria",
-    "Instituto Dom Luiz",
-    "Universidade de Lisboa",
-    "Environment and Climate Change Canada",
-    "CSIRO",
-    "University of Melbourne",
-    "Kyoto University",
-    "Centre for Climate Research Singapore",
-    "Meteorological Service Singapore",
-    "IHE Delft Institute for Water Education",
-    "Deutscher Wetterdienst",
-    "Indian National Centre for Ocean Information Services",
-    "Mercator Ocean International",
-    "National Oceanography Centre",
-    "Center for Coastal Climate Resilience",
-    "University of California Santa Cruz",
-    "Deltares",
-    "Coordinated Ocean Wave Climate Project (COWCLIP)",
-    "Intergovernmental Panel on Climate Change"
-   ],
-   "permissions": "Open Access",
-   "url": "https://doi.org/10.21203/rs.3.rs-10535663/v1",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This preprint assesses projected changes in global mean and extreme ocean wave climate using the COWCLIP-3 ensemble of 30 wave model realisations from 15 CMIP6 models under SSP1-2.6, SSP2-4.5 and SSP5-8.5. It finds consistent increases in extreme wave heights across the mid-latitudes of the North Pacific, North Atlantic and Southern Ocean, and shows that in the North Atlantic and North Pacific extremes intensify even where mean wave heights decline. It concludes that changes in extremes cannot be inferred from changes in means, and that coastal risk assessments focused on sea level rise need dedicated analyses of wave extremes. Coastal indicators show sensitivity to projected wave changes along about 62% of the global coastline.",
-   "insights": [
-    "Across the mid-latitude North Pacific and North Atlantic, mean significant wave height decreases while extremes intensify.",
-    "Under SSP5-8.5 by end-century, 50-year return levels locally rise more than 5% in the North Atlantic, shortening historical 50-year return periods to 20 to 40 years.",
-    "In parts of the Southern Hemisphere mid-latitudes, increases locally reach about 10% and the historical 50-year wave height is projected to recur in less than 10 years by end-century under SSP5-8.5.",
-    "Wave-climate sensitivity affects about 62% of the global coastline: 55% related to erosion, 31% to flooding and 3% to infrastructure safety.",
-    "Threshold exceedance frequency falls by about 60% in tropical regions by end-century under SSP5-8.5, while exceedance magnitude rises in the North Pacific and North Atlantic."
-   ],
-   "keywords": [
-    "wave climate",
-    "extreme waves",
-    "CMIP6",
-    "COWCLIP-3",
-    "return levels",
-    "coastal hazards",
-    "coastal erosion",
-    "coastal flooding",
-    "climate projections",
-    "adaptation planning",
-    "storm tracks"
-   ],
-   "has_attachment": true,
-   "publisher": null
   },
   {
    "nnn": 987,

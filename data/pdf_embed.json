@@ -1,7 +1,7 @@
 {
   "_readme": "Which PDF source URLs may be framed, so site/viewer.html can offer to render them. Written by scripts/check_pdf_embedding.py, never by hand and never by the exporter. `embeddable: null` is UNCONFIRMED, a recorded outcome rather than a soft no, and the page treats it exactly as it treats a refusal: no button. A blocked frame renders blank, which is why this is measured rather than assumed.",
-  "generated_utc": "2026-11-30T14:17:03Z",
-  "payload_generated_utc": "2026-11-30T14:16:16Z",
+  "generated_utc": "2026-11-30T14:20:22Z",
+  "payload_generated_utc": "2026-11-30T14:19:42Z",
   "counts": {
     "embeddable": 89,
     "refused": 52,
