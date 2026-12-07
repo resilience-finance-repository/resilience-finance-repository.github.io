@@ -1,29 +1,29 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-11-30T14:57:20Z",
+ "generated_utc": "2026-12-07T13:43:45Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
   "recorded_basis": "measured at export time"
  },
  "counts": {
-  "records": 859,
-  "with_link": 859,
+  "records": 865,
+  "with_link": 865,
   "without_link": 0,
-  "with_attachment": 454,
-  "open_access": 803,
+  "with_attachment": 460,
+  "open_access": 809,
   "access_states": {
-   "source": 803,
+   "source": 809,
    "paywall": 56
   },
-  "year_min": 2012,
+  "year_min": 2005,
   "year_max": 2026
  },
  "facets": {
   "resource_type": [
    {
     "name": "Report",
-    "count": 299
+    "count": 300
    },
    {
     "name": "News Article / Blog Post",
@@ -35,7 +35,7 @@
    },
    {
     "name": "Case Study / Deal Profile",
-    "count": 40
+    "count": 45
    },
    {
     "name": "Policy Brief",
@@ -69,7 +69,7 @@
   "theme": [
    {
     "name": "Insurance / Risk Transfer",
-    "count": 339
+    "count": 343
    },
    {
     "name": "State / Local / Community Resilience Finance",
@@ -77,19 +77,19 @@
    },
    {
     "name": "Infrastructure & Real Estate Resilience",
-    "count": 240
+    "count": 243
    },
    {
     "name": "Capital Markets / Credit / Risk Pricing",
-    "count": 206
+    "count": 208
    },
    {
     "name": "Climate Risk Data / Models / Analytics",
-    "count": 173
+    "count": 176
    },
    {
     "name": "Adaptation Finance Flows & Capital Mobilization",
-    "count": 161
+    "count": 163
    },
    {
     "name": "Policy / Regulation / Supervision",
@@ -101,11 +101,11 @@
    },
    {
     "name": "Blended / Catalytic / Outcomes-Based Finance",
-    "count": 131
+    "count": 133
    },
    {
     "name": "Nature-Based Solutions & Natural Capital",
-    "count": 120
+    "count": 121
    },
    {
     "name": "Federal Resilience Policy & Funding",
@@ -119,11 +119,11 @@
   "geography": [
    {
     "name": "US",
-    "count": 582
+    "count": 585
    },
    {
     "name": "Global",
-    "count": 316
+    "count": 319
    },
    {
     "name": "California",
@@ -135,27 +135,27 @@
    },
    {
     "name": "Europe",
-    "count": 55
-   },
-   {
-    "name": "Asia",
-    "count": 42
+    "count": 56
    },
    {
     "name": "Africa",
-    "count": 40
+    "count": 43
+   },
+   {
+    "name": "Asia",
+    "count": 43
    },
    {
     "name": "Latin America",
-    "count": 39
+    "count": 41
    },
    {
     "name": "Texas",
-    "count": 39
+    "count": 40
    },
    {
     "name": "Louisiana",
-    "count": 35
+    "count": 36
    },
    {
     "name": "New York",
@@ -163,7 +163,7 @@
    },
    {
     "name": "Caribbean",
-    "count": 27
+    "count": 28
    },
    {
     "name": "Alabama",
@@ -249,7 +249,7 @@
    },
    {
     "name": "World Bank",
-    "count": 84
+    "count": 86
    },
    {
     "name": "The Epicenter",
@@ -257,15 +257,15 @@
    },
    {
     "name": "Swiss Re",
-    "count": 41
+    "count": 42
    },
    {
     "name": "Climate Policy Initiative",
-    "count": 39
+    "count": 40
    },
    {
     "name": "The Nature Conservancy",
-    "count": 36
+    "count": 37
    },
    {
     "name": "National Oceanic and Atmospheric Administration",
@@ -348,6 +348,10 @@
     "count": 18
    },
    {
+    "name": "Munich RE",
+    "count": 17
+   },
+   {
     "name": "S&P Global",
     "count": 17
    },
@@ -361,10 +365,6 @@
    },
    {
     "name": "International Monetary Fund",
-    "count": 16
-   },
-   {
-    "name": "Munich RE",
     "count": 16
    },
    {
@@ -449,6 +449,10 @@
    },
    {
     "name": "National Bureau of Economic Research",
+    "count": 12
+   },
+   {
+    "name": "UNFCCC",
     "count": 12
    },
    {
@@ -564,6 +568,10 @@
     "count": 8
    },
    {
+    "name": "Global Facility for Disaster Reduction and Recovery",
+    "count": 8
+   },
+   {
     "name": "Government Finance Officers Association",
     "count": 8
    },
@@ -612,10 +620,6 @@
     "count": 7
    },
    {
-    "name": "Global Facility for Disaster Reduction and Recovery",
-    "count": 7
-   },
-   {
     "name": "Insurance Institute for Business and Home Safety",
     "count": 7
    },
@@ -637,10 +641,6 @@
    },
    {
     "name": "U.S. Chamber of Commerce Foundation",
-    "count": 7
-   },
-   {
-    "name": "UNFCCC",
     "count": 7
    },
    {
@@ -733,6 +733,14 @@
    },
    {
     "name": "The Brookings Institution",
+    "count": 6
+   },
+   {
+    "name": "UNEP Finance Initiative",
+    "count": 6
+   },
+   {
+    "name": "US Environmental Protection Agency",
     "count": 6
    },
    {
@@ -844,14 +852,6 @@
     "count": 5
    },
    {
-    "name": "UNEP Finance Initiative",
-    "count": 5
-   },
-   {
-    "name": "US Environmental Protection Agency",
-    "count": 5
-   },
-   {
     "name": "United Nations",
     "count": 5
    },
@@ -870,6 +870,10 @@
    {
     "name": "re:focus partners",
     "count": 5
+   },
+   {
+    "name": "Allianz",
+    "count": 4
    },
    {
     "name": "Appleby",
@@ -964,6 +968,10 @@
     "count": 4
    },
    {
+    "name": "PwC",
+    "count": 4
+   },
+   {
     "name": "R Street Institute",
     "count": 4
    },
@@ -1037,10 +1045,6 @@
    },
    {
     "name": "APTIM",
-    "count": 3
-   },
-   {
-    "name": "Allianz",
     "count": 3
    },
    {
@@ -1177,6 +1181,10 @@
    },
    {
     "name": "IPCC",
+    "count": 3
+   },
+   {
+    "name": "Inc.",
     "count": 3
    },
    {
@@ -1348,6 +1356,10 @@
     "count": 3
    },
    {
+    "name": "World Food Programme",
+    "count": 3
+   },
+   {
     "name": "World Wildlife Fund",
     "count": 3
    },
@@ -1472,6 +1484,10 @@
     "count": 2
    },
    {
+    "name": "CARE International",
+    "count": 2
+   },
+   {
     "name": "CCRIF SPC",
     "count": 2
    },
@@ -1585,6 +1601,10 @@
    },
    {
     "name": "Climate Resilience for All",
+    "count": 2
+   },
+   {
+    "name": "ClimateWise",
     "count": 2
    },
    {
@@ -1740,7 +1760,15 @@
     "count": 2
    },
    {
+    "name": "GIZ",
+    "count": 2
+   },
+   {
     "name": "Gates Foundation",
+    "count": 2
+   },
+   {
+    "name": "Geneva Association",
     "count": 2
    },
    {
@@ -1793,10 +1821,6 @@
    },
    {
     "name": "ISS STOXX",
-    "count": 2
-   },
-   {
-    "name": "Inc.",
     "count": 2
    },
    {
@@ -1916,6 +1940,10 @@
     "count": 2
    },
    {
+    "name": "Munich Climate Insurance Initiative",
+    "count": 2
+   },
+   {
     "name": "Munich Climate Insurance Initiative (MCII)",
     "count": 2
    },
@@ -1965,6 +1993,10 @@
    },
    {
     "name": "Neptune Research Group",
+    "count": 2
+   },
+   {
+    "name": "Network for Business Sustainability",
     "count": 2
    },
    {
@@ -2057,10 +2089,6 @@
    },
    {
     "name": "Puerto Rico Planning Board",
-    "count": 2
-   },
-   {
-    "name": "PwC",
     "count": 2
    },
    {
@@ -2381,10 +2409,6 @@
    },
    {
     "name": "Woodwell Climate Research Center",
-    "count": 2
-   },
-   {
-    "name": "World Food Programme",
     "count": 2
    },
    {
@@ -2724,6 +2748,10 @@
     "count": 1
    },
    {
+    "name": "Bajaj Allianz",
+    "count": 1
+   },
+   {
     "name": "Baker Tilly",
     "count": 1
    },
@@ -2953,10 +2981,6 @@
    },
    {
     "name": "CA Governor's Office of Land Use and Climate Innovation",
-    "count": 1
-   },
-   {
-    "name": "CARE International",
     "count": 1
    },
    {
@@ -3244,6 +3268,10 @@
     "count": 1
    },
    {
+    "name": "City Resilience Program (CRP)",
+    "count": 1
+   },
+   {
     "name": "City University of Macau",
     "count": 1
    },
@@ -3405,10 +3433,6 @@
    },
    {
     "name": "Climate and Community Institute",
-    "count": 1
-   },
-   {
-    "name": "ClimateWise",
     "count": 1
    },
    {
@@ -3912,6 +3936,10 @@
     "count": 1
    },
    {
+    "name": "Entergy Corporation",
+    "count": 1
+   },
+   {
     "name": "Environment",
     "count": 1
    },
@@ -3949,6 +3977,10 @@
    },
    {
     "name": "Equinix",
+    "count": 1
+   },
+   {
+    "name": "Ethiopian National Meteorological Agency",
     "count": 1
    },
    {
@@ -4284,10 +4316,6 @@
     "count": 1
    },
    {
-    "name": "GIZ",
-    "count": 1
-   },
-   {
     "name": "GRESB",
     "count": 1
    },
@@ -4309,10 +4337,6 @@
    },
    {
     "name": "Genesis Builders",
-    "count": 1
-   },
-   {
-    "name": "Geneva Association",
     "count": 1
    },
    {
@@ -4533,6 +4557,10 @@
    },
    {
     "name": "HIP Investor",
+    "count": 1
+   },
+   {
+    "name": "HSBC",
     "count": 1
    },
    {
@@ -5076,6 +5104,10 @@
     "count": 1
    },
    {
+    "name": "Jacobs Consulting",
+    "count": 1
+   },
+   {
     "name": "Jacques Cousteau National Estuarine Research Reserve",
     "count": 1
    },
@@ -5289,6 +5321,10 @@
    },
    {
     "name": "London School of Economics",
+    "count": 1
+   },
+   {
+    "name": "London School of Economics Centre for Climate Change Economics and Policy",
     "count": 1
    },
    {
@@ -5520,6 +5556,10 @@
     "count": 1
    },
    {
+    "name": "Millennium Challenge Corporation (MCC)",
+    "count": 1
+   },
+   {
     "name": "Milwaukee Metropolitan Sewerage District (MMSD)",
     "count": 1
    },
@@ -5569,10 +5609,6 @@
    },
    {
     "name": "Multihazard Mitigation Council",
-    "count": 1
-   },
-   {
-    "name": "Munich Climate Insurance Initiative",
     "count": 1
    },
    {
@@ -6112,6 +6148,10 @@
     "count": 1
    },
    {
+    "name": "Oxfam America",
+    "count": 1
+   },
+   {
     "name": "Oxford Open Climate Change",
     "count": 1
    },
@@ -6228,6 +6268,10 @@
     "count": 1
    },
    {
+    "name": "Pew Center on Global Climate Change",
+    "count": 1
+   },
+   {
     "name": "Pew Research Center",
     "count": 1
    },
@@ -6249,6 +6293,10 @@
    },
    {
     "name": "Pinheiro Neto",
+    "count": 1
+   },
+   {
+    "name": "Planet Finance",
     "count": 1
    },
    {
@@ -6324,7 +6372,15 @@
     "count": 1
    },
    {
+    "name": "ProVention",
+    "count": 1
+   },
+   {
     "name": "Produbanco",
+    "count": 1
+   },
+   {
+    "name": "Productive Safety Net Program",
     "count": 1
    },
    {
@@ -6365,6 +6421,10 @@
    },
    {
     "name": "Public Policy Institute of California",
+    "count": 1
+   },
+   {
+    "name": "Public-Private Infrastructure Advisory Facility (PPIAF)",
     "count": 1
    },
    {
@@ -6940,6 +7000,10 @@
     "count": 1
    },
    {
+    "name": "Surety Fund",
+    "count": 1
+   },
+   {
     "name": "Susanne Moser Research & Consulting",
     "count": 1
    },
@@ -6969,6 +7033,10 @@
    },
    {
     "name": "Sustainalytics",
+    "count": 1
+   },
+   {
+    "name": "Swedish International Development Cooperation Agency (SIDA)",
     "count": 1
    },
    {
@@ -7184,6 +7252,10 @@
     "count": 1
    },
    {
+    "name": "The Travelers Companies",
+    "count": 1
+   },
+   {
     "name": "The University of Tokyo",
     "count": 1
    },
@@ -7396,6 +7468,10 @@
     "count": 1
    },
    {
+    "name": "UK Trade and Investment",
+    "count": 1
+   },
+   {
     "name": "UL Solutions",
     "count": 1
    },
@@ -7545,6 +7621,10 @@
    },
    {
     "name": "United Nations University",
+    "count": 1
+   },
+   {
+    "name": "United Nations University Institute for Environment and Human Security",
     "count": 1
    },
    {
@@ -8047,7 +8127,7 @@
   "access": [
    {
     "name": "source",
-    "count": 803
+    "count": 809
    },
    {
     "name": "paywall",
@@ -32954,6 +33034,72 @@
    "publisher": "Science Advances"
   },
   {
+   "nnn": 1009,
+   "title": "Financing Climate Adaptation and Nature-Based Infrastructure",
+   "authors": "Khafi Weekes; William Llewelyn Davies; Monica Bennett; Mariana Silva Zuniga; Brenden Jongman; Rob Richards; Charles Hurstel; Robert Pilkington; Eileen Burke; Irina Likhachova; Adam Hosking (Jacobs Consulting)",
+   "date": "2025-01-01",
+   "year": 2025,
+   "resource_type": "Report",
+   "themes": [
+    "Adaptation Finance Flows & Capital Mobilization",
+    "Nature-Based Solutions & Natural Capital",
+    "Infrastructure & Real Estate Resilience",
+    "Blended / Catalytic / Outcomes-Based Finance",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global",
+    "US",
+    "Africa",
+    "Latin America",
+    "Europe",
+    "Caribbean"
+   ],
+   "institutions": [
+    "World Bank",
+    "Global Facility for Disaster Reduction and Recovery",
+    "Public-Private Infrastructure Advisory Facility (PPIAF)",
+    "City Resilience Program (CRP)",
+    "Millennium Challenge Corporation (MCC)",
+    "Swedish International Development Cooperation Agency (SIDA)",
+    "Jacobs Consulting",
+    "The Nature Conservancy",
+    "US Environmental Protection Agency",
+    "Climate Policy Initiative"
+   ],
+   "permissions": "Open Access",
+   "url": "https://openknowledge.worldbank.org/entities/publication/447e9c1e-d990-456e-8103-7c5976b7327f",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This World Bank Group and GFDRR report assesses how to increase private sector participation and financing for climate adaptation and nature-based infrastructure in emerging and developing economies. Drawing on a desk review of more than 50 projects and deep dives into 18 case studies, it finds that every case relied on one of four cost recovery models (user pays, government pays, land value capture, climate-related funding) and one of four upfront financing models (PPPs with private finance, capital markets, own-source financing, public finance including donor grants). It argues that the public nature of flood, coastal and heat infrastructure makes revenue generation the core barrier, and recommends strengthening the economic case for public investment, the business case for private investment, and bankable project pipelines. Case studies include US projects such as the Fargo-Moorhead River Diversion, Mission Rock in San Francisco and DC Water's Rock Creek Project A, alongside projects in the UK, Colombia, Tanzania, Jordan, the Netherlands, Belize and elsewhere.",
+   "insights": [
+    "Developing countries need an estimated US$212 billion per year to finance adaptation, against current (2022) financing of only US$76 billion per year.",
+    "All case studies reviewed relied on one of four cost recovery models: user pays, government pays, land value capture, or climate-related funding such as carbon finance.",
+    "Four upfront financing models were identified: PPPs with private finance, capital markets finance, own-source corporate financing, and public finance including donor grants, the last being most valuable at project development or high-risk pilot stage.",
+    "Even where private finance was mobilized, the public sector in most cases remained partially or entirely responsible for covering the eventual project costs.",
+    "Land value capture has supported flood mitigation and coastal resilience investments in some cases but is rare and hard to implement successfully in practice.",
+    "The study reviewed 50+ projects globally and conducted deep dives into 18, supplemented by interviews including with the insurance and financial industries."
+   ],
+   "keywords": [
+    "adaptation infrastructure",
+    "nature-based infrastructure",
+    "private finance mobilization",
+    "public-private partnerships",
+    "land value capture",
+    "cost recovery",
+    "green bonds",
+    "environmental impact bond",
+    "EMDEs",
+    "flood risk management",
+    "coastal resilience",
+    "water security",
+    "urban heat"
+   ],
+   "has_attachment": true,
+   "publisher": null
+  },
+  {
    "nnn": 1003,
    "title": "Department of Housing and Urban Development: Resilience and Climate Initiatives",
    "authors": "U.S. Department of Housing and Urban Development",
@@ -50828,6 +50974,278 @@
    ],
    "has_attachment": true,
    "publisher": "The Wharton School"
+  },
+  {
+   "nnn": 1005,
+   "title": "Horn of Africa Risk Transfer for Adaptation (HARITA)",
+   "authors": "Swiss Re; Oxfam America",
+   "date": "2011-01-01",
+   "year": 2011,
+   "resource_type": "Case Study / Deal Profile",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Blended / Catalytic / Outcomes-Based Finance",
+    "Adaptation Finance Flows & Capital Mobilization"
+   ],
+   "geographies": [
+    "Africa"
+   ],
+   "institutions": [
+    "Swiss Re",
+    "Oxfam America",
+    "World Food Programme",
+    "Ethiopian National Meteorological Agency",
+    "Productive Safety Net Program",
+    "UNFCCC"
+   ],
+   "permissions": "Open Access",
+   "url": "https://unfccc.int/files/adaptation/application/pdf/swiss_re.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This UNFCCC Private Sector Initiative case study describes the Horn of Africa Risk Transfer for Adaptation (HARITA) project developed by Oxfam America, Swiss Re and partners for drought-prone Tigray in Ethiopia. HARITA combines community risk reduction, weather index insurance, microcredit and savings, and lets cash-poor farmers pay premiums with labor on community resilience projects through an insurance-for-work add-on to Ethiopia's Productive Safety Net Program. Payouts trigger automatically when rainfall drops below a threshold. The case reports scaling results and the expansion of the model through the R4 Rural Resilience Initiative with the World Food Programme.",
+   "insights": [
+    "HARITA scaled from two hundred households in one village in 2009 to over 13,000 enrolled households in 43 villages in 2011, directly affecting approximately 75,000 people.",
+    "The insurance-for-work program is an add-on to the Productive Safety Net Program, which serves eight million chronically food-insecure households in Ethiopia.",
+    "Labor paid as premium goes into community-identified risk reduction projects such as improved irrigation or soil management.",
+    "Insurance payouts trigger automatically when rainfall drops below a pre-determined threshold.",
+    "From a donor perspective the R4 model is described as doubling investment value, since the same aid yields insurance and risk reduction simultaneously.",
+    "Swiss Re is the partnership's exclusive insurance sector sponsor and acts as reinsurer for the project."
+   ],
+   "keywords": [
+    "HARITA",
+    "R4 Rural Resilience Initiative",
+    "weather index insurance",
+    "insurance-for-work",
+    "drought",
+    "microinsurance",
+    "smallholder farmers",
+    "Ethiopia",
+    "Tigray",
+    "Productive Safety Net Program",
+    "reinsurance",
+    "risk layering"
+   ],
+   "has_attachment": true,
+   "publisher": null
+  },
+  {
+   "nnn": 1006,
+   "title": "Building Alliances Around Climate Insurance",
+   "authors": "Munich Re",
+   "date": "2010-01-01",
+   "year": 2010,
+   "resource_type": "Case Study / Deal Profile",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Climate Risk Data / Models / Analytics"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "institutions": [
+    "Munich RE",
+    "Munich Climate Insurance Initiative",
+    "United Nations University Institute for Environment and Human Security",
+    "ClimateWise",
+    "Geneva Association",
+    "UNEP Finance Initiative",
+    "London School of Economics Centre for Climate Change Economics and Policy",
+    "ProVention",
+    "World Bank",
+    "UNFCCC"
+   ],
+   "permissions": "Open Access",
+   "url": "https://unfccc.int/files/adaptation/application/pdf/munich_re.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This UNFCCC Private Sector Initiative case study describes Munich Re's work on climate insurance alliances, chiefly the Munich Climate Insurance Initiative (MCII), launched by Munich Re and partners in April 2005 and hosted at UNU-EHS. MCII brings insurers, climate experts, NGOs and researchers together to develop insurance-related risk management tools for developing countries. The case lists MCII's four objectives, its 2010 industry statement on adaptation, and Munich Re's work on climate data and with ProVention.",
+   "insights": [
+    "MCII was launched by Munich Re and other partners in April 2005 to support developing countries in adapting to climate change through insurance-related risk management tools.",
+    "MCII has four objectives: facilitate insurance-related solutions, run pilot projects, promote insurance-related approaches with other organizations, and promote loss-reduction measures.",
+    "For COP 16 in Cancun in 2010, MCII, ClimateWise, the Geneva Association and the UNEP Finance Initiative launched a global insurance industry statement on adaptation in developing countries.",
+    "Munich Re worked with the LSE Centre for Climate Change Economics and Policy to review the state of climate modelling under uncertainty.",
+    "Munich Re is a partner of ProVention, established by the World Bank in 2000 to address natural disasters in developing countries."
+   ],
+   "keywords": [
+    "Munich Climate Insurance Initiative",
+    "MCII",
+    "climate insurance",
+    "reinsurance",
+    "developing countries",
+    "loss reduction",
+    "COP 16",
+    "insurance industry statement",
+    "climate modelling",
+    "ProVention",
+    "adaptation"
+   ],
+   "has_attachment": true,
+   "publisher": null
+  },
+  {
+   "nnn": 1008,
+   "title": "Insuring Against Climate Impacts and Rewarding Sustainable Business Practices",
+   "authors": "Allianz",
+   "date": "2009-01-01",
+   "year": 2009,
+   "resource_type": "Case Study / Deal Profile",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global",
+    "Asia",
+    "Africa",
+    "Latin America"
+   ],
+   "institutions": [
+    "Allianz",
+    "Bajaj Allianz",
+    "CARE International",
+    "GIZ",
+    "Planet Finance",
+    "Surety Fund",
+    "HSBC",
+    "UNFCCC",
+    "Network for Business Sustainability",
+    "UK Trade and Investment",
+    "PwC"
+   ],
+   "permissions": "Open Access",
+   "url": "https://unfccc.int/files/adaptation/nairobi_work_programme/private_sector_initiative/application/pdf/allianz.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This UNFCCC Private Sector Initiative case study describes Allianz's climate-related insurance activity. It cites Allianz's forecast of annual weather-related disaster damage, its first flood catastrophe bond, and its micro-insurance products in six countries, including partnerships in India, Indonesia and Egypt and a crop insurance product in Brazil. It reports that providing microinsurance to populations vulnerable to climate change brought Allianz thousands of new customers.",
+   "insights": [
+    "Allianz forecasted US$80-120 billion of annual damage globally from weather-related disasters over the period 2010-19.",
+    "Allianz's first flood catastrophe bond is part of a USD 1 billion programme to spread the risk of severe regional floods across a global fund.",
+    "Allianz offers micro-insurance products in 6 countries: India, Indonesia, Egypt, Cameroon, Senegal and Colombia.",
+    "Bajaj Allianz launched its first microinsurance product in India in 2003 and went on to cover more than 100,000 customers.",
+    "In Egypt a pilot with Planet Finance, Surety Fund and European reinsurers offers death and disability insurance to more than 30,000 customers.",
+    "In 2009 Allianz launched a crop insurance product in Brazil with HSBC covering strong winds, hail, frost and excessive rain."
+   ],
+   "keywords": [
+    "microinsurance",
+    "catastrophe bond",
+    "flood risk",
+    "crop insurance",
+    "Allianz",
+    "Bajaj Allianz",
+    "CARE International",
+    "India",
+    "Brazil",
+    "Egypt",
+    "weather-related disasters",
+    "climate adaptation"
+   ],
+   "has_attachment": true,
+   "publisher": null
+  },
+  {
+   "nnn": 1004,
+   "title": "An Ounce of Prevention—Linking the Interests of Homeowners, Business, and Insurance Providers",
+   "authors": "The Travelers Companies, Inc.",
+   "date": "2006-01-01",
+   "year": 2006,
+   "resource_type": "Case Study / Deal Profile",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Infrastructure & Real Estate Resilience",
+    "Climate Risk Data / Models / Analytics"
+   ],
+   "geographies": [
+    "US"
+   ],
+   "institutions": [
+    "The Travelers Companies",
+    "Inc.",
+    "UNFCCC",
+    "Pew Center on Global Climate Change"
+   ],
+   "permissions": "Open Access",
+   "url": "https://unfccc.int/files/adaptation/application/pdf/the_travelers_companies.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This UNFCCC Private Sector Initiative case study describes how The Travelers Companies, a large US property and casualty insurer headquartered in St. Paul, Minnesota, built a more cohesive and integrated approach to climate risk after the severe 2004 and 2005 Atlantic hurricane seasons. It lists the adaptation actions taken: reassessing coastal underwriting, updating catastrophe modeling, offering risk control services, redesigning pricing to reward loss mitigation, and outreach to communities and governments. The case shows an insurer using underwriting terms and price incentives to push households and businesses toward loss control.",
+   "insights": [
+    "Travelers expanded its definition of coastal areas to include counties farther inland, and coastal customers now assume a greater share of risk, giving them incentives for loss control and adaptation.",
+    "Catastrophe modeling was updated because estimates of losses in severe weather scenarios are rising with more frequent and severe hurricanes, coastal development and rising repair costs.",
+    "Pricing for commercial and personal customers accounts for building age, construction and loss mitigation efforts.",
+    "The company develops incentives for customers who install storm resistant components such as shutters or fortified roofs.",
+    "Travelers advocates to governments for more robust building codes, enhanced land-use planning and hurricane preparedness."
+   ],
+   "keywords": [
+    "property and casualty insurance",
+    "coastal underwriting",
+    "catastrophe modeling",
+    "risk-based pricing",
+    "loss mitigation incentives",
+    "fortified roofs",
+    "building codes",
+    "hurricane risk",
+    "risk control services",
+    "insurer adaptation",
+    "Travelers"
+   ],
+   "has_attachment": true,
+   "publisher": null
+  },
+  {
+   "nnn": 1007,
+   "title": "Hurricane Katrina: A Climate Wakeup Call",
+   "authors": "Entergy Corporation",
+   "date": "2005-01-01",
+   "year": 2005,
+   "resource_type": "Case Study / Deal Profile",
+   "themes": [
+    "Infrastructure & Real Estate Resilience",
+    "Climate Risk Data / Models / Analytics"
+   ],
+   "geographies": [
+    "US",
+    "Louisiana",
+    "Texas"
+   ],
+   "institutions": [
+    "Entergy Corporation",
+    "UNFCCC",
+    "Network for Business Sustainability",
+    "PwC"
+   ],
+   "permissions": "Open Access",
+   "url": "https://unfccc.int/files/adaptation/nairobi_work_programme/private_sector_initiative/application/pdf/entergy.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This UNFCCC Private Sector Initiative case study describes how Entergy Corporation, a utility serving 2.7 million customers in Arkansas, Louisiana, Mississippi and Texas, responded to Hurricanes Katrina and Rita. It reports the conclusions of an Entergy-commissioned study of Gulf Coast climate risk, the relocation of business centers to spread risk across the service area, and a three-phase climate risk analysis by a business continuity group. It notes that as a regulated utility Entergy's investments must be cost effective, which constrains more expensive anticipatory adaptation.",
+   "insights": [
+    "Entergy's commissioned report concluded the Gulf Coast could face cumulative economic damages as high as $350 billion over the next 20 years.",
+    "The report stated that in the 2030 timeframe Katrina/Rita-type years of economic impact may become a once in every generation event rather than once every ~100 years.",
+    "Entergy suffered $2 billion in losses from Hurricanes Katrina and Rita.",
+    "After Katrina Entergy moved a data center to Little Rock, Arkansas, created data storage redundancy, and moved its transmission center to Jackson, Mississippi.",
+    "A business continuity group ran a three-phase analysis: a scoping study over 20 years, 20 to 50 years and end of century, a correlation of risks with assets, and an assessment of mitigation plans.",
+    "As a regulated utility, Entergy's investment decisions must be cost effective to keep electricity prices reasonable."
+   ],
+   "keywords": [
+    "Hurricane Katrina",
+    "Hurricane Rita",
+    "electric utility",
+    "Gulf Coast",
+    "business continuity",
+    "climate risk assessment",
+    "GIS mapping",
+    "infrastructure relocation",
+    "regulated utility",
+    "physical climate risk",
+    "Entergy"
+   ],
+   "has_attachment": true,
+   "publisher": null
   }
  ]
 }
