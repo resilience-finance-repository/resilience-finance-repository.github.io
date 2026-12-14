@@ -1,12 +1,12 @@
 {
   "_readme": "First-page renders of Open Access PDFs, by NNN. Written by scripts/build_thumbnails.py. The images live in site/thumbs/, which is GITIGNORED: a page image is derived from a source document and a committed one cannot be taken back without rewriting history, so they reach a host through the deploy rather than through a commit. Copy site/thumbs/ alongside site/ when publishing. A record absent from here is not an error: the page draws a tile from its kind and year instead.",
-  "generated_utc": "2026-12-14T15:46:24Z",
-  "payload_generated_utc": "2026-12-14T15:46:16Z",
+  "generated_utc": "2026-12-14T17:21:04Z",
+  "payload_generated_utc": "2026-12-14T17:20:49Z",
   "width": 400,
   "counts": {
-    "rendered": 784,
-    "open_access": 808,
-    "records": 864
+    "rendered": 807,
+    "open_access": 831,
+    "records": 890
   },
   "records": {
     "7": {
@@ -2360,6 +2360,144 @@
     },
     "1009": {
       "file": "thumbs/1009.jpg"
+    },
+    "1010": {
+      "file": "thumbs/1010.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1011": {
+      "file": "thumbs/1011.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1012": {
+      "file": "thumbs/1012.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1013": {
+      "file": "thumbs/1013.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1014": {
+      "file": "thumbs/1014.jpg",
+      "w": 400,
+      "h": 247,
+      "from": "attachment"
+    },
+    "1015": {
+      "file": "thumbs/1015.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1016": {
+      "file": "thumbs/1016.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1017": {
+      "file": "thumbs/1017.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1018": {
+      "file": "thumbs/1018.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1019": {
+      "file": "thumbs/1019.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1020": {
+      "file": "thumbs/1020.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1021": {
+      "file": "thumbs/1021.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1022": {
+      "file": "thumbs/1022.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1024": {
+      "file": "thumbs/1024.jpg",
+      "w": 400,
+      "h": 567,
+      "from": "attachment"
+    },
+    "1025": {
+      "file": "thumbs/1025.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1026": {
+      "file": "thumbs/1026.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1027": {
+      "file": "thumbs/1027.jpg",
+      "w": 400,
+      "h": 225,
+      "from": "attachment"
+    },
+    "1028": {
+      "file": "thumbs/1028.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1029": {
+      "file": "thumbs/1029.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1032": {
+      "file": "thumbs/1032.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1033": {
+      "file": "thumbs/1033.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1034": {
+      "file": "thumbs/1034.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1035": {
+      "file": "thumbs/1035.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
     }
   }
 }

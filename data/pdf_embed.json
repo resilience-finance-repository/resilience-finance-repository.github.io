@@ -1,11 +1,11 @@
 {
   "_readme": "Which PDF source URLs may be framed, so site/viewer.html can offer to render them. Written by scripts/check_pdf_embedding.py, never by hand and never by the exporter. `embeddable: null` is UNCONFIRMED, a recorded outcome rather than a soft no, and the page treats it exactly as it treats a refusal: no button. A blocked frame renders blank, which is why this is measured rather than assumed.",
-  "generated_utc": "2026-12-14T15:46:57Z",
-  "payload_generated_utc": "2026-12-14T15:46:16Z",
+  "generated_utc": "2026-12-14T17:21:37Z",
+  "payload_generated_utc": "2026-12-14T17:20:49Z",
   "counts": {
-    "embeddable": 94,
-    "refused": 47,
-    "unconfirmed": 13
+    "embeddable": 96,
+    "refused": 54,
+    "unconfirmed": 16
   },
   "records": {
     "15": {
@@ -49,8 +49,8 @@
       "host_url": "https://www.systemiq.earth/wp-content/uploads/2025/10/FULL-REPORT-FINAL-Returns-on-resilience-Oct-2025.pdf"
     },
     "127": {
-      "embeddable": true,
-      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "embeddable": null,
+      "reason": "HTTP 500, unconfirmed",
       "host_url": "https://discovery.ucl.ac.uk/id/eprint/10217996/7/Medda_Municipal_resilience_bonds_for_earthquak.pdf"
     },
     "210": {
@@ -777,6 +777,66 @@
       "embeddable": true,
       "reason": "no X-Frame-Options and no restricting frame-ancestors",
       "host_url": "https://unfccc.int/files/adaptation/nairobi_work_programme/private_sector_initiative/application/pdf/allianz.pdf"
+    },
+    "1015": {
+      "embeddable": false,
+      "reason": "served text/html; charset=utf-8 rather than a PDF",
+      "host_url": "https://nicholasinstitute.duke.edu/sites/default/files/project/green-banks-and-community-lenders-financing-nature-based-solutions/case-study-library/utah-resilience-fund-NBS-case-study.pdf"
+    },
+    "1016": {
+      "embeddable": false,
+      "reason": "served text/html; charset=utf-8 rather than a PDF",
+      "host_url": "https://nicholasinstitute.duke.edu/sites/default/files/project/green-banks-and-community-lenders-financing-nature-based-solutions/case-study-library/stormwater-smart-ponds-NBS-case-study.pdf"
+    },
+    "1017": {
+      "embeddable": false,
+      "reason": "served text/html; charset=utf-8 rather than a PDF",
+      "host_url": "https://nicholasinstitute.duke.edu/sites/default/files/project/green-banks-and-community-lenders-financing-nature-based-solutions/case-study-library/natrx-oyster-reef-restoration-project-NBS-case-study.pdf"
+    },
+    "1018": {
+      "embeddable": false,
+      "reason": "served text/html; charset=utf-8 rather than a PDF",
+      "host_url": "https://nicholasinstitute.duke.edu/sites/default/files/project/green-banks-and-community-lenders-financing-nature-based-solutions/case-study-library/lookout-slough-NBS-case-study.pdf"
+    },
+    "1019": {
+      "embeddable": false,
+      "reason": "served text/html; charset=utf-8 rather than a PDF",
+      "host_url": "https://nicholasinstitute.duke.edu/sites/default/files/project/green-banks-and-community-lenders-financing-nature-based-solutions/case-study-library/dc-stormwater-retention-credit-trading-program_1.pdf"
+    },
+    "1020": {
+      "embeddable": false,
+      "reason": "served text/html; charset=utf-8 rather than a PDF",
+      "host_url": "https://nicholasinstitute.duke.edu/sites/default/files/project/green-banks-and-community-lenders-financing-nature-based-solutions/case-study-library/md-economic-dev-bond-case-study.pdf"
+    },
+    "1024": {
+      "embeddable": null,
+      "reason": "HTTP 403, unconfirmed",
+      "host_url": "https://www.climatebonds.net/files/documents/Climate-Resilience-Principles-A-framework-for-assessing-climate-resilience-investments.pdf"
+    },
+    "1025": {
+      "embeddable": null,
+      "reason": "HTTP 403, unconfirmed",
+      "host_url": "https://www.climatebonds.net/files/documents/Climate-Bonds_Resilience-Methodology_2024.pdf"
+    },
+    "1028": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://www.ccrif.org/sites/default/files/publications/strategic-plans/CCRIF-Strategic-Plan_2025-2030.pdf"
+    },
+    "1029": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://reports.weforum.org/docs/WEF_The_Business_of_Adaptation_2026.pdf"
+    },
+    "1032": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://recovery.pr.gov/documents/15th-Congressional-Report-on-PR-Economic-and-Disaster-Recovery_20260702T155104.464Z.pdf"
+    },
+    "1033": {
+      "embeddable": false,
+      "reason": "X-Frame-Options: SAMEORIGIN",
+      "host_url": "https://www.moodys.com/web/en/us/insights/resources/cre-resilience-under-adversity-whitepaper-2025.pdf"
     }
   }
 }
