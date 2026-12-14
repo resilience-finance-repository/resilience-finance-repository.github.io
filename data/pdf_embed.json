@@ -1,11 +1,11 @@
 {
   "_readme": "Which PDF source URLs may be framed, so site/viewer.html can offer to render them. Written by scripts/check_pdf_embedding.py, never by hand and never by the exporter. `embeddable: null` is UNCONFIRMED, a recorded outcome rather than a soft no, and the page treats it exactly as it treats a refusal: no button. A blocked frame renders blank, which is why this is measured rather than assumed.",
-  "generated_utc": "2026-12-07T13:44:26Z",
-  "payload_generated_utc": "2026-12-07T13:43:45Z",
+  "generated_utc": "2026-12-14T15:46:57Z",
+  "payload_generated_utc": "2026-12-14T15:46:16Z",
   "counts": {
     "embeddable": 94,
-    "refused": 52,
-    "unconfirmed": 9
+    "refused": 47,
+    "unconfirmed": 13
   },
   "records": {
     "15": {
@@ -224,8 +224,8 @@
       "host_url": "https://www.fema.gov/sites/default/files/documents/fema_policy-206-23-001-bca-discount-rate-and-streamlined-approaches_april-24-2024.pdf"
     },
     "466": {
-      "embeddable": false,
-      "reason": "X-Frame-Options: SAMEORIGIN",
+      "embeddable": null,
+      "reason": "HTTP 403, unconfirmed",
       "host_url": "https://www.nber.org/system/files/working_papers/w30445/w30445.pdf"
     },
     "505": {
@@ -369,8 +369,8 @@
       "host_url": "https://www.goldmansachs.com/our-commitments/sustainability/tcfd-report-2023/report.pdf"
     },
     "630": {
-      "embeddable": false,
-      "reason": "X-Frame-Options: SAMEORIGIN",
+      "embeddable": null,
+      "reason": "HTTP 403, unconfirmed",
       "host_url": "https://www.nber.org/system/files/working_papers/w29994/w29994.pdf"
     },
     "634": {
@@ -474,8 +474,8 @@
       "host_url": "https://www.artemis.bm/wp-content/uploads/2026/01/catastrophe-bond-ils-market-report-q4-2025.pdf"
     },
     "831": {
-      "embeddable": false,
-      "reason": "X-Frame-Options: SAMEORIGIN",
+      "embeddable": null,
+      "reason": "HTTP 403, unconfirmed",
       "host_url": "https://www.nber.org/system/files/working_papers/w30280/w30280.pdf"
     },
     "839": {
@@ -517,11 +517,6 @@
       "embeddable": true,
       "reason": "no X-Frame-Options and no restricting frame-ancestors",
       "host_url": "https://www.fsb.org/uploads/P160125.pdf"
-    },
-    "850": {
-      "embeddable": false,
-      "reason": "X-Frame-Options: SAMEORIGIN",
-      "host_url": "https://documents1.worldbank.org/curated/en/566041614722486484/pdf/Enabling-Private-Investment-in-Climate-Adaptation-and-Resilience-Current-Status-Barriers-to-Investment-and-Blueprint-for-Action.pdf"
     },
     "856": {
       "embeddable": true,
@@ -679,8 +674,8 @@
       "host_url": "https://www.fhfa.gov/sites/default/files/discussion_topics/Attachments/1506/PDR%20HFAD%20Response%20to%20FHFA%20Climate%20Change%20Mortgage%20Risk%20RFI%20v2.pdf"
     },
     "950": {
-      "embeddable": false,
-      "reason": "X-Frame-Options: SAMEORIGIN",
+      "embeddable": null,
+      "reason": "HTTP 403, unconfirmed",
       "host_url": "https://www.nber.org/system/files/working_papers/w28226/w28226.pdf"
     },
     "959": {

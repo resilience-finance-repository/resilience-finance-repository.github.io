@@ -1,19 +1,19 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-12-07T13:43:45Z",
+ "generated_utc": "2026-12-14T15:46:16Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
   "recorded_basis": "measured at export time"
  },
  "counts": {
-  "records": 865,
-  "with_link": 865,
+  "records": 864,
+  "with_link": 864,
   "without_link": 0,
-  "with_attachment": 460,
-  "open_access": 809,
+  "with_attachment": 459,
+  "open_access": 808,
   "access_states": {
-   "source": 809,
+   "source": 808,
    "paywall": 56
   },
   "year_min": 2005,
@@ -23,7 +23,7 @@
   "resource_type": [
    {
     "name": "Report",
-    "count": 300
+    "count": 299
    },
    {
     "name": "News Article / Blog Post",
@@ -89,11 +89,11 @@
    },
    {
     "name": "Adaptation Finance Flows & Capital Mobilization",
-    "count": 163
+    "count": 162
    },
    {
     "name": "Policy / Regulation / Supervision",
-    "count": 158
+    "count": 157
    },
    {
     "name": "Resilience Returns & the Economic Case",
@@ -101,7 +101,7 @@
    },
    {
     "name": "Blended / Catalytic / Outcomes-Based Finance",
-    "count": 133
+    "count": 132
    },
    {
     "name": "Nature-Based Solutions & Natural Capital",
@@ -123,7 +123,7 @@
    },
    {
     "name": "Global",
-    "count": 319
+    "count": 318
    },
    {
     "name": "California",
@@ -249,7 +249,7 @@
    },
    {
     "name": "World Bank",
-    "count": 86
+    "count": 85
    },
    {
     "name": "The Epicenter",
@@ -261,7 +261,7 @@
    },
    {
     "name": "Climate Policy Initiative",
-    "count": 40
+    "count": 39
    },
    {
     "name": "The Nature Conservancy",
@@ -280,10 +280,6 @@
     "count": 29
    },
    {
-    "name": "World Resources Institute",
-    "count": 28
-   },
-   {
     "name": "Moody's",
     "count": 27
    },
@@ -292,12 +288,16 @@
     "count": 27
    },
    {
-    "name": "Green Climate Fund",
-    "count": 25
+    "name": "World Resources Institute",
+    "count": 27
    },
    {
     "name": "World Economic Forum",
     "count": 25
+   },
+   {
+    "name": "Green Climate Fund",
+    "count": 24
    },
    {
     "name": "National Flood Insurance Program",
@@ -305,7 +305,7 @@
    },
    {
     "name": "United Nations Environment Programme",
-    "count": 23
+    "count": 22
    },
    {
     "name": "First Street Foundation",
@@ -388,10 +388,6 @@
     "count": 15
    },
    {
-    "name": "International Finance Corporation",
-    "count": 15
-   },
-   {
     "name": "Center for Disaster Philanthropy",
     "count": 14
    },
@@ -401,6 +397,10 @@
    },
    {
     "name": "Inter-American Development Bank",
+    "count": 14
+   },
+   {
+    "name": "International Finance Corporation",
     "count": 14
    },
    {
@@ -492,10 +492,6 @@
     "count": 10
    },
    {
-    "name": "European Bank for Reconstruction and Development",
-    "count": 10
-   },
-   {
     "name": "RMS",
     "count": 10
    },
@@ -510,6 +506,10 @@
    {
     "name": "Verisk",
     "count": 10
+   },
+   {
+    "name": "European Bank for Reconstruction and Development",
+    "count": 9
    },
    {
     "name": "Federal Reserve Board",
@@ -564,14 +564,6 @@
     "count": 8
    },
    {
-    "name": "Global Commission on Adaptation",
-    "count": 8
-   },
-   {
-    "name": "Global Facility for Disaster Reduction and Recovery",
-    "count": 8
-   },
-   {
     "name": "Government Finance Officers Association",
     "count": 8
    },
@@ -616,7 +608,11 @@
     "count": 7
    },
    {
-    "name": "Global Environment Facility",
+    "name": "Global Commission on Adaptation",
+    "count": 7
+   },
+   {
+    "name": "Global Facility for Disaster Reduction and Recovery",
     "count": 7
    },
    {
@@ -688,6 +684,10 @@
     "count": 6
    },
    {
+    "name": "Global Environment Facility",
+    "count": 6
+   },
+   {
     "name": "Goldman Sachs",
     "count": 6
    },
@@ -697,10 +697,6 @@
    },
    {
     "name": "JPMorgan Chase",
-    "count": 6
-   },
-   {
-    "name": "Lightsmith Group",
     "count": 6
    },
    {
@@ -809,6 +805,10 @@
    },
    {
     "name": "KB Home",
+    "count": 5
+   },
+   {
+    "name": "Lightsmith Group",
     "count": 5
    },
    {
@@ -1232,10 +1232,6 @@
     "count": 3
    },
    {
-    "name": "Multilateral Investment Guarantee Agency",
-    "count": 3
-   },
-   {
     "name": "Multilateral Investment Guarantee Agency (MIGA)",
     "count": 3
    },
@@ -1484,10 +1480,6 @@
     "count": 2
    },
    {
-    "name": "CARE International",
-    "count": 2
-   },
-   {
     "name": "CCRIF SPC",
     "count": 2
    },
@@ -1577,10 +1569,6 @@
    },
    {
     "name": "Climate Finance Alpha",
-    "count": 2
-   },
-   {
-    "name": "Climate Investment Funds",
     "count": 2
    },
    {
@@ -1940,6 +1928,10 @@
     "count": 2
    },
    {
+    "name": "Multilateral Investment Guarantee Agency",
+    "count": 2
+   },
+   {
     "name": "Munich Climate Insurance Initiative",
     "count": 2
    },
@@ -2081,10 +2073,6 @@
    },
    {
     "name": "Prudential Regulation Authority",
-    "count": 2
-   },
-   {
-    "name": "Public-Private Infrastructure Advisory Facility",
     "count": 2
    },
    {
@@ -2984,6 +2972,10 @@
     "count": 1
    },
    {
+    "name": "CARE International",
+    "count": 1
+   },
+   {
     "name": "CBRE",
     "count": 1
    },
@@ -3408,11 +3400,11 @@
     "count": 1
    },
    {
-    "name": "Climate Finance Advisors",
+    "name": "Climate Fund Managers",
     "count": 1
    },
    {
-    "name": "Climate Fund Managers",
+    "name": "Climate Investment Funds",
     "count": 1
    },
    {
@@ -3441,10 +3433,6 @@
    },
    {
     "name": "Co-Impact",
-    "count": 1
-   },
-   {
-    "name": "Coalition for Climate Resilient Investment",
     "count": 1
    },
    {
@@ -3921,10 +3909,6 @@
    },
    {
     "name": "Encourage Capital",
-    "count": 1
-   },
-   {
-    "name": "Energy Development Corporation",
     "count": 1
    },
    {
@@ -4421,10 +4405,6 @@
    },
    {
     "name": "Global Facility for Disaster Reduction and Relief",
-    "count": 1
-   },
-   {
-    "name": "Global Infrastructure Facility",
     "count": 1
    },
    {
@@ -5413,10 +5393,6 @@
    },
    {
     "name": "MSCI Institute",
-    "count": 1
-   },
-   {
-    "name": "Macquarie Group",
     "count": 1
    },
    {
@@ -6421,6 +6397,10 @@
    },
    {
     "name": "Public Policy Institute of California",
+    "count": 1
+   },
+   {
+    "name": "Public-Private Infrastructure Advisory Facility",
     "count": 1
    },
    {
@@ -8127,7 +8107,7 @@
   "access": [
    {
     "name": "source",
-    "count": 809
+    "count": 808
    },
    {
     "name": "paywall",
@@ -19352,7 +19332,7 @@
     "The attribution is the state's, not a measurement. The release credits tort and litigation reform and says nothing about hazard, exposure or physical risk reduction, so the causal claim is asserted by the parties announcing it and is untested in the document.",
     "The county pattern is the analytically interesting part: the largest reductions land where litigation costs were highest, not where hazard is lowest. If that holds, a material share of what Florida homeowners were paying was legal-system cost rather than risk cost, which is a different problem from the one adaptation finance is built to solve.",
     "Citizens is the state insurer of last resort, so its rate filing is a public-sector price rather than a market one. Its movements are policy decisions as much as actuarial ones, which is the caveat to attach to any use of these figures.",
-    "The wind-only policies in Monroe County are called out separately as reduced or held flat, which is worth noting: the most hazard-exposed coverage in the most exposed county is the one that did not fall."
+    "In Monroe County, more than 1,000 homeowners were due an average premium decrease of 11.3%. For over 8,000 wind-only policies, Citizens announced that premiums would decrease or stay the same. The release does not say how many would receive a decrease or how large it would be."
    ],
    "keywords": [
     "Citizens Property Insurance",
@@ -33097,7 +33077,7 @@
     "urban heat"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "World Bank"
   },
   {
    "nnn": 1003,
@@ -34154,7 +34134,7 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "A Global Innovation Lab for Climate Finance instrument brief for the Paramo Wildfire Resilience Facility, proposed by Strata Advisors with Bogota's water fund Agua Somos and the Humboldt Institute. Paramos are high-altitude Andean ecosystems that cover 2 per cent of Colombia's territory and supply over 70 per cent of its drinking water; they cover 24 per cent of Bogota's watershed and provide all the city's drinking water, and wildfires affected nearly a third of that area between 1985 and 2022. Between November 2023 and January 2024 more than 340 fires destroyed over 17,000 hectares, overwhelming government funds and forcing crop-spraying planes into fire suppression, against a standing annual disaster response gap of USD 500 million. The Facility bundles two instruments under one governance structure. A wildfire parametric insurance pays out within 24 hours when parameters indicating high-intensity, high-burn-severity fire are met, with premiums paid by ecosystem service beneficiaries, utilities and large corporates dependent on paramo water, and payouts directed to fire brigades and ecosystem stewards. An Adaptation and Recovery Trust Fund finances pre-emptive risk reduction such as dry vegetation removal and community capacity building, and post-fire ecosystem rehabilitation, moving after the pilot to revenue-generating structures including habitat banks and results-based financing. The Bogota pilot mobilises USD 1.3 million, more than half from water-dependent companies, and targets water security for over 12 million people. The long-term plan is USD 8.6 million in grants, USD 3 million of private capital and USD 1.4 million of concessional capital.",
+   "summary": "A Global Innovation Lab for Climate Finance instrument brief for the Paramo Wildfire Resilience Facility, proposed by Strata Advisors with Bogota's water fund Agua Somos and the Humboldt Institute. Paramos are high-altitude Andean ecosystems that cover 2 per cent of Colombia's territory and supply over 70 per cent of its drinking water; they cover 24 per cent of Bogota's watershed and provide all the city's drinking water, and wildfires affected nearly a third of that area between 1985 and 2022. Between November 2023 and January 2024 more than 340 fires destroyed over 17,000 hectares, overwhelming government funds and forcing crop-spraying planes into fire suppression, against a standing annual disaster response gap of USD 500 million. The Facility bundles two instruments under one governance structure. A wildfire parametric insurance pays out within 24 hours when parameters indicating high-intensity, high-burn-severity fire are met, with premiums paid by ecosystem service beneficiaries, utilities and large corporates dependent on paramo water, and payouts directed to fire brigades and ecosystem stewards. An Adaptation and Recovery Trust Fund finances pre-emptive risk reduction such as dry vegetation removal and community capacity building, and post-fire ecosystem rehabilitation, moving after the pilot to revenue-generating structures including habitat banks and results-based financing. The Bogota pilot mobilises USD 1.3 million, more than half from water-dependent companies, and targets water security for over 12 million people. The long-term plan is USD 8.6 million of private capital, USD 1.4 million in grants and USD 3 million of concessional capital.",
    "insights": [
     "The diagram labels the edge explicitly: premium reduction through risk mitigation. The trust fund's spending on vegetation removal and restoration lowers the expected loss the parametric policy underwrites, so the risk reduction pays for itself through the premium, applied to an ecosystem rather than to built infrastructure.",
     "The premium payer is the ecosystem service beneficiary, not the landowner and not the state. Utilities and corporates that depend on paramo water buy the insurance that protects the watershed they draw from, which prices a natural asset by the revenue it protects downstream rather than by its own market value.",
@@ -39576,7 +39556,7 @@
     "SIDS"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "UN Framework Convention on Climate Change"
   },
   {
    "nnn": 997,
@@ -43572,7 +43552,7 @@
    "mirror_licence": null,
    "summary": "An arXiv preprint, by Subeen Pang and Chanyeol Choi of MIT and Wecover Platforms, proposing a data-driven parametric insurance framework built on Bayesian neural networks. Their argument is that traditional insurance risk models rest on statistical analyses that are inaccurate and becoming more flawed as climate change makes weather more erratic and extreme, and that data-driven parametric insurance can supplement traditional cover. They use the deep sigma point process, a Bayesian neural network approach, for the data analysis part of parametric insurance, with residential internet connectivity dropout in the United States as the case study.",
    "insights": [
-    "The case study is the interesting choice: residential internet connectivity dropout as the index. It is a continuously measured, nationally available proxy for infrastructure disruption that needs no weather station and no damage survey.",
+    "The researchers used past internet outages to estimate how likely homes were to lose connectivity under different combinations of wind, rain and temperature. Under their proposed policy, a payment would be triggered when the observed weather put the estimated outage probability above a specified threshold.",
     "A Bayesian approach gives calibrated uncertainty rather than a point estimate, which matters for a parametric trigger specifically: the quantity an underwriter needs is the distribution of basis risk, not its expected value.",
     "The authors' framing is that traditional statistical risk models are becoming more flawed as weather grows more erratic, and the Bayesian approach is offered as an answer to that non-stationarity rather than as a refinement of fit.",
     "It is a preprint and should be cited as one: the contribution to take from it is the trigger idea and the method rather than a peer-reviewed result."
@@ -46531,74 +46511,6 @@
    ],
    "has_attachment": true,
    "publisher": "Federal Housing Finance Agency"
-  },
-  {
-   "nnn": 850,
-   "title": "Enabling Private Investment in Climate Adaptation & Resilience: Current Status, Barriers to Investment and Blueprint for Action",
-   "authors": "Arame Tall; Sarah Lynagh; Candela Blanco Vecchi; Pepukaye Bardouille; Felipe Montoya Pino; Elham Shabahat; Vladimir Stenek; Fiona Stewart; Samantha Power; Cindy Paladines; Philippe Neves; Lori Kerr",
-   "date": "2021-01-01",
-   "year": 2021,
-   "resource_type": "Report",
-   "themes": [
-    "Adaptation Finance Flows & Capital Mobilization",
-    "Blended / Catalytic / Outcomes-Based Finance",
-    "Policy / Regulation / Supervision"
-   ],
-   "geographies": [
-    "Global"
-   ],
-   "institutions": [
-    "World Bank",
-    "International Finance Corporation",
-    "Global Facility for Disaster Reduction and Recovery",
-    "Global Infrastructure Facility",
-    "Public-Private Infrastructure Advisory Facility",
-    "Multilateral Investment Guarantee Agency",
-    "Global Commission on Adaptation",
-    "United Nations Environment Programme",
-    "Climate Policy Initiative",
-    "Green Climate Fund",
-    "Global Environment Facility",
-    "Climate Investment Funds",
-    "Coalition for Climate Resilient Investment",
-    "Climate Finance Advisors",
-    "Macquarie Group",
-    "Lightsmith Group",
-    "World Resources Institute",
-    "CARE International",
-    "European Bank for Reconstruction and Development",
-    "Energy Development Corporation"
-   ],
-   "permissions": "Open Access",
-   "url": "https://documents1.worldbank.org/curated/en/566041614722486484/pdf/Enabling-Private-Investment-in-Climate-Adaptation-and-Resilience-Current-Status-Barriers-to-Investment-and-Blueprint-for-Action.pdf",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This World Bank Group and IFC baseline report reviews the state of private investment in climate adaptation and resilience, the barriers that keep it low in developing countries, and a Blueprint for Action for governments. It finds that private sources supplied only about US$500 million, or 1.6 percent, of tracked adaptation finance, and groups the barriers into missing localized climate risk data, unclear government investment plans, and low perceived or actual returns. The Blueprint sets out five entry points, from long-term adaptation planning and a national adaptation investment plan to pipeline screening for bankable projects, project preparation and transaction support, plus a cross-cutting enabling environment component. Each entry point is illustrated with country case studies, and the approach was to be piloted in five countries in fiscal 2021 to 2023.",
-   "insights": [
-    "Global adaptation investment rose from about US$23 billion per year in 2015 to 2016 to US$30 billion per year in 2017 to 2018, less than one-fifth of total climate finance, and only about US$500 million (1.6 percent) came from private sources.",
-    "Water and wastewater management received 70 percent of private adaptation investment and energy and other infrastructure 17 percent, with most private adaptation investment going to higher-income countries.",
-    "UNEP estimates the cost of adaptation at US$140 to 300 billion per year by 2030 and US$280 to 500 billion by 2050, and US$57 to 95 trillion of infrastructure is expected to be built by 2030.",
-    "Citing the Global Commission on Adaptation, investing US$1.8 trillion in five areas from 2020 to 2030 could yield US$7.1 trillion in benefits, and US$800 million on early warning systems could cut disaster losses by US$3 to 16 billion per year.",
-    "The Blueprint names five entry points: adaptation planning, a national adaptation investment plan, pipeline screening for bankable projects, project preparation, and downstream transaction demonstration, with blended finance and credit enhancement as the tools for weak revenue streams.",
-    "Twelve case studies illustrate the approach, including an IFC peso-denominated green bond for EDC in the Philippines, the Dominica climate resilience and recovery plan, the CRAFT facility, and weather index insurance by NWK Agri-Services."
-   ],
-   "keywords": [
-    "adaptation finance",
-    "private investment",
-    "adaptation finance gap",
-    "blueprint for action",
-    "blended finance",
-    "bankable projects",
-    "national adaptation plans",
-    "project preparation",
-    "developing countries",
-    "climate risk data",
-    "multilateral development banks",
-    "green bond"
-   ],
-   "has_attachment": true,
-   "publisher": "World Bank"
   },
   {
    "nnn": 841,
@@ -51027,7 +50939,7 @@
     "risk layering"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "UN Framework Convention on Climate Change"
   },
   {
    "nnn": 1006,
@@ -51082,7 +50994,7 @@
     "adaptation"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "UN Framework Convention on Climate Change"
   },
   {
    "nnn": 1008,
@@ -51143,7 +51055,7 @@
     "climate adaptation"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "UN Framework Convention on Climate Change"
   },
   {
    "nnn": 1004,
@@ -51193,7 +51105,7 @@
     "Travelers"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "UN Framework Convention on Climate Change"
   },
   {
    "nnn": 1007,
@@ -51245,7 +51157,7 @@
     "Entergy"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "UN Framework Convention on Climate Change"
   }
  ]
 }

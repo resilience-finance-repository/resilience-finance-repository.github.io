@@ -1,12 +1,12 @@
 {
   "_readme": "First-page renders of Open Access PDFs, by NNN. Written by scripts/build_thumbnails.py. The images live in site/thumbs/, which is GITIGNORED: a page image is derived from a source document and a committed one cannot be taken back without rewriting history, so they reach a host through the deploy rather than through a commit. Copy site/thumbs/ alongside site/ when publishing. A record absent from here is not an error: the page draws a tile from its kind and year instead.",
-  "generated_utc": "2026-12-07T13:43:54Z",
-  "payload_generated_utc": "2026-12-07T13:43:45Z",
+  "generated_utc": "2026-12-14T15:46:24Z",
+  "payload_generated_utc": "2026-12-14T15:46:16Z",
   "width": 400,
   "counts": {
     "rendered": 784,
-    "open_access": 809,
-    "records": 865
+    "open_access": 808,
+    "records": 864
   },
   "records": {
     "7": {
@@ -2344,40 +2344,22 @@
       "file": "thumbs/1003.jpg"
     },
     "1004": {
-      "file": "thumbs/1004.jpg",
-      "w": 400,
-      "h": 567,
-      "from": "attachment"
+      "file": "thumbs/1004.jpg"
     },
     "1005": {
-      "file": "thumbs/1005.jpg",
-      "w": 400,
-      "h": 567,
-      "from": "attachment"
+      "file": "thumbs/1005.jpg"
     },
     "1006": {
-      "file": "thumbs/1006.jpg",
-      "w": 400,
-      "h": 567,
-      "from": "attachment"
+      "file": "thumbs/1006.jpg"
     },
     "1007": {
-      "file": "thumbs/1007.jpg",
-      "w": 400,
-      "h": 567,
-      "from": "attachment"
+      "file": "thumbs/1007.jpg"
     },
     "1008": {
-      "file": "thumbs/1008.jpg",
-      "w": 400,
-      "h": 567,
-      "from": "attachment"
+      "file": "thumbs/1008.jpg"
     },
     "1009": {
-      "file": "thumbs/1009.jpg",
-      "w": 400,
-      "h": 566,
-      "from": "attachment"
+      "file": "thumbs/1009.jpg"
     }
   }
 }
