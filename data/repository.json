@@ -1,19 +1,19 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-12-14T17:20:49Z",
+ "generated_utc": "2026-12-21T15:25:41Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
   "recorded_basis": "measured at export time"
  },
  "counts": {
-  "records": 890,
-  "with_link": 890,
+  "records": 892,
+  "with_link": 892,
   "without_link": 0,
-  "with_attachment": 478,
-  "open_access": 831,
+  "with_attachment": 480,
+  "open_access": 833,
   "access_states": {
-   "source": 831,
+   "source": 833,
    "paywall": 59
   },
   "year_min": 1999,
@@ -23,7 +23,7 @@
   "resource_type": [
    {
     "name": "Report",
-    "count": 307
+    "count": 308
    },
    {
     "name": "News Article / Blog Post",
@@ -39,7 +39,7 @@
    },
    {
     "name": "Policy Brief",
-    "count": 32
+    "count": 33
    },
    {
     "name": "Initiative / Finance Model",
@@ -69,7 +69,7 @@
   "theme": [
    {
     "name": "Insurance / Risk Transfer",
-    "count": 351
+    "count": 352
    },
    {
     "name": "State / Local / Community Resilience Finance",
@@ -77,19 +77,19 @@
    },
    {
     "name": "Infrastructure & Real Estate Resilience",
-    "count": 255
+    "count": 256
    },
    {
     "name": "Capital Markets / Credit / Risk Pricing",
-    "count": 215
+    "count": 216
    },
    {
     "name": "Climate Risk Data / Models / Analytics",
-    "count": 180
+    "count": 181
    },
    {
     "name": "Adaptation Finance Flows & Capital Mobilization",
-    "count": 167
+    "count": 168
    },
    {
     "name": "Resilience Returns & the Economic Case",
@@ -97,15 +97,15 @@
    },
    {
     "name": "Policy / Regulation / Supervision",
-    "count": 161
+    "count": 162
    },
    {
     "name": "Blended / Catalytic / Outcomes-Based Finance",
-    "count": 138
+    "count": 139
    },
    {
     "name": "Nature-Based Solutions & Natural Capital",
-    "count": 129
+    "count": 130
    },
    {
     "name": "Federal Resilience Policy & Funding",
@@ -113,17 +113,17 @@
    },
    {
     "name": "Disclosure / Metrics / Taxonomies",
-    "count": 100
+    "count": 102
    }
   ],
   "geography": [
    {
     "name": "US",
-    "count": 604
+    "count": 605
    },
    {
     "name": "Global",
-    "count": 328
+    "count": 330
    },
    {
     "name": "California",
@@ -135,11 +135,11 @@
    },
    {
     "name": "Europe",
-    "count": 58
+    "count": 59
    },
    {
     "name": "Asia",
-    "count": 45
+    "count": 46
    },
    {
     "name": "Latin America",
@@ -249,7 +249,7 @@
    },
    {
     "name": "World Bank",
-    "count": 87
+    "count": 88
    },
    {
     "name": "The Epicenter",
@@ -265,11 +265,11 @@
    },
    {
     "name": "The Nature Conservancy",
-    "count": 38
+    "count": 39
    },
    {
     "name": "National Oceanic and Atmospheric Administration",
-    "count": 34
+    "count": 35
    },
    {
     "name": "Climate Bonds Initiative",
@@ -284,16 +284,16 @@
     "count": 29
    },
    {
+    "name": "Green Climate Fund",
+    "count": 28
+   },
+   {
     "name": "Moody's",
     "count": 28
    },
    {
-    "name": "Green Climate Fund",
-    "count": 27
-   },
-   {
     "name": "OECD",
-    "count": 27
+    "count": 28
    },
    {
     "name": "World Economic Forum",
@@ -352,12 +352,24 @@
     "count": 18
    },
    {
+    "name": "Aon",
+    "count": 17
+   },
+   {
+    "name": "Intergovernmental Panel on Climate Change",
+    "count": 17
+   },
+   {
+    "name": "International Monetary Fund",
+    "count": 17
+   },
+   {
     "name": "Munich RE",
     "count": 17
    },
    {
-    "name": "Aon",
-    "count": 16
+    "name": "Task Force on Climate-related Financial Disclosures",
+    "count": 17
    },
    {
     "name": "California Forward",
@@ -368,19 +380,7 @@
     "count": 16
    },
    {
-    "name": "Intergovernmental Panel on Climate Change",
-    "count": 16
-   },
-   {
-    "name": "International Monetary Fund",
-    "count": 16
-   },
-   {
     "name": "Quantified Ventures",
-    "count": 16
-   },
-   {
-    "name": "Task Force on Climate-related Financial Disclosures",
     "count": 16
    },
    {
@@ -580,6 +580,10 @@
     "count": 8
    },
    {
+    "name": "Insurance Institute for Business and Home Safety",
+    "count": 8
+   },
+   {
     "name": "International Sustainability Standards Board",
     "count": 8
    },
@@ -612,6 +616,10 @@
     "count": 8
    },
    {
+    "name": "World Meteorological Organization",
+    "count": 8
+   },
+   {
     "name": "Bank of England",
     "count": 7
    },
@@ -624,11 +632,11 @@
     "count": 7
    },
    {
-    "name": "Global Facility for Disaster Reduction and Recovery",
+    "name": "Global Environment Facility",
     "count": 7
    },
    {
-    "name": "Insurance Institute for Business and Home Safety",
+    "name": "Global Facility for Disaster Reduction and Recovery",
     "count": 7
    },
    {
@@ -680,11 +688,11 @@
     "count": 7
    },
    {
-    "name": "World Meteorological Organization",
-    "count": 7
+    "name": "AECOM",
+    "count": 6
    },
    {
-    "name": "AECOM",
+    "name": "Adaptation Fund",
     "count": 6
    },
    {
@@ -717,10 +725,6 @@
    },
    {
     "name": "Federal Housing Administration",
-    "count": 6
-   },
-   {
-    "name": "Global Environment Facility",
     "count": 6
    },
    {
@@ -776,15 +780,15 @@
     "count": 6
    },
    {
+    "name": "United Nations",
+    "count": 6
+   },
+   {
     "name": "University of Miami Climate Resilience Institute",
     "count": 6
    },
    {
     "name": "AXA",
-    "count": 5
-   },
-   {
-    "name": "Adaptation Fund",
     "count": 5
    },
    {
@@ -881,10 +885,6 @@
    },
    {
     "name": "U.S. Forest Service",
-    "count": 5
-   },
-   {
-    "name": "United Nations",
     "count": 5
    },
    {
@@ -1236,6 +1236,10 @@
     "count": 3
    },
    {
+    "name": "Impact Forecasting",
+    "count": 3
+   },
+   {
     "name": "Inc.",
     "count": 3
    },
@@ -1408,6 +1412,10 @@
     "count": 3
    },
    {
+    "name": "United States Geological Survey",
+    "count": 3
+   },
+   {
     "name": "Universidad de Cantabria",
     "count": 3
    },
@@ -1433,6 +1441,10 @@
    },
    {
     "name": "World Food Programme",
+    "count": 3
+   },
+   {
+    "name": "World Health Organization",
     "count": 3
    },
    {
@@ -1836,6 +1848,10 @@
     "count": 2
    },
    {
+    "name": "Forest Trends",
+    "count": 2
+   },
+   {
     "name": "G20 Sustainable Finance Working Group",
     "count": 2
    },
@@ -1901,10 +1917,6 @@
    },
    {
     "name": "ISS STOXX",
-    "count": 2
-   },
-   {
-    "name": "Impact Forecasting",
     "count": 2
    },
    {
@@ -2073,6 +2085,10 @@
    },
    {
     "name": "National Institute of Standards and Technology",
+    "count": 2
+   },
+   {
+    "name": "National Interagency Fire Center",
     "count": 2
    },
    {
@@ -2436,10 +2452,6 @@
     "count": 2
    },
    {
-    "name": "United States Geological Survey",
-    "count": 2
-   },
-   {
     "name": "University College London",
     "count": 2
    },
@@ -2513,10 +2525,6 @@
    },
    {
     "name": "Woodwell Climate Research Center",
-    "count": 2
-   },
-   {
-    "name": "World Health Organization",
     "count": 2
    },
    {
@@ -4444,10 +4452,6 @@
     "count": 1
    },
    {
-    "name": "Forest Trends",
-    "count": 1
-   },
-   {
     "name": "Formidable Services",
     "count": 1
    },
@@ -5085,6 +5089,10 @@
    },
    {
     "name": "Institute for Advanced Analytics",
+    "count": 1
+   },
+   {
+    "name": "Institute for Catastrophic Loss Reduction",
     "count": 1
    },
    {
@@ -6017,10 +6025,6 @@
    },
    {
     "name": "National Institutes of Health",
-    "count": 1
-   },
-   {
-    "name": "National Interagency Fire Center",
     "count": 1
    },
    {
@@ -7064,6 +7068,10 @@
     "count": 1
    },
    {
+    "name": "Sanitation and Water for All",
+    "count": 1
+   },
+   {
     "name": "Sant'Anna School of Advanced Studies",
     "count": 1
    },
@@ -7804,6 +7812,10 @@
     "count": 1
    },
    {
+    "name": "UN-Water",
+    "count": 1
+   },
+   {
     "name": "UNC Center on Climate",
     "count": 1
    },
@@ -7900,7 +7912,15 @@
     "count": 1
    },
    {
+    "name": "United Nations Children's Fund",
+    "count": 1
+   },
+   {
     "name": "United Nations Climate Change High-Level Champions",
+    "count": 1
+   },
+   {
+    "name": "United Nations Conference on Trade and Development",
     "count": 1
    },
    {
@@ -7929,6 +7949,10 @@
    },
    {
     "name": "United Nations Global Compact",
+    "count": 1
+   },
+   {
+    "name": "United Nations Secretariat",
     "count": 1
    },
    {
@@ -8424,6 +8448,10 @@
     "count": 1
    },
    {
+    "name": "World Wide Fund for Nature",
+    "count": 1
+   },
+   {
     "name": "Wuuii",
     "count": 1
    },
@@ -8511,7 +8539,7 @@
   "access": [
    {
     "name": "source",
-    "count": 831
+    "count": 833
    },
    {
     "name": "paywall",
@@ -8855,6 +8883,74 @@
    ],
    "has_attachment": false,
    "publisher": "Artemis"
+  },
+  {
+   "nnn": 1036,
+   "title": "Interactive Dialogue 3: Investments for Water: Financing, Technology and Innovation, and Capacity-Building",
+   "authors": "United Nations Secretariat",
+   "date": "2026-11-18",
+   "year": 2026,
+   "resource_type": "Policy Brief",
+   "themes": [
+    "Adaptation Finance Flows & Capital Mobilization",
+    "Blended / Catalytic / Outcomes-Based Finance",
+    "Capital Markets / Credit / Risk Pricing",
+    "Infrastructure & Real Estate Resilience",
+    "Nature-Based Solutions & Natural Capital",
+    "Policy / Regulation / Supervision",
+    "Disclosure / Metrics / Taxonomies"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "institutions": [
+    "United Nations",
+    "United Nations Secretariat",
+    "World Bank",
+    "International Monetary Fund",
+    "OECD",
+    "UN-Water",
+    "United Nations Conference on Trade and Development",
+    "World Health Organization",
+    "United Nations Children's Fund",
+    "Sanitation and Water for All",
+    "Global Environment Facility",
+    "Adaptation Fund",
+    "Green Climate Fund",
+    "World Wide Fund for Nature",
+    "The Nature Conservancy",
+    "Forest Trends"
+   ],
+   "permissions": "Open Access",
+   "url": "https://sdgs.un.org/conferences/water2026/documentation",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This concept paper, prepared by the UN Secretariat for interactive dialogue 3 of the 2026 United Nations Water Conference, sets out the scale of the water investment gap and why public, concessional and private finance are failing to close it. It finds water investment is over 90 per cent publicly funded, that private capital contributes less than 2 per cent in low- and middle-income countries, and that only 3 to 5 per cent of climate finance reaches water. It argues the barrier is governance and enabling conditions (cost-reflective tariffs, creditworthy utilities, predictable regulation) as much as capital. It proposes two objectives, more money for water and better impact from it, with instruments mapped by investment category, including resilience bonds, parametric risk finance and debt-for-water swaps, and targets by actor.",
+   "insights": [
+    "Economic losses from water insecurity include $260 billion per year from inadequate water supply and sanitation, $120 billion from urban flooding and $94 billion from irrigation insecurity, exceeding the cost of investment.",
+    "Achieving Sustainable Development Goal 6 requires more than $1 trillion per year, 1.21 per cent of global GDP; public water budgets are 0.24 per cent of GDP in developing countries, and the paper targets doubling this to 0.5 per cent.",
+    "National development banks allocate only 1–2 per cent of their portfolios to water against 5–10 per cent for multilateral development banks, and private capital is less than 2 per cent of water investment in low- and middle-income countries.",
+    "Just 3–5 per cent of total climate finance flows reach water; the paper proposes a dedicated water window spanning the Fund for Responding to Loss and Damage, the Adaptation Fund and the Global Environment Facility.",
+    "For the resilience and risk management category, Table 1 names resilience bonds, parametric risk finance and insurance-linked instruments as diversification instruments beyond government budgets and climate funds.",
+    "Investment in nature-based solutions for water reached $49 billion in 2023, double a decade earlier, yet 97 per cent still originates from Governments."
+   ],
+   "keywords": [
+    "water finance",
+    "investment gap",
+    "blended finance",
+    "debt-for-water swaps",
+    "utility creditworthiness",
+    "tariff reform",
+    "resilience bonds",
+    "parametric risk finance",
+    "climate finance",
+    "nature-based solutions",
+    "water investment taxonomy",
+    "UN Water Conference 2026"
+   ],
+   "has_attachment": true,
+   "publisher": null
   },
   {
    "nnn": 975,
@@ -9758,7 +9854,7 @@
     "recovery revenue"
    ],
    "has_attachment": false,
-   "publisher": null
+   "publisher": "The Disaster Capitalist"
   },
   {
    "nnn": 987,
@@ -10957,13 +11053,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The article reports that New Zealand's public Natural Hazards Commission secured a record NZ$12.3 billion (US$7.2 billion) of reinsurance for 2026, 20% more than the NZ$10.3 billion placed in 2025 and on a more cost-effective basis. The programme includes NZ$225 million from the multi-year Totara Re Series 2023-1 catastrophe bond, in force until May 2027. It presents the placement as an example of a public catastrophe scheme combining traditional reinsurance and capital markets to protect the Crown's balance sheet.",
+   "summary": "The article reports that New Zealand's Natural Hazards Commission secured a record NZ$12.3 billion ($7.2 billion, currency not named) of reinsurance for 2026, 20% more than the NZ$10.3 billion placement arranged the year before, and that NHC said the cover was secured on a more cost-effective basis than in 2025. The programme includes NZ$225 million from the multi-year Totara Re Series 2023-1 catastrophe bond, in force until May 2027. Beinsure's analysts say the placement shows how mature public catastrophe schemes can use traditional reinsurance and capital markets together, and NHC's chief executive says the cover helps protect the Crown's balance sheet.",
    "insights": [
-    "The 2026 reinsurance programme is NZ$12.3 billion (US$7.2 billion), 20% larger than the NZ$10.3 billion of 2025.",
+    "The article reports the 2026 reinsurance programme at NZ$12.3 billion ($7.2 billion, currency not named), 20% larger than the NZ$10.3 billion placement arranged the year before.",
     "The programme includes NZ$225 million from the Totara Re Series 2023-1 catastrophe bond, which remains in force until May 2027.",
     "NHC reports the larger cover was bought more cost-effectively than in 2025.",
-    "The CEO, Tina Mitchell, attributes reinsurer support to scheme design, hazard science and modelling, investment in resilience and transparency with reinsurers.",
-    "The cover responds to earthquakes, storms, floods and other large disasters affecting insured homeowners."
+    "NHC's chief executive, Tina Mitchell, says reinsurers' willingness to increase support reflects the strength of NHC's scheme, its natural hazard science and modelling, its investment in resilience and the transparency of its engagement with reinsurers.",
+    "The article says the added NZ$2.1 billion of protection covers claims arising from earthquakes, storms, floods and other large-scale disasters affecting insured homeowners."
    ],
    "keywords": [
     "New Zealand",
@@ -12855,7 +12951,7 @@
     "congressional report"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Central Office for Recovery, Reconstruction and Resiliency"
   },
   {
    "nnn": 400,
@@ -13488,13 +13584,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "Uganda's Ministry of Finance, Planning and Economic Development has launched an approach to integrate the economic and fiscal benefits of adaptation and resilience investments into sovereign debt sustainability analysis, which the article describes as a global first. An interim report sets out how returns on resilience could be made visible in debt dynamics and credit profiles. Treasury head Dr Ramathan Ggoobi argues that sovereign risk assessments capture the upfront fiscal cost of resilience but not its long-term benefits, which raises borrowing costs for countries that invest in resilience.",
+   "summary": "Uganda's Ministry of Finance, Planning and Economic Development has launched an approach to integrate the economic and fiscal benefits of adaptation and resilience investments into sovereign debt sustainability analysis, which the article describes as a global first. According to the article, an interim report released by the ministry says the new framework seeks to make the returns on resilience investments visible within sovereign debt dynamics and credit profiles. Dr Ramathan Ggoobi, Uganda's Permanent Secretary and Secretary to the Treasury, argues that sovereign risk assessments often capture only the upfront fiscal costs of resilience investments without fully reflecting their long-term benefits, so that countries investing in resilience may face rising borrowing costs and shrinking fiscal space.",
    "insights": [
-    "Uganda is described as the first country to integrate the benefits of resilience investments into sovereign debt sustainability analysis.",
-    "The ministry's interim report aims to make returns on resilience visible within sovereign debt dynamics and credit profiles.",
-    "Dr Ggoobi says current sovereign risk assessments capture only upfront fiscal costs of resilience and overlook long-term benefits.",
-    "Agriculture and agro-industrialisation, pillars of Uganda's Tenfold Growth Strategy, are highly exposed to climate and nature shocks.",
-    "Uganda co-chairs the Coalition of Finance Ministers for Climate Action and hopes other countries adopt the method."
+    "The article describes Uganda as the first country to integrate the economic and fiscal benefits of resilience investments into sovereign debt sustainability analysis.",
+    "According to the article, the ministry's interim report says the new framework seeks to make returns on resilience investments visible within sovereign debt dynamics and credit profiles.",
+    "Dr Ggoobi says sovereign risk assessments often capture only the upfront fiscal costs of resilience investments, without fully reflecting their long-term benefits.",
+    "The article states that agriculture and agro-industrialisation, key pillars of Uganda's Tenfold Growth Strategy, remain highly vulnerable to climate change, nature degradation and external economic shocks.",
+    "The article reports that Uganda co-chairs the Coalition of Finance Ministers for Climate Action, and that Dr Ggoobi hopes Uganda's work will inspire other nations to adopt similar approaches."
    ],
    "keywords": [
     "Uganda",
@@ -13720,13 +13816,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The article reports a Zurich Insurance study finding that about $165 billion of renewable energy assets across ASEAN, assessed at 1,380 existing and planned sites, could be exposed to physical climate risk. Zurich estimates that about $13 billion of upfront resilience investment could cut projected financial exposure by 40% to 50%, a return of 6.5 times. The report treats resilience as a driver of bankability and insurability and recommends screening, stress-testing and quantifying resilience benefits for lenders and insurers.",
+   "summary": "The article reports a Zurich Insurance report estimating that about $165 billion of renewable energy assets across ASEAN (excluding Timor-Leste), assessed at 1,380 existing and planned generation sites, could be exposed to climate risks. Zurich estimates that about $13 billion of upfront investment in resilience measures could cut projected financial exposure from climate events by 40% to 50%, with an estimated return of 6.5 times; the article gives no base, period or method for either figure. The report treats climate resilience investment as a key factor in bankability, says resilience measures can affect insurability, and recommends climate risk screening, stress-testing of high-risk assets, hazard-specific design standards and clearer quantification of resilience benefits to support financing and insurance decisions.",
    "insights": [
-    "About $165 billion of ASEAN renewable assets across 1,380 sites (excluding Timor-Leste) could be exposed to climate risk.",
-    "75% of total generation capacity could face severe climate risk exposure by 2030, and about 80% of solar sites are projected to fall into higher-risk categories by 2030.",
-    "An upfront resilience investment of about $13 billion could reduce projected exposure by 40% to 50%, an estimated 6.5 times return.",
-    "A modelled severe hail event could cause up to 90% damage to an unprotected solar project, a loss of about $178.5 million with up to 21 months of recovery; automated hail stow systems reduce the exposure.",
-    "ASEAN targets 45% renewable share of installed capacity by 2030, up from 33%, requiring about $190 billion of clean energy investment by 2035."
+    "Zurich Insurance's report estimates that about $165 billion of ASEAN renewable energy assets, across 1,380 existing and planned generation sites (excluding Timor-Leste), could be exposed to climate risks.",
+    "Zurich Insurance's report finds that 75% of total generation capacity could face severe climate risk exposure by 2030, and that around 80% of solar sites are projected to fall into higher-risk categories by 2030.",
+    "Zurich estimates that an upfront investment of about $13 billion in resilience measures could reduce projected financial exposure from climate events by 40% to 50%, with an estimated return of 6.5 times; the article gives no base, period or method for either figure.",
+    "Zurich's report modelled a severe hail event that could cause up to 90% damage to a solar project without resilience measures, an estimated loss of about $178.5 million and a recovery of up to 21 months; it says measures such as automated hail stow systems could reduce exposure.",
+    "Zurich Insurance's report notes that ASEAN aims to raise renewable energy's share of installed capacity to 45% by 2030, up from 33% currently, requiring about $190 billion in clean energy investment by 2035."
    ],
    "keywords": [
     "ASEAN",
@@ -13875,14 +13971,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "Down To Earth reports on the first Veredas Dialogue at the SB64 Bonn climate talks on 9-10 June 2026, the successor to the Sharm el-Sheikh Dialogue on Paris Agreement Article 2.1(c). Sessions covered national policy tools, financial systems for climate resilience and international barriers to aligned finance. Adaptation discussion centred on the underpricing of climate costs, climate-risk insurance including subsidised and parametric products, disaster risk financing and fiscal integration. Participants also raised high capital costs and biased credit ratings for vulnerable countries, debt-for-nature and debt-for-climate swaps, and MDB guarantees and first-loss capital.",
+   "summary": "Down To Earth reports on the first Veredas Dialogue at the SB64 Bonn climate talks on 9-10 June 2026, the successor to the Sharm el-Sheikh Dialogue on Paris Agreement Article 2.1(c). The article reports that the dialogue's three sessions covered national implementation through policy instruments, financial systems for climate resilience, and the international dimensions of aligning global finance. Adaptation discussion centred on the underpricing of climate costs, climate-risk insurance including subsidised and parametric products, disaster risk financing and fiscal integration. Participants also raised high financing costs and biased credit ratings for vulnerable countries and said MDBs must provide guarantees and first-loss capital; Barbados reported using debt-for-nature and debt-for-climate swaps.",
    "insights": [
     "The Veredas Dialogue was launched under the COP30 Brazilian Presidency as successor to the Sharm el-Sheikh Dialogue (2023 to 2025) on Article 2.1(c).",
-    "Subsidising insurance was identified as critical to scaling adaptation finance, with parametric insurance providing immediate liquidity.",
-    "Norway prices 85 per cent of its emissions and uses the revenue to reduce income taxes for lower-income households.",
-    "Uganda's Climate Finance Unit is tracking a $26.5 billion commitment gap to be filled by 2030.",
-    "Barbados uses debt-for-nature and debt-for-climate swaps under the Bridgetown Initiative to fund its Environmental Sustainability Fund.",
-    "Participants said prudential frameworks and credit ratings penalise vulnerable nations, with perceived risk far exceeding actual default rates."
+    "Participants identified subsidising insurance as critical to increasing adaptation finance, and discussed insurers designing products such as parametric insurance to provide immediate liquidity to affected communities.",
+    "Norway, presenting at the dialogue, reported pricing 85 per cent of its emissions and using the revenue to reduce income taxes for lower-income households.",
+    "Uganda reported that its Climate Finance Unit tracks a $26.5 billion commitment gap that must be filled by 2030 to meet its national goals.",
+    "Barbados reported using debt-for-nature and debt-for-climate swaps under the Bridgetown Initiative to generate long-term savings for its Environmental Sustainability Fund.",
+    "Participants stressed that current prudential frameworks and biased credit ratings often punish vulnerable nations, with perceived risks far exceeding actual default rates."
    ],
    "keywords": [
     "Veredas Dialogue",
@@ -14207,13 +14303,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "CDP announced the launch of the Adaptation & Action Explorer, an AI-powered platform built with Google.org Fellowship support that combines climate hazard data from Google Earth Engine with disclosures from more than 1,000 subnational governments in over 80 countries. The tool lets cities, states and regions assess climate risk by location, review adaptation plans and project pipelines, find peer solutions and query the data through an AI assistant. It is intended to help governments prioritise interventions and present investable adaptation projects to funders.",
+   "summary": "CDP announced the launch of the Adaptation & Action Explorer, an AI-powered platform built with Google.org Fellowship support that combines climate hazard data from Google Earth Engine with disclosures from more than 1,000 subnational governments in over 80 countries. The tool lets cities, states and regions assess climate risk by location, review adaptation plans and project pipelines, find peer solutions and query the data through an AI assistant. CDP says the tool will support governments in prioritising interventions, strengthening the case for investment and engaging more effectively with funders and partners.",
    "insights": [
-    "The platform draws on CDP data from more than 1,000 disclosing governments across 80 countries, covering 16% of the global population.",
-    "Over 94% of disclosing governments reported being impacted by climate hazards in 2025.",
-    "In 2025, reporting cities, states and regions identified 2,871 projects requiring a total of $114.3 billion in investment.",
+    "CDP says the platform draws on data from more than 1,000 disclosing governments across over 80 countries, covering 16% of the global population.",
+    "CDP reports that over 94% of the governments disclosing to it reported being impacted by climate hazards in 2025.",
+    "Katie Walsh of CDP said that in 2025 cities, states and regions reporting through CDP identified 2,871 projects requiring a total of $114.3 billion in investment.",
     "Map-based hazard data from Google Earth Engine covers eight major climate hazards.",
-    "The open-source platform was built over a six-month pro bono Google.org Fellowship."
+    "CDP says the open-source platform was developed with support from a six-month Google.org Fellowship, in which Google staff supported CDP on a pro-bono basis."
    ],
    "keywords": [
     "CDP",
@@ -14857,13 +14953,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The article reports Galapagos Capital's R$126 million Letra de Risco de Seguro (LRS) issuance in May 2026, the largest under Brazil's domestic insurance-linked securities regime and the first placed with a syndicate of five institutional investors. It explains the SSPE structure licensed by SUSEP, the supply chain of law firms, collateral managers and trustees the market is building, and why the early deals transfer credit insurance rather than catastrophe risk. It argues that the framework is structurally ready for parametric catastrophe ILS for flood and drought.",
+   "summary": "The article reports Galapagos Capital's R$126 million Letra de Risco de Seguro (LRS) issuance in May 2026, the largest under Brazil's domestic insurance-linked securities regime and the first placed with a syndicate of five institutional investors. It explains the SSPE structure licensed by SUSEP, the supply chain of law firms, collateral managers and trustees the market is building, and why the early deals transfer credit insurance rather than catastrophe risk. It argues that flood and drought losses create demand for parametric catastrophe ILS, which SUSEP's framework permits, and that the credit deals are still building what such issues will require.",
    "insights": [
     "The May 2026 deal is Galapagos's third transaction after R$100 million in December 2025 and R$13.5 million in April 2026, and cumulative LRS issuance across Brazilian SSPEs is about R$273 million.",
     "The underlying risk is credit insurance on a major Latin American retailer's consumer credit book, not a natural catastrophe trigger.",
-    "SUSEP Joint Resolution 9/2024 (February 2024) set up the trustee agent framework with collateral segregation, payment priority and trigger documentation that makes multi-investor syndication feasible.",
+    "The article reports that SUSEP's Joint Resolution 9/2024, published in February 2024, established the trustee agent framework, with provisions for collateral segregation, payment priority and trigger documentation, that makes multi-investor syndication technically feasible.",
     "Four SSPEs are authorized: Andrina (IRB Re, first mover with a R$33.7 million surety deal in May 2025), Galapagos Capital, Ariel and a Lockton-linked platform.",
-    "The 2024 Rio Grande do Sul floods produced insured losses above R$3 billion, which the article names as the natural demand base for catastrophe LRS.",
+    "The article reports that the 2024 Rio Grande do Sul floods produced insured losses exceeding R$3 billion, an example of the recurring flood and drought losses it argues create a natural demand base for parametric catastrophe ILS.",
     "Global ILS outstanding was USD 56 billion at end-2025 with USD 24.7 billion issued that year, per Swiss Re."
    ],
    "keywords": [
@@ -15947,13 +16043,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The Development Bank of Southern Africa joined the Africa Finance Corporation's $750 million Infrastructure Climate Resilient Fund, signed at the Africa We Build Summit in Nairobi on 23 April. The fund, managed by AFC Capital Partners, blends concessional and commercial capital and puts climate risk assessment into every stage of a project. The Green Climate Fund provides first-loss capital through a $253 million equity pledge, and the fund expects to mobilise up to $3.7 billion in total financing across 10 to 12 projects.",
+   "summary": "The Development Bank of Southern Africa joined the Africa Finance Corporation's $750 million Infrastructure Climate Resilient Fund, signed at the Africa We Build Summit in Nairobi on 23 April. The article reports that the fund, managed by AFC Capital Partners, is structured as blended finance, combining concessional funding with commercial capital, that it aims to integrate climate resilience at every stage of a project, and that each investment will undergo climate risk assessments. The article reports that the Green Climate Fund has pledged $253 million, described as its largest equity investment in Africa, and provides so-called first-loss capital, without saying how much of the pledge that is; it says the fund is expected to support between 10 and 12 projects and that AFC Capital Partners expects to mobilise up to $3.7 billion in total financing.",
    "insights": [
-    "The Infrastructure Climate Resilient Fund targets $750 million and expects to mobilise up to $3.7 billion in total financing across 10 to 12 projects.",
+    "The article reports that the Infrastructure Climate Resilient Fund is a $750 million fund expected to support between 10 and 12 projects, and that AFC Capital Partners expects to mobilise up to $3.7 billion in total financing through its structure.",
     "The Green Climate Fund pledged $253 million, described as its largest equity investment in Africa, and provides first-loss capital to attract other investors.",
     "Other backers include the European Investment Bank, the Nigeria Sovereign Investment Authority and several African pension funds; DBSA joined on 23 April.",
-    "AFC puts Africa's losses to climate shocks at 2 to 5 percent of GDP a year and adaptation needs at up to $50 billion a year.",
-    "Target sectors are renewable energy, transport and logistics, digital infrastructure and industry, with each investment screened for weather exposure, emissions pathway and governance."
+    "AFC, naming no study or period, puts the continent's losses to climate-related shocks at between 2% and 5% of GDP a year and estimates adaptation needs at up to $50 billion a year.",
+    "The article reports that the fund's target sectors are renewable energy, transport and logistics, digital infrastructure and industrial development, and that each investment will undergo climate risk assessments looking at factors such as exposure to extreme weather, emissions pathways and governance standards."
    ],
    "keywords": [
     "blended finance",
@@ -17002,7 +17098,7 @@
     "catastrophe modeling"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Aon"
   },
   {
    "nnn": 904,
@@ -17391,10 +17487,10 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "FEMA's press release publishing the funding opportunity for the Fiscal Years 2024 and 2025 Building Resilient Infrastructure and Communities (BRIC) program, making $1 billion available to states, territories and Tribal Nations. It describes a redesigned program that funds ready-to-build infrastructure projects, drops phased projects and hazard mitigation planning funds, simplifies national competition scoring, and shifts responsibility to states. It sets out the funding categories and the application window, March 25 to July 23, 2026.",
+   "summary": "FEMA's press release publishing the funding opportunity for the Fiscal Years 2024 and 2025 Building Resilient Infrastructure and Communities (BRIC) program, making $1 billion available to states, local governments, territories and Tribal Nations. It describes a redesigned program that funds ready-to-build infrastructure projects, drops phased projects and hazard mitigation planning funds, simplifies national competition scoring, and shifts responsibility to states. It sets out the funding categories and the application window, March 25 to July 23, 2026.",
    "insights": [
     "The FY2024-25 BRIC funding opportunity makes $1 billion available.",
-    "Categories: $112 million for states and territories, a $50 million Tribal set-aside, $56 million state and $25 million Tribal building code plus-ups, and $757 million for the National Competition (up to $20 million federal share per subapplication).",
+    "Categories: $112 million for states and territories, a $50 million Tribal set-aside, $56 million state or territory and $25 million Tribal building code plus-ups, and $757 million for the National Competition (up to $20 million federal share per subapplication).",
     "No single applicant may receive more than 15% of total available funding across all BRIC categories.",
     "The redesign removes funding for hazard mitigation planning and non-financial direct technical assistance, eliminates phased projects and removes National Review Panel subapplication scoring.",
     "Applications open March 25, 2026 and run 120 days, to July 23, 2026."
@@ -20776,7 +20872,7 @@
     "alternative risk transfer"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Aon"
   },
   {
    "nnn": 1015,
@@ -20839,7 +20935,7 @@
     "conservation finance"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Nicholas Institute for Energy, Environment & Sustainability"
   },
   {
    "nnn": 965,
@@ -22656,7 +22752,7 @@
     "congressional report"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Central Office for Recovery, Reconstruction and Resiliency"
   },
   {
    "nnn": 654,
@@ -23243,13 +23339,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "Quantified Ventures' Tee Thomas argues that as federal climate funding faltered in 2025, practical finance innovation moved to local actors, and illustrates it with three QV engagements. The Freshwater Trust used analytics on 36,000 irrigated fields in the Snake River watershed to price a phosphorus target at $210 million and fund it through a centralized vehicle with a $5 million line of credit. The Great Outdoors Foundation's Conservation Acceleration Fund front-loads capital against slow grant cycles in Iowa. Montgomery County Green Bank is designing a municipal resilience finance program that bundles efficiency, water, energy and infrastructure upgrades.",
+   "summary": "Quantified Ventures' Tee Thomas argues that as federal climate funding faltered in 2025, practical finance innovation moved to local actors, and illustrates it with three QV engagements. The post reports that The Freshwater Trust's analytics on 36,000 irrigated fields in the Snake River watershed priced the projects meeting a phosphorus target at $210 million, and that QV partnered with The Freshwater Trust to design a centralized funding vehicle with a $5 million line of credit for the program; it does not say how much of the $210 million is funded. The post reports that interim financing QV designed with the Great Outdoors Foundation's Conservation Acceleration Fund in Iowa front-loads capital ahead of slow, staggered grant cycles. The post reports that QV is supporting Montgomery County Green Bank through the early design stages of a municipal resilience finance program whose products would braid efficiency, water resilience, energy and municipal infrastructure upgrades into one suite for communities.",
    "insights": [
-    "The Freshwater Trust assessed 36,000 irrigated fields covering nearly 300,000 acres and identified 2,000 projects that would meet regional phosphorus targets, priced at $210 million for the watershed, with 20 percent of the area producing 80 percent of the benefit.",
-    "A centralized vehicle, Irrigation Incentives LLC, aggregates federal, state, private and utility money, and a $5 million line of credit advances payments so producers do not carry costs; 23 upgrades were completed in a year with more than 115 queued.",
-    "The Great Outdoors Foundation raises about $15 million a year that catalyses another $150 million; QV designed interim financing that front-loads capital while grant and donor money arrives over two to five years.",
-    "Montgomery County Green Bank, building on its Resilience Dedicated Fund, is designing a municipal resilience finance program as a local market maker for resilience products.",
-    "The common thread is financing designed around measured outcomes rather than program rules."
+    "The post reports that The Freshwater Trust assessed 36,000 irrigated fields covering nearly 300,000 acres and identified 2,000 projects that would meet regional phosphorus target loads, priced at $210 million for the watershed, and says that targeting the most impactful 20 percent of the watershed will produce 80 percent of the benefit, a calculation it does not show.",
+    "The post reports that the Snake River vehicle QV designed with The Freshwater Trust, Irrigation Incentives, LLC, aggregates federal, state, private and utility dollars with a $5 million line of credit advancing payments so producers do not carry costs, and that 23 irrigation upgrades were completed in a single year with more than 115 projects queued.",
+    "The post reports that the Great Outdoors Foundation raises around $15 million per year and that those dollars catalyze another $150 million in other water quality funds, for which it prints no period; it says QV designed interim financing with GOF's Conservation Acceleration Fund that front-loads capital while grant and donation funding flows in over the next 2-5 years.",
+    "The post reports that QV is supporting Montgomery County Green Bank through the early design stages of a municipal resilience finance program, in which the bank's role is to be the market maker for resilience, building on its initial resilience success with the Resilience Dedicated Fund.",
+    "The post's author argues that the three initiatives share a system reorganizing around speed, scale and measurable outcomes, and calls for designing finance around outcomes instead of program rules."
    ],
    "keywords": [
     "outcomes-based finance",
@@ -24420,14 +24516,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "WRI reads the COP30 Belém package as tripling the $40 billion international adaptation finance goal to about $120 billion a year by 2035, within the $300 billion new collective quantified goal, and sets out one way to reach it. Multilateral development banks would carry almost 60 percent, about $68 billion, with bilateral funds at $20 billion, mobilized private finance at $18 billion, multilateral climate funds at $4 billion, South-South flows at $2 billion and new sources such as SDRs or levies at $8 billion. The binding constraint is concessional money, because adaptation projects often earn little direct return and sit in poorer countries.",
+   "summary": "WRI reads the COP30 Belém package as tripling the $40 billion international adaptation finance goal to about $120 billion a year by 2035, within the $300 billion new collective quantified goal, and sets out one way to reach it. Multilateral development banks would carry almost 60 percent, $68 billion, with bilateral funds at $20 billion, mobilized private finance at around $18 billion, multilateral climate funds at around $4 billion, South-South flows at $2 billion and new sources such as SDRs or levies at $8 billion. The authors name one challenge: adaptation investments often bring little direct financial profit and their needs sit in poorer countries that require more highly concessional public finance, which is hard to increase.",
    "insights": [
-    "Developing countries excluding China need about $400 billion a year for adaptation by 2035, against international flows that were around $18.8 billion in 2019 and a COP26 goal of about $40 billion.",
-    "MDBs would need to supply just under $70 billion, almost 60 percent of a tripled goal, roughly the share they provided in 2022.",
+    "The Independent High-Level Expert Group on Climate Finance puts developing countries' needs, excluding China, at around $400 billion a year by 2035; at COP26 developed countries agreed to at least double adaptation finance from around $18.8 billion in 2019 to approximately $40 billion.",
+    "By the authors' calculations, MDBs would need to supply $68 billion, almost 60 percent of a tripled goal, which they call around the share of 2022, when MDBs gave $26 billion of $40 billion.",
     "If IDA tripled from $33.8 billion in FY2025 and kept about 20 percent for adaptation, its adaptation finance would rise from $5.1 billion to about $20 billion; at 30 percent it would only need to double.",
-    "Bilateral adaptation finance was $10.6 billion in 2022; WRI assumes it stagnates after 2025 as the US and others cut, then grows 3 to 4 percent a year from 2028 to reach $20 billion by 2035.",
-    "Public adaptation finance mobilized 11 cents of private finance per dollar in 2022 (OECD data); WRI assumes 18 cents by 2035, about $18 billion, still far below mitigation mobilization rates.",
-    "An $8 billion gap remains for new sources such as rechanneled SDRs or solidarity levies on private aviation or financial transactions."
+    "Bilateral adaptation finance was $10.6 billion in 2022; WRI assumes it reached $15 billion in 2024, stagnates from 2025 as developed countries like the US cut, then grows around 3 to 4 percent a year from 2028 to $20 billion by 2035.",
+    "From OECD numbers WRI calculates that public adaptation finance mobilized 11 cents of private finance per dollar in 2022; it estimates 18 cents by 2035, around $18 billion, still significantly lower than the rate for mitigation investments.",
+    "WRI counts a conservative $8 billion from other sources, such as rechanneled SDRs or new fees or taxes on private aviation, cryptocurrency or financial transactions."
    ],
    "keywords": [
     "adaptation finance",
@@ -25334,12 +25430,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This WRI paper sets out how to raise the volume of finance flowing to adaptation and resilience in developing countries, as a complement to the Baku to Belem Roadmap to 1.3T and the COP30 Circle of Finance Ministers report. It organises seventeen ambition actions under the five priority areas of the Circle of Ministers report: concessional finance and climate funds, multilateral development banks, capacity building and country platforms, the private sector, and regulatory frameworks. Each action carries two or three recommendations, summarised in an annex. The paper argues that the net benefits of resilience investment outweigh its costs and that debt pressures and declining aid are constraining adaptation spending.",
+   "summary": "This WRI paper sets out how to raise the volume of finance flowing to adaptation and resilience in developing countries, as a complement to the Baku to Belem Roadmap to 1.3T and the COP30 Circle of Finance Ministers report. It organises seventeen ambition actions under the five priority areas of the Circle of Ministers report: concessional finance and climate funds, multilateral development banks, capacity building and country platforms, the private sector, and regulatory frameworks. Each action carries two or three recommendations, summarised in an annex. The paper argues that the net benefits of resilience investment outweigh its costs and that high debt leaves many developing countries struggling to invest in climate resilience, while aid, one of the most important sources of concessional finance, is falling.",
    "insights": [
     "Seventeen ambition actions are grouped under five priority areas, each with 2 or 3 recommendations.",
-    "Cites the Global Commission on Adaptation estimate that investing USD 1.8 trillion in resilience over 2020-2030 could yield USD 7.1 trillion in net benefits.",
+    "Cites the Global Commission on Adaptation estimate that investing USD 1.8 trillion globally in resilience over 2020-2030 could yield USD 7.1 trillion in total net benefits.",
     "Cites estimates that the world economy is already committed to an 11-29% income loss by 2050 relative to a no-climate-change baseline.",
-    "Recommends greater use of Special Drawing Rights, noting the IMF Resilience and Sustainability Trust had received USD 48.9 billion (SDR 35.8 billion) as of October 2025.",
+    "Recommends greater use of Special Drawing Rights, noting the IMF Resilience and Sustainability Trust had received USD 48.9 billion (SDR 35.8 billion) as of October 2025, of which it can lend around USD 25 billion (SDR 17.5 billion).",
     "Proposes incorporating resilience into debt sustainability analysis, expanding debt-for-resilience swaps, and making credit ratings reward resilience investment.",
     "Calls for solidarity levies, full engagement of the insurance industry, valuing natural capital resilience benefits and phasing out distortive subsidies."
    ],
@@ -26698,13 +26794,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The Tokyo Metropolitan Government priced a EUR300m five-year resilience-labelled bond, the first bond worldwide certified under the Climate Bonds Resilience Criteria and Taxonomy. The deal drew EUR2.2bn in bids, a 7x oversubscription, and priced at 40 basis points over mid-swaps after a 6bp tightening from initial guidance. Proceeds finance flood, storm surge and typhoon protection under the TOKYO Resilience Project. Climate Bonds presents the deal as evidence that investors beyond traditional ESG buyers will fund certified adaptation and resilience projects.",
+   "summary": "The Tokyo Metropolitan Government priced a EUR300m five-year resilience-labelled bond, the first bond worldwide certified under the Climate Bonds Resilience Criteria and Taxonomy. The deal drew EUR2.2bn in bids, a 7x oversubscription, and priced at 40 basis points over mid-swaps after a 6bp tightening from initial guidance. Proceeds will finance projects to strengthen the city's capacity to withstand flooding, storm surges and typhoon impacts, as part of the TOKYO Resilience Project. Climate Bonds reads the bids as strong demand for resilience-focused instruments and as a sign that investors are keen to find credible adaptation and resilience investments; it cites IFR for participation beyond traditional ESG buyers.",
    "insights": [
     "The TOKYO Resilience Bond is the first bond certified under the Climate Bonds Resilience Taxonomy (CBRT), extending a certification scheme that had covered mainly mitigation and transition finance.",
-    "EUR300m, five years, EUR2.2bn of bids (7x oversubscribed) from nearly 120 accounts, priced at mid-swaps plus 40bp after 6bp of tightening, expected rating A+ in line with Japan's sovereign.",
+    "EUR300m, five years, EUR2.2bn of bids (7x oversubscribed), nearly 120 accounts taking part according to IFR, priced at mid-swaps plus 40bp after 6bp of tightening, expected rating A+ in line with Japan's sovereign.",
     "Use of proceeds is physical hardening: river upgrades for flood resilience, coastal protection for the Port of Tokyo and surrounding islands, reinforced river and port infrastructure, and undergrounded power lines.",
     "Barclays, Bank of America, Crédit Agricole and Citigroup led the deal, with Citigroup as sustainability structuring agent.",
-    "The investor base extended beyond traditional ESG buyers, which the publisher reads as demand for credible, certified adaptation and resilience instruments."
+    "The investor base extended beyond traditional ESG buyers, according to IFR; the publisher reads the 7x oversubscription as demand for high-quality, resilience-focused instruments."
    ],
    "keywords": [
     "resilience bond",
@@ -27171,10 +27267,10 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The World Bank's climate-related disclosure for the fiscal year ended June 30, 2025, structured on the TCFD pillars of governance, strategy, risk management, and metrics and targets, and moving toward alignment with IFRS S2. It reports World Bank Group climate finance of $50.8 billion in FY25 and $190.3 billion cumulatively over the 2021 to 2025 Climate Change Action Plan period, with 45% of financing directed to projects with climate co-benefits, split half adaptation and half mitigation in IBRD and IDA. It describes a first financial materiality assessment of climate-related risks to IBRD and IDA cash flows, and the Crisis Preparedness and Response Toolkit through which borrowers access contingent and risk-transfer finance for disasters.",
+   "summary": "The World Bank's climate-related disclosure for the fiscal year ended June 30, 2025, structured on the TCFD pillars of governance, strategy, risk management, and metrics and targets, and moving toward alignment with IFRS S2. It reports World Bank Group climate finance of $50.8 billion in FY25 and $190.3 billion cumulatively over the 2021 to 2025 Climate Change Action Plan period, with 45% of financing directed to projects with climate co-benefits, split half adaptation and half mitigation in IBRD and IDA. It describes a financial materiality assessment performed during FY25 of climate-related risks and opportunities to IBRD and IDA cash flows, and the Crisis Preparedness and Response Toolkit through which borrowers access debt deferral, contingent and risk-transfer finance after disasters and other crises.",
    "insights": [
     "World Bank Group climate finance reached $50.8 billion in FY25: $22.5 billion IBRD, $16.7 billion IDA, $8.1 billion IFC and $3.5 billion MIGA.",
-    "The Climate Resilient Debt Clause was broadened in FY25 to cover all natural catastrophes and public health emergencies caused by a biological event, letting eligible small states defer principal and interest after a shock.",
+    "The Climate Resilient Debt Clause was broadened in FY25 to cover all natural catastrophes, including public health emergencies caused by a biological event, letting eligible small states defer principal and/or interest for up to two years after such an event.",
     "The toolkit now lets countries use World Bank financing to pay the costs of disaster risk transfer transactions, meaning catastrophe insurance or cat bonds, alongside the Cat DDO contingent credit line and the Rapid Response Option.",
     "Climate and disaster risk screening has been required for all IDA operations since FY15 and all IBRD operations since FY18; since FY21 every operation with 20% or more climate finance carries at least one climate indicator.",
     "The Resilience Rating System and its climate risk stress-testing tool (RiST) were applied to 22 IDA20 operations, 14 of which were rated AA.",
@@ -30290,7 +30386,7 @@
     "Aon"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Aon"
   },
   {
    "nnn": 955,
@@ -31381,14 +31477,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This WRI explainer answers ten questions about adaptation finance: what counts, how much is needed and available, who receives it, and why it lags mitigation finance. It sets out that funding must be explicitly intended to build resilience to climate risk to count as adaptation finance, and describes the OECD DAC Rio Markers and the MDB Joint Methodology used to track it. It documents a large and growing gap, the dominance of public actors, the concentration of non-concessional finance, and the relationship between adaptation and loss and damage finance, and it looks ahead to COP30 in Belem.",
+   "summary": "This WRI explainer answers ten questions about adaptation finance: what counts, how much is needed and available, who receives it, and why it lags mitigation finance. It sets out that funding must be explicitly intended to build resilience to climate risk to count as adaptation finance, and describes the OECD DAC Rio Markers and the MDB Joint Methodology used to track it. It documents a large and growing gap, the dominance of public actors, the largely non-concessional form of adaptation finance to emerging market and developing economies other than least developed countries, and the relationship between adaptation and loss and damage finance, and it looks ahead to COP30 in Belem.",
    "insights": [
-    "UNEP estimates developing countries need $215 to $387 billion per year by 2030, against an estimated gap of $187 to $359 billion per year.",
-    "CPI estimates $68 billion was spent on adaptation worldwide on average in 2021 and 2022; developed countries delivered $32.4 billion to developing nations in 2022, near the goal of roughly $40 billion by 2025.",
+    "UNEP estimates developing countries need $215 to $387 billion per year by 2030. The explainer separately gives the gap between current adaptation finance and need in developing countries as an estimated $187 to $359 billion per year, without saying who made that estimate or which year of finance it starts from.",
+    "CPI estimates $68 billion was spent on adaptation worldwide on average in 2021 and 2022; according to the OECD, developed countries delivered $32.4 billion in adaptation finance to developing nations in 2022, which WRI describes as on track for the goal of roughly $40 billion by 2025.",
     "Low-income countries received less than 10% of climate finance provided and mobilized by developed countries between 2016 and 2022.",
     "About 90% of tracked adaptation finance came from public actors, and adaptation is under 10% of global climate investment.",
     "Around 76% of adaptation finance to emerging and developing economies (excluding least developed countries) is non-concessional.",
-    "The COP29 NCQG commits $300 billion a year, with efforts toward $1.3 trillion, for climate action in developing countries by 2035."
+    "Under the New Collective Quantified Goal agreed at COP29, parties committed to deliver $300 billion, with efforts to reach $1.3 trillion, for climate action in developing countries by 2035."
    ],
    "keywords": [
     "adaptation finance",
@@ -34374,7 +34470,7 @@
     "California"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Nicholas Institute for Energy, Environment & Sustainability"
   },
   {
    "nnn": 1017,
@@ -34426,7 +34522,7 @@
     "private investment"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Nicholas Institute for Energy, Environment & Sustainability"
   },
   {
    "nnn": 1016,
@@ -34485,7 +34581,7 @@
     "The Nature Conservancy"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Nicholas Institute for Energy, Environment & Sustainability"
   },
   {
    "nnn": 1014,
@@ -34551,7 +34647,7 @@
     "climate-aligned investment"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Nuveen"
   },
   {
    "nnn": 1009,
@@ -35491,13 +35587,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "Rebuild by Design's New York atlas maps federally declared climate disasters and federal post-disaster spending across the state's counties and legislative districts. It reports 23 climate disaster declarations from 2011 to 2024 and $27.8 billion in FEMA and HUD post-disaster funding, $1,385 per capita. It overlays social vulnerability and power outage data, lists disasters by assembly and congressional district, and tabulates FEMA public assistance and hazard mitigation obligations by county and disaster. It argues for a fund supporting green and grey infrastructure and buyouts, citing a $55 billion cost of inaction over the next decade and a 6:1 mitigation benefit-cost ratio.",
+   "summary": "Rebuild by Design's New York atlas maps federally declared climate disasters across the state's counties and legislative districts, and federal post-disaster assistance across its counties. It reports 23 climate disaster declarations from 2011 to 2024 and $27.8 billion in FEMA and HUD post-disaster funding; it prints the per capita figure as $1,385 (page 2) and '$1,3858' (page 3), and a callout on page 13 prints $1,348 with no place named. It maps social vulnerability and power outage data, lists each Assembly, Senate and Congressional district's counties with their disaster counts for 2011 to 2021, and tabulates FEMA public assistance and hazard mitigation obligations by county and disaster. It recommends that an unnamed fund ('this fund') support green infrastructure, grey infrastructure and a program to buy out property in harm's way; the same page reports AECOM's estimate of a $55 billion cost of inaction in the next decade for coastal storm and flood-event-related damages and NIBS's finding that every $1 invested in disaster mitigation by FEMA, EDA and HUD saves society $6.",
    "insights": [
     "New York had 23 climate disaster declarations from 2011 to 2024, with $27.8 billion in FEMA plus HUD post-disaster funding ($18.7 billion FEMA PA and HM, $9.2 billion HUD CDBG-DR).",
-    "Per capita spending on climate disasters was $1,385; New York County received the most federal recovery funds, $9 billion.",
+    "Per capita spending on climate disasters is printed as $1,385 (page 2) and '$1,3858' (page 3), and a page 13 callout prints $1,348 with no place named; New York County has received the most post-disaster federal recovery funds in the state, $9 billion.",
     "Every New York county has had a recent climate disaster; Nassau and Suffolk had 9 each and 30 counties had five or more.",
     "6.9 million people live in areas with very high social vulnerability (SVI above 0.75).",
-    "AECOM estimates a $55 billion cost of inaction in the next decade from coastal storm and flood damages; NIBS finds $1 of mitigation saves $6.",
+    "AECOM estimates a $55 billion cost of inaction in the next decade for coastal storm and flood-event-related damages; NIBS found that every $1 invested in disaster mitigation by three federal agencies (FEMA, EDA and HUD) saves society $6.",
     "The atlas cites $19.3 billion of climate infrastructure supported through a small insurance surcharge."
    ],
    "keywords": [
@@ -37681,12 +37777,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This is the executive summary of the World Bank's 2024 report Rising to the Challenge, which frames adaptation and resilience as inseparable from development. It finds that about one-fifth of the world's population, 1.2 billion people in 103 countries, is both exposed to climate hazards and highly vulnerable, and that income growth halved the share at high risk between 2010 and 2021. Readiness assessments in 44 countries show major gaps in sector implementation, macrofiscal risk and monitoring. Case studies show public and private actors scaling adaptation, while barriers such as difficulty monetising resilience benefits and credit vulnerabilities limit private investment.",
+   "summary": "This is the executive summary of the World Bank's 2024 report Rising to the Challenge, which frames adaptation and resilience as inseparable from development. It finds that about one-fifth of the world's population, 1.2 billion people in 103 countries, is both exposed to climate hazards and highly vulnerable, and that the share at high risk halved between 2010 and 2021, which it credits to economic development while saying that income growth explains only a fraction of the differences in risk levels. Readiness assessments in 44 countries show major gaps in sector implementation, macrofiscal risk and monitoring. The report says public and private actors are stepping up adaptation, while barriers such as difficulty monetising resilience benefits and credit vulnerabilities limit private investment.",
    "insights": [
     "1.2 billion people across 103 countries (86 percent of global population) are both exposed to at least one climate-related hazard and highly vulnerable.",
     "The share of global population at high risk from climate hazards fell from 36 to 18 percent between 2010 and 2021.",
-    "A 10 percent increase in GDP per capita is associated with a 1.5 percentage-point decline in the share of population at high risk and a 5 percent reduction in people pushed into extreme poverty by 2030.",
-    "More resilient power, water, sanitation and transport assets cost about 3 percent more but could yield $4.2 trillion in net benefits, $4 per $1 invested.",
+    "A 10 percent increase in GDP per capita is associated with a 1.5 percentage-point decline in the share of population at high risk and a 5 percent reduction in the number of people falling into extreme poverty in 2030 because of climate change.",
+    "In low- and middle-income countries, more resilient power, water, sanitation and transport assets would cost around 3 percent more on average but could yield an estimated $4.2 trillion in net benefits over their lifetimes, $4 per $1 invested.",
     "Only 5 percent of total climate finance ($63 billion per year in 2021-22) is counted as adaptation finance.",
     "Barriers to private resilience investment include difficulty monetising benefits, unclear metrics and credit vulnerabilities that raise capital costs."
    ],
@@ -39302,11 +39398,11 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This NOAA Climate Resilience Regional Challenge project summary describes a $56,573,066 award to the United Houma Nation for coastal resilience in southern Louisiana. The Tribe's five-phase plan combines traditional knowledge with current planning and technology, and the award funds four of those phases. It covers hardening the central and satellite community resilience hubs, expanding communications, and developing a community-led migration strategy with land stewardship capacity.",
+   "summary": "This NOAA Climate Resilience Regional Challenge project summary describes a $56,573,066 award to the United Houma Nation for coastal resilience in southern Louisiana. The Tribe's five-phase plan combines traditional knowledge with current planning and technology, and the award's funding focuses on specific elements of four of those phases (one, two, three and five). It covers hardening the central and satellite community resilience hubs, expanding communications, and developing a community-led migration strategy with land stewardship capacity.",
    "insights": [
     "The United Houma Nation's project was awarded $56,573,066 under the Climate Resilience Regional Challenge.",
-    "The Tribe's administrative building serves as a shelter and distribution site during disasters for residents of all six parishes the Nation covers, and will be strengthened for flood, wind and energy resilience with nature-based infrastructure.",
-    "Satellite hubs across the six parishes will be upgraded to current wind and flood building science and serve as convening spots before and after disasters.",
+    "The Tribe's administrative building serves as a shelter and distribution site during and following disasters for all residents of the six parishes that make up the Nation; the project will strengthen it with a focus on flood, wind and energy resilience and, as a separate activity, implement nature-based infrastructure.",
+    "Satellite hubs across the six parishes will be upgraded to be in line with the best available building science around wind and flood resilience, and will serve as convening spots both during blue skies and in times of disaster and recovery.",
     "Community-led migration is framed as returning relocation decisions to tribal citizens, given a history of forced movement, and funds strategy development and land stewardship mechanisms.",
     "The Climate Resilience Regional Challenge draws on approximately $575 million appropriated by Congress in 2022 through the Inflation Reduction Act."
    ],
@@ -39355,10 +39451,10 @@
    "summary": "This NOAA project summary describes the Washington State Coastal Climate Resilience Initiative, a $73,587,134 award under the Climate Resilience Regional Challenge led by the Washington Coastal Zone Management Program. It moves a shared coastal resilience vision, developed over 20 years of partnership, from planning to the state's first coordinated coast-wide implementation. Funded work includes habitat restoration, nature-based shoreline improvements for coastal highways, stormwater drainage upgrades, a tribal resilience grant program, a fellowship, workforce pathways and topobathymetric data collection.",
    "insights": [
     "Funding amount: $73,587,134, led by the Washington Coastal Zone Management Program.",
-    "Projected disasters in Washington's coastal areas stand at six per year against one predicted for 1990, with up to ten a year expected by 2040.",
-    "Projects include nature-based shoreline improvements for State Routes 112 and 105 and the setback of critical infrastructure.",
+    "The summary states that projected disasters in Washington currently hover at six per year, against a single predicted disaster for 1990, and that if this trend continues Washington can expect up to ten a year by 2040; it names no source.",
+    "Projects include nature-based shoreline improvements for several coastal highways, including State Route 112 and 105, and are designed to set back critical infrastructure.",
     "The Climate Resilience Regional Challenge draws on approximately $575 million appropriated through the Inflation Reduction Act in 2022.",
-    "The University of Washington Climate Impacts Group will compile coastal risk information and adaptation case studies to guide continued coordination."
+    "The University of Washington's Climate Impacts Group is compiling the information needed to better understand coastal risks and vulnerabilities, and will develop adaptation action case studies and educational materials designed to inform a strategy for continued coordination."
    ],
    "keywords": [
     "Climate Resilience Regional Challenge",
@@ -39400,11 +39496,11 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This NOAA Climate Resilience Regional Challenge project summary describes a $74,950,045 award to the Alaska Native Tribal Health Consortium to expand climate adaptation capacity in nearly 100 Alaska Native communities. The project establishes a voluntary community climate risk assessment program to inform decisions on protection-in-place, managed retreat and relocation. It expands statewide tribal adaptation technical assistance and builds networking and knowledge sharing among practitioners.",
+   "summary": "This NOAA Climate Resilience Regional Challenge project summary describes a $74,950,045 award to the Alaska Native Tribal Health Consortium to expand climate adaptation capacity in nearly 100 Alaska Native communities. The project will create a voluntary community climate risk assessment program to help inform decisions on protection-in-place, managed retreat and relocation. It will also expand statewide tribal adaptation technical assistance and support networking and knowledge sharing among practitioners.",
    "insights": [
     "The Alaska Native Tribal Health Consortium was awarded $74,950,045 to serve nearly 100 Alaska Native communities.",
-    "Lack of community-specific hazard data is identified as a major barrier, addressed by a voluntary risk assessment program supporting protection-in-place, managed retreat and relocation decisions.",
-    "The award supports approximately 49 new and existing full-time staff providing technical assistance in engineering, economics, planning, contracting and grant writing and management.",
+    "The summary calls the lack of community-specific hazard data collection and analysis a major barrier to adaptation activities in remote Alaska communities; the project will create a voluntary risk assessment program to help inform protection-in-place, managed retreat and relocation decisions.",
+    "The award will support approximately 49 new and existing full-time staff to provide direct technical assistance in ten fields, including engineering, economics, planning, contracting, grant writing and grant management.",
     "Networking will expand the capacity of the Alaska Tribal Conference on Environmental Management to focus on climate adaptation.",
     "The Climate Resilience Regional Challenge draws on approximately $575 million appropriated by Congress in 2022 through the Inflation Reduction Act."
    ],
@@ -39449,7 +39545,7 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This NOAA project summary describes a $72,493,449 Climate Resilience Regional Challenge award to the New Jersey Department of Environmental Protection covering 16 coastal counties. The award funds three implementation projects in Newark, Paterson, Perth Amboy, Sawmill Creek and Little Ferry that combine green and gray infrastructure against storm surge, sea level rise and precipitation flooding. It also builds a resilience planning and project design pipeline so plans are ready for future funding and financing, and an education and workforce initiative called EduCATE.",
+   "summary": "This NOAA project summary describes a $72,493,449 Climate Resilience Regional Challenge award to the New Jersey Department of Environmental Protection covering 16 coastal counties. The award funds the implementation of three projects in Newark, Paterson, Perth Amboy, Sawmill Creek and Little Ferry, which the summary says will address flooding from storm surge, sea-level rise and increased precipitation, among other issues; it credits their combination of green and gray infrastructure with planned co-benefits. It will also establish a resilience planning and project design pipeline whose plans and designs are to be ready for future funding and financing, and it contributes to regional capacity building that includes the EduCATE education and training initiative, which the summary says is conducted by federally-funded institutions.",
    "insights": [
     "The award to New Jersey DEP totals $72,493,449 across 16 coastal counties.",
     "Three implementation projects: stormwater and neighborhood resilience in Newark, Paterson and Perth Amboy; coastal ecosystem restoration at Sawmill Creek Wildlife Management Area; and the Little Ferry Riverfront Park.",
@@ -39645,14 +39741,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "World Bank authors argue that tracked adaptation finance, $63 billion in 2021-22 against an estimated $212 billion needed per year by 2030 for developing countries, captures only part of what builds resilience. Drawing on Country Climate and Development Reports, they say resilience requires more rapid development, more resilient development and targeted adaptation interventions, and only the last is counted as adaptation finance. They stress that building new assets right is cheaper than retrofitting, and call for better climate risk information and stronger land-use and infrastructure regulation. They point to taxonomies, disclosure standards and rating systems as foundations for spending better, not only more.",
+   "summary": "World Bank authors argue that tracked adaptation finance, which the Climate Policy Initiative puts at $63 billion in 2021-22 against an estimated $212 billion needed per year by 2030 for developing countries alone, captures only part of what builds resilience. Drawing on Country Climate and Development Reports, they say resilience requires more rapid development, more resilient development and targeted adaptation interventions, and that climate finance numbers tend to capture only the last. They say retrofitting existing assets is costly and often makes sense only for the most critical assets, so it is much more valuable to focus on building new assets right, and call for better climate risk information and stronger land-use and infrastructure regulation. They point to advances in adaptation and resilience typologies, disclosure requirements and the World Bank's own Resilience Rating System as initiatives to build from.",
    "insights": [
     "Adaptation finance was $63 billion in 2021-22, against an estimated $212 billion needed per year by 2030 for developing countries alone (CPI).",
-    "Adaptation finance declined in 2023 as a proportion of total climate finance.",
-    "Access to safely managed drinking water rose from 62% of the global population in 2000 to 74% in 2020, an example of development reducing vulnerability that is not counted as adaptation.",
-    "Every building, infrastructure asset or urban plan that accounts for climate risk is effectively adaptation investment not captured by any tracker.",
-    "Retrofitting is costly and often justified only for critical assets, so building new assets right matters most in low- and middle-income countries.",
-    "In Tunis, sharing planned infrastructure locations helped steer urban development to low-risk zones."
+    "The authors say adaptation finance declined in 2023 as a proportion of total climate finance compared to previous years; the post prints no share for any year.",
+    "The authors say development reduces vulnerability to climate impacts and give as an example access to safely managed drinking water, which rose from 62% of the global population in 2000 to 74% in 2020; they add that development investments cannot all be counted as adaptation, yet their resilience gains should not be ignored.",
+    "The authors argue that every building or infrastructure investment that ensures the right standards for resilience, and every urbanization plan that considers flood risks, is effectively an investment in adaptation that no dataset or adaptation finance tracker captures.",
+    "The authors say retrofitting existing assets is costly and often makes sense only for the most critical assets, so it is much more valuable to focus on building new assets right, especially in low- and middle-income countries, where much infrastructure is yet to be built.",
+    "In Tunis, the authors report, sharing where the government was planning infrastructure investment helped guide urban development to low-risk zones; the post gives no figure, date or comparison."
    ],
    "keywords": [
     "adaptation finance",
@@ -42353,7 +42449,7 @@
     "green bank role"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Nicholas Institute for Energy, Environment & Sustainability"
   },
   {
    "nnn": 895,
@@ -44183,7 +44279,7 @@
     "de-risking"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Nicholas Institute for Energy, Environment & Sustainability"
   },
   {
    "nnn": 959,
@@ -46581,6 +46677,67 @@
    "publisher": "National Association of Insurance Commissioners"
   },
   {
+   "nnn": 1037,
+   "title": "2021 Weather, Climate and Catastrophe Insight",
+   "authors": "Aon (Catastrophe Insight; Impact Forecasting)",
+   "date": "2022-01-01",
+   "year": 2022,
+   "resource_type": "Report",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Climate Risk Data / Models / Analytics",
+    "Disclosure / Metrics / Taxonomies"
+   ],
+   "geographies": [
+    "Global",
+    "US",
+    "Europe",
+    "Asia"
+   ],
+   "institutions": [
+    "Aon",
+    "Impact Forecasting",
+    "National Oceanic and Atmospheric Administration",
+    "Task Force on Climate-related Financial Disclosures",
+    "Insurance Institute for Business and Home Safety",
+    "Institute for Catastrophic Loss Reduction",
+    "World Meteorological Organization",
+    "Intergovernmental Panel on Climate Change",
+    "United States Geological Survey",
+    "National Interagency Fire Center"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.aon.com/reinsurance/getmedia/1b516e4d-c5fa-4086-9393-5e6afb0eeded/20220125-2021-weather-climate-catastrophe-insight.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "Aon's annual catastrophe report quantifies the economic and insured cost of 2021 natural disasters worldwide. It finds direct economic losses of $343 billion, the seventh-costliest year on record, and insured losses of $130 billion, leaving a global protection gap of 62 percent. The United States accounted for 71 percent of global insured losses, driven by Hurricane Ida, the February polar vortex freeze and severe convective storms. The report also tracks the growing role of secondary perils, decadal climate normals, physical and transition risk, and the spread of TCFD-aligned climate disclosure.",
+   "insights": [
+    "Economic losses from natural disasters were $343 billion in 2021, above the 21st Century average ($271 billion) and median ($265 billion); insured losses were $130 billion, the fourth-costliest year for insurers.",
+    "Roughly 38 percent of global economic losses were insured, a protection gap of 62 percent, the second lowest on record behind 2005 (60 percent).",
+    "The United States accounted for 71 percent of global insured losses; the combined U.S. insured loss in 2020 and 2021 was $176 billion, the highest two-year total on record.",
+    "Hurricane Ida caused at least $75 billion in economic damage and $36 billion in insured losses; the February winter freeze in the U.S. and Mexico cost insurers $15.0 billion.",
+    "There were 50 billion-dollar economic loss events and at least 20 billion-dollar insured loss events in 2021; flooding was the costliest peril on an economic basis at $105 billion.",
+    "TCFD supporters grew 410 percent from 513 in 2018 to 2,616 in 2021, including 1,069 financial institutions."
+   ],
+   "keywords": [
+    "catastrophe losses",
+    "insured losses",
+    "protection gap",
+    "Hurricane Ida",
+    "secondary perils",
+    "severe convective storms",
+    "winter weather",
+    "flooding",
+    "climate normals",
+    "TCFD",
+    "physical risk",
+    "reinsurance"
+   ],
+   "has_attachment": true,
+   "publisher": "Aon"
+  },
+  {
    "nnn": 906,
    "title": "Introduction to Disaster Risk Financing and CCRIF Parametric Insurance: Social Protection and Disaster Risk Financing",
    "authors": "CCRIF SPC",
@@ -46664,13 +46821,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "LISC's senior policy director reads the Inflation Reduction Act for what it offers community development and affordable housing. Of close to $370 billion in climate spending and tax incentives, about $60 billion targets disadvantaged communities and an estimated $25 billion can support affordable housing. He singles out HUD's nearly $1 billion for efficiency and climate resilience in assisted housing, rebate programs for retrofits and electrification, the $27 billion Greenhouse Gas Reduction Fund, and a new Environmental and Climate Justice Block Grant. CDFIs, green banks and credit unions are expected to deploy much of the capital.",
+   "summary": "LISC's senior policy director reads the Inflation Reduction Act for what it offers community development and affordable housing. The author reports that the law provides close to $370 billion in new spending and targeted tax incentives to fight climate change, including $60 billion targeted to disadvantaged communities, of which an estimated $25 billion is directly targeted, or can be leveraged, to support investments in affordable housing. He singles out HUD's nearly $1 billion for efficiency and climate resilience in assisted housing, rebate programs for retrofits and electrification, the $27 billion Greenhouse Gas Reduction Fund, and a new Environmental and Climate Justice Block Grant. The author writes that Greenhouse Gas Reduction Fund resources are anticipated to be used by green banks, CDFIs, credit unions and other mission-based financial institutions.",
    "insights": [
-    "The IRA provides close to $370 billion in new climate spending and tax incentives, including about $60 billion targeted to disadvantaged communities, of which an estimated $25 billion can support affordable housing.",
-    "HUD receives nearly $1 billion to improve energy efficiency, water efficiency and climate resilience in assisted properties, an expanded Green Retrofit Program that can fund resilience work as well as retrofits.",
-    "The EPA Greenhouse Gas Reduction Fund provides $27 billion, $15 billion of it for underserved communities, expected to flow through green banks, CDFIs and credit unions as loans and technical assistance.",
-    "An Environmental and Climate Justice Block Grant funds community-based organizations for resiliency and adaptation, urban heat island risk, air monitoring and indoor air pollution.",
-    "Affordable rental projects serving lower-income households can receive rebates of up to 100 percent of retrofit or electrification cost."
+    "The author reports that the IRA provides close to $370 billion in new spending and targeted tax incentives to fight climate change, including $60 billion targeted to disadvantaged communities, of which an estimated $25 billion is directly targeted, or can be leveraged, to support affordable housing.",
+    "The author reports that the IRA provides nearly $1 billion to improve energy efficiency, water efficiency and climate resilience in HUD-assisted properties, an expanded version of the Green Retrofit Program that can support climate resilience activities in addition to retrofits.",
+    "The author reports that the EPA's Greenhouse Gas Reduction Fund will provide $27 billion to states, localities and other eligible entities, $15 billion of it targeted to projects in underserved communities, and writes that its resources are anticipated to be used by green banks, CDFIs and credit unions to provide loans, technical assistance and other supports.",
+    "The author writes that EPA will implement a new Environmental and Climate Justice Block Grant program to provide flexible assistance to community-based organizations for uses including climate resiliency and adaptation, mitigating climate and health risk from urban heat islands, community-led air and pollution monitoring, and reducing indoor air pollution.",
+    "The author writes that, under the electrification home rebate program, affordable rental housing projects serving a higher share of lower income households can receive a rebate up to 100 percent of the cost."
    ],
    "keywords": [
     "Inflation Reduction Act",
@@ -47091,14 +47248,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This WRI executive summary models climate risks to infrastructure in three Chinese locations and applies a Triple Dividend cost-benefit framework (avoided losses, economic benefits, social and environmental benefits) to three types of climate-resilient infrastructure: water-saving irrigation in Ningxia, sponge city construction in Wuhan and green-grey sea dikes in Shenzhen. It finds that every RMB 1 invested returns RMB 2 to 20 over 30 years, with benefit-cost ratios from 2.1 to 20.3. It estimates an annual funding gap of nearly RMB 500 billion over the next five years and finds that financing remains dominated by public money. Drawing on the Saiss project in Morocco, New York City's Green Infrastructure Grant Program and the Louisiana Environmental Impact Bond, it recommends Resilience Bonds, PPPs, trust funds and Resilience Impact Bonds tailored to each case.",
+   "summary": "This WRI executive summary models climate risks to infrastructure in three Chinese locations and applies a Triple Dividend cost-benefit framework (avoided losses, economic benefits, social and environmental benefits) to three types of climate-resilient infrastructure: water-saving irrigation in Ningxia, sponge city construction in Wuhan and green-grey sea dikes in Shenzhen. It finds that every RMB 1 invested returns RMB 2 to 20 over 30 years, with benefit-cost ratios from 2.1 to 20.3. It estimates an annual funding gap of nearly RMB 500 billion over the next five years and finds that financing remains dominated by public money. Drawing on the Saiss project in Morocco, New York City's Green Infrastructure Grant Program and the Louisiana Environmental Impact Bond, it proposes Resilience Bonds for Ningxia, a trust fund for Wuhan and Resilience Impact Bonds for Shenzhen, and names PPPs as a possible instrument without developing one for any case.",
    "insights": [
-    "Every RMB 1 invested in climate-resilient infrastructure across the three cases generates RMB 2 to 20 of returns over 30 years; benefit-cost ratios range from 2.1 to 20.3.",
-    "China faces an annual climate-resilient infrastructure funding gap of nearly RMB 500 billion (RMB 480 billion, citing Chai et al. 2019) over the next five years.",
-    "The July 2021 '7.20' Henan rainstorm caused 302 deaths and destroyed RMB 114.269 billion of economic value.",
+    "Every RMB 1 invested in climate-resilient infrastructure across the three cases is estimated to generate RMB 2 to 20 of returns over 30 years; modeled benefit-cost ratios range from 2.1 to 20.3.",
+    "China faces an annual climate-resilient infrastructure funding gap of nearly RMB 500 billion over the next five years, by the report's text; its figure, citing Chai et al. 2019, marks RMB 480 billion a year between adaptation funding demand for 2016 to 2030 and investment during the 12th Five-Year Plan.",
+    "The report's foreword says floods and the '7.20' extreme rainstorm in Henan Province led to 302 deaths and the loss of RMB 114.269 billion of economic value.",
     "For Ningxia irrigation, the report recommends Resilience Bonds issued with development and commercial banks plus a blended investment fund with repeated bond issuances to cover operation and maintenance.",
-    "Wuhan sponge city benefits come mainly from added real estate value and stormwater recycling, so the report proposes a blended public-private trust fund and developer subsidies.",
-    "The Shenzhen Dapeng sea dikes (RMB 8.21 billion cost) are fully funded by the municipal government and Water Affairs Bureau; the report suggests Resilient Impact Bonds to bring in private capital."
+    "The report says Wuhan sponge city benefits come mainly from added real estate value and stormwater recycling, though its Figure 3 shows recycling as one of the smallest benefits; it proposes a rainwater collection incentive or a blended public-private trust fund, plus subsidies for developers and property owners.",
+    "The Shenzhen Dapeng sea dikes (cost printed as RMB 8.21 billion in the case table and as RMB 6.95 billion by Figure 3's unit, with no reason given) are fully funded by the municipal government and Water Affairs Bureau; the report suggests Resilient Impact Bonds to bring in private capital."
    ],
    "keywords": [
     "climate-resilient infrastructure",
@@ -50079,13 +50236,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The EBRD announces the first dedicated climate resilience bond, a five-year issue raising US$ 700 million from about 40 investors in 15 countries. Proceeds finance existing and new climate resilience projects in resilient infrastructure, resilient business and commercial operations, and resilient agriculture and ecological systems. The bond follows the four core Green Bond Principles, with use-of-proceeds projects selected under the Climate Bonds Initiative's Climate Resilience Principles, published 17 September 2019. The EBRD holds some EUR 7 billion of climate resilient projects.",
+   "summary": "The EBRD announces what it calls the first ever dedicated climate resilience bond, a five-year issue raising US$ 700 million, with demand from about 40 investors in 15 countries. The EBRD says the proceeds will finance its existing and new climate resilience projects, which will typically fall under climate resilient infrastructure, climate-resilient business and commercial operations, or climate-resilient agriculture and ecological systems. The EBRD says the bond will be issued in conformity with the four core principles of the Green Bond Principles, with its use-of-proceeds projects selected and managed in alignment with the Climate Bonds Initiative's Climate Resilience Principles, published 17 September 2019. The EBRD says it currently has a portfolio of some 7 billion in climate resilient projects; the release as captured prints no currency sign before the figure.",
    "insights": [
-    "The five-year bond raised US$ 700 million from approximately 40 investors in 15 countries.",
-    "It is the first bond aligned with the CBI Climate Resilience Principles, published 17 September 2019.",
-    "Eligible uses fall in three categories: climate resilient infrastructure, climate-resilient business and commercial operations, and climate-resilient agriculture and ecological systems.",
-    "The EBRD's climate resilient portfolio is some EUR 7 billion, including the Qairokkum hydropower upgrade in Tajikistan and the Saiss water conservation project in Morocco.",
-    "Since 2010 the EBRD has issued over EUR 4.5 billion of green bonds in 14 currencies."
+    "The EBRD reports that the five-year bond raised US$ 700 million, with demand from approximately 40 investors in 15 countries.",
+    "The EBRD calls it the first ever dedicated climate resilience bond, and the Climate Bonds Initiative's Anna Creed says the EBRD is taking the lead in the initial implementation of the Climate Resilience Principles, published 17 September 2019.",
+    "The EBRD says the projects the bond finances will typically fall under one of three categories: climate resilient infrastructure, climate-resilient business and commercial operations, or climate-resilient agriculture and ecological systems.",
+    "The EBRD says its portfolio of climate resilient projects is some 7 billion, with the currency sign not printed in the release as captured, and gives the Qairokkum hydropower upgrade in Tajikistan and the Saiss water conservation project in Morocco as examples.",
+    "The EBRD says that since 2010 it has issued over 4.5 billion of green bonds denominated in 14 currencies, with the proceeds earmarked to support key environmental projects; the release as captured prints no currency sign before the figure."
    ],
    "keywords": [
     "climate resilience bond",
@@ -50131,13 +50288,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The flagship report of the Global Commission on Adaptation makes the human, environmental and economic case for accelerating climate adaptation. It finds that returns on resilience investment are high, with benefit-cost ratios of 2:1 to 10:1, and frames adaptation as delivering a triple dividend of avoided losses, economic gains and social and environmental benefits. It calls for three revolutions, in understanding, planning and finance, and applies them to food, the natural environment, water, cities, infrastructure, disaster risk management and finance. It closes by launching a Year of Action from September 2019 to December 2020 driven by eight Action Tracks.",
+   "summary": "The flagship report of the Global Commission on Adaptation makes the human, environmental and economic case for accelerating climate adaptation. It finds that returns on resilience investment are high, with benefit-cost ratios of 2:1 to 10:1 and in some cases even higher, and frames adaptation as delivering a triple dividend of avoided losses, economic gains and social and environmental benefits. It calls for three revolutions, in understanding, planning and finance, and applies them to food, the natural environment, water, cities, infrastructure, disaster risk management and finance. It closes by launching a Year of Action from September 2019 to December 2020 driven by eight Action Tracks.",
    "insights": [
     "Investing $1.8 trillion globally from 2020 to 2030 in five areas (early warning systems, climate-resilient infrastructure, dryland agriculture, mangrove protection and water resources) could generate $7.1 trillion in total net benefits.",
-    "Benefit-cost ratios for improved resilience range from 2:1 to 10:1, and climate-proofing infrastructure returns about 4:1 on average.",
+    "The Commission puts benefit-cost ratios for investments in improved resilience at 2:1 to 10:1, and in some cases even higher, and the ratio for making infrastructure more climate-resilient at about 4:1.",
     "Mangroves provide more than $80 billion per year in avoided coastal flood losses and protect 18 million people, plus $40 to $50 billion per year in non-market benefits.",
     "Without adaptation, rising seas and storm surge could cost coastal urban areas more than $1 trillion each year by 2050, and climate change could push more than 100 million people in developing countries below the poverty line by 2030.",
-    "The public sector is cast as both a direct funder and an enabler of private finance through disclosure requirements, metrics and incentives, with the private sector sharing the costs of infrastructure, contingency finance and insurance.",
+    "The public sector is cast as both a direct funder and an enabler of private finance through disclosure requirements, metrics and incentives, with the private sector called on to share the costs and benefits of investments such as infrastructure, contingency finance and insurance.",
     "In coastal cities the cost of good adaptation is put at one-tenth the cost of no action."
    ],
    "keywords": [
