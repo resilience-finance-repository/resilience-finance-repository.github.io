@@ -1,10 +1,10 @@
 {
   "_readme": "Which PDF source URLs may be framed, so site/viewer.html can offer to render them. Written by scripts/check_pdf_embedding.py, never by hand and never by the exporter. `embeddable: null` is UNCONFIRMED, a recorded outcome rather than a soft no, and the page treats it exactly as it treats a refusal: no button. A blocked frame renders blank, which is why this is measured rather than assumed.",
-  "generated_utc": "2026-12-21T15:26:29Z",
-  "payload_generated_utc": "2026-12-21T15:25:41Z",
+  "generated_utc": "2026-12-23T20:33:39Z",
+  "payload_generated_utc": "2026-12-23T20:32:19Z",
   "counts": {
-    "embeddable": 96,
-    "refused": 54,
+    "embeddable": 97,
+    "refused": 55,
     "unconfirmed": 17
   },
   "records": {
@@ -354,8 +354,8 @@
       "host_url": "https://www.refocuspartners.com/wp-content/uploads/2017/02/RE.bound-Program-Report-December-2015.pdf"
     },
     "602": {
-      "embeddable": null,
-      "reason": "URLError, unconfirmed",
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
       "host_url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00033-R00SB-00009-PA.PDF"
     },
     "622": {
@@ -842,6 +842,16 @@
       "embeddable": false,
       "reason": "X-Frame-Options: SAMEORIGIN",
       "host_url": "https://www.aon.com/reinsurance/getmedia/1b516e4d-c5fa-4086-9393-5e6afb0eeded/20220125-2021-weather-climate-catastrophe-insight.pdf"
+    },
+    "1042": {
+      "embeddable": false,
+      "reason": "Content-Security-Policy frame-ancestors 'self' https://www.goldmansachs.com *.gs.com:* https://*.targetcdn.adobe.com https://*.experience.adobe.com https://*.adobe.io",
+      "host_url": "https://www.goldmansachs.com/our-firm/sustainable-finance/documents/Sustainability-Report-December-2025.pdf"
+    },
+    "1111": {
+      "embeddable": null,
+      "reason": "HTTP 403, unconfirmed",
+      "host_url": "https://publications.iadb.org/publications/english/document/A_Framework_and_Principles_for_Climate_Resilience_Metrics_in_Financing_Operations_en.pdf"
     }
   }
 }

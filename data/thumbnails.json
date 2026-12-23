@@ -1,12 +1,12 @@
 {
   "_readme": "First-page renders of Open Access PDFs, by NNN. Written by scripts/build_thumbnails.py. The images live in site/thumbs/, which is GITIGNORED: a page image is derived from a source document and a committed one cannot be taken back without rewriting history, so they reach a host through the deploy rather than through a commit. Copy site/thumbs/ alongside site/ when publishing. A record absent from here is not an error: the page draws a tile from its kind and year instead.",
-  "generated_utc": "2026-12-21T15:25:54Z",
-  "payload_generated_utc": "2026-12-21T15:25:41Z",
+  "generated_utc": "2026-12-23T20:33:05Z",
+  "payload_generated_utc": "2026-12-23T20:32:19Z",
   "width": 400,
   "counts": {
-    "rendered": 809,
-    "open_access": 833,
-    "records": 892
+    "rendered": 867,
+    "open_access": 891,
+    "records": 969
   },
   "records": {
     "7": {
@@ -2431,15 +2431,357 @@
       "file": "thumbs/1035.jpg"
     },
     "1036": {
-      "file": "thumbs/1036.jpg",
+      "file": "thumbs/1036.jpg"
+    },
+    "1037": {
+      "file": "thumbs/1037.jpg"
+    },
+    "1039": {
+      "file": "thumbs/1039.jpg",
       "w": 400,
       "h": 518,
       "from": "attachment"
     },
-    "1037": {
-      "file": "thumbs/1037.jpg",
+    "1040": {
+      "file": "thumbs/1040.jpg",
+      "w": 400,
+      "h": 225,
+      "from": "attachment"
+    },
+    "1041": {
+      "file": "thumbs/1041.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1042": {
+      "file": "thumbs/1042.jpg",
       "w": 400,
       "h": 518,
+      "from": "attachment"
+    },
+    "1043": {
+      "file": "thumbs/1043.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1046": {
+      "file": "thumbs/1046.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1048": {
+      "file": "thumbs/1048.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1049": {
+      "file": "thumbs/1049.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1050": {
+      "file": "thumbs/1050.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1051": {
+      "file": "thumbs/1051.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1052": {
+      "file": "thumbs/1052.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1053": {
+      "file": "thumbs/1053.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1054": {
+      "file": "thumbs/1054.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1055": {
+      "file": "thumbs/1055.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1056": {
+      "file": "thumbs/1056.jpg",
+      "w": 400,
+      "h": 225,
+      "from": "attachment"
+    },
+    "1057": {
+      "file": "thumbs/1057.jpg",
+      "w": 400,
+      "h": 243,
+      "from": "attachment"
+    },
+    "1058": {
+      "file": "thumbs/1058.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1059": {
+      "file": "thumbs/1059.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1060": {
+      "file": "thumbs/1060.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1061": {
+      "file": "thumbs/1061.jpg",
+      "w": 400,
+      "h": 536,
+      "from": "attachment"
+    },
+    "1062": {
+      "file": "thumbs/1062.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1063": {
+      "file": "thumbs/1063.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1064": {
+      "file": "thumbs/1064.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1065": {
+      "file": "thumbs/1065.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1066": {
+      "file": "thumbs/1066.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1067": {
+      "file": "thumbs/1067.jpg",
+      "w": 400,
+      "h": 567,
+      "from": "attachment"
+    },
+    "1068": {
+      "file": "thumbs/1068.jpg",
+      "w": 400,
+      "h": 534,
+      "from": "attachment"
+    },
+    "1069": {
+      "file": "thumbs/1069.jpg",
+      "w": 400,
+      "h": 534,
+      "from": "attachment"
+    },
+    "1072": {
+      "file": "thumbs/1072.jpg",
+      "w": 400,
+      "h": 567,
+      "from": "attachment"
+    },
+    "1073": {
+      "file": "thumbs/1073.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1076": {
+      "file": "thumbs/1076.jpg",
+      "w": 400,
+      "h": 565,
+      "from": "attachment"
+    },
+    "1078": {
+      "file": "thumbs/1078.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1080": {
+      "file": "thumbs/1080.jpg",
+      "w": 400,
+      "h": 567,
+      "from": "attachment"
+    },
+    "1081": {
+      "file": "thumbs/1081.jpg",
+      "w": 400,
+      "h": 534,
+      "from": "attachment"
+    },
+    "1082": {
+      "file": "thumbs/1082.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1084": {
+      "file": "thumbs/1084.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1085": {
+      "file": "thumbs/1085.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1086": {
+      "file": "thumbs/1086.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1087": {
+      "file": "thumbs/1087.jpg",
+      "w": 400,
+      "h": 567,
+      "from": "attachment"
+    },
+    "1088": {
+      "file": "thumbs/1088.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1089": {
+      "file": "thumbs/1089.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1090": {
+      "file": "thumbs/1090.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1091": {
+      "file": "thumbs/1091.jpg",
+      "w": 400,
+      "h": 526,
+      "from": "attachment"
+    },
+    "1093": {
+      "file": "thumbs/1093.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1096": {
+      "file": "thumbs/1096.jpg",
+      "w": 400,
+      "h": 534,
+      "from": "attachment"
+    },
+    "1097": {
+      "file": "thumbs/1097.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1099": {
+      "file": "thumbs/1099.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1102": {
+      "file": "thumbs/1102.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1103": {
+      "file": "thumbs/1103.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1105": {
+      "file": "thumbs/1105.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1107": {
+      "file": "thumbs/1107.jpg",
+      "w": 400,
+      "h": 310,
+      "from": "attachment"
+    },
+    "1108": {
+      "file": "thumbs/1108.jpg",
+      "w": 400,
+      "h": 532,
+      "from": "attachment"
+    },
+    "1109": {
+      "file": "thumbs/1109.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1110": {
+      "file": "thumbs/1110.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1111": {
+      "file": "thumbs/1111.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
+    },
+    "1112": {
+      "file": "thumbs/1112.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1113": {
+      "file": "thumbs/1113.jpg",
+      "w": 400,
+      "h": 566,
+      "from": "attachment"
+    },
+    "1114": {
+      "file": "thumbs/1114.jpg",
+      "w": 400,
+      "h": 566,
       "from": "attachment"
     }
   }
