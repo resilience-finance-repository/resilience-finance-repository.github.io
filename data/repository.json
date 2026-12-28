@@ -1,19 +1,19 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-12-23T20:32:19Z",
+ "generated_utc": "2026-12-28T20:16:41Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
   "recorded_basis": "measured at export time"
  },
  "counts": {
-  "records": 969,
-  "with_link": 969,
+  "records": 976,
+  "with_link": 976,
   "without_link": 0,
-  "with_attachment": 521,
-  "open_access": 891,
+  "with_attachment": 528,
+  "open_access": 898,
   "access_states": {
-   "source": 891,
+   "source": 898,
    "paywall": 78
   },
   "year_min": 1999,
@@ -23,7 +23,7 @@
   "resource_type": [
    {
     "name": "Report",
-    "count": 339
+    "count": 345
    },
    {
     "name": "News Article / Blog Post",
@@ -35,7 +35,7 @@
    },
    {
     "name": "Case Study / Deal Profile",
-    "count": 53
+    "count": 54
    },
    {
     "name": "Policy Brief",
@@ -69,19 +69,19 @@
   "theme": [
    {
     "name": "Insurance / Risk Transfer",
-    "count": 383
+    "count": 389
    },
    {
     "name": "State / Local / Community Resilience Finance",
-    "count": 275
+    "count": 278
    },
    {
     "name": "Infrastructure & Real Estate Resilience",
-    "count": 272
+    "count": 273
    },
    {
     "name": "Capital Markets / Credit / Risk Pricing",
-    "count": 243
+    "count": 247
    },
    {
     "name": "Climate Risk Data / Models / Analytics",
@@ -89,11 +89,11 @@
    },
    {
     "name": "Adaptation Finance Flows & Capital Mobilization",
-    "count": 197
+    "count": 198
    },
    {
     "name": "Policy / Regulation / Supervision",
-    "count": 183
+    "count": 184
    },
    {
     "name": "Resilience Returns & the Economic Case",
@@ -101,11 +101,11 @@
    },
    {
     "name": "Blended / Catalytic / Outcomes-Based Finance",
-    "count": 156
+    "count": 157
    },
    {
     "name": "Nature-Based Solutions & Natural Capital",
-    "count": 144
+    "count": 145
    },
    {
     "name": "Disclosure / Metrics / Taxonomies",
@@ -119,11 +119,11 @@
   "geography": [
    {
     "name": "US",
-    "count": 654
+    "count": 660
    },
    {
     "name": "Global",
-    "count": 368
+    "count": 370
    },
    {
     "name": "California",
@@ -131,7 +131,7 @@
    },
    {
     "name": "Florida",
-    "count": 108
+    "count": 111
    },
    {
     "name": "Europe",
@@ -143,7 +143,7 @@
    },
    {
     "name": "Latin America",
-    "count": 54
+    "count": 55
    },
    {
     "name": "Africa",
@@ -159,7 +159,7 @@
    },
    {
     "name": "Caribbean",
-    "count": 36
+    "count": 37
    },
    {
     "name": "New York",
@@ -245,7 +245,7 @@
    },
    {
     "name": "World Bank",
-    "count": 103
+    "count": 104
    },
    {
     "name": "The Resiliency Company",
@@ -257,7 +257,7 @@
    },
    {
     "name": "Swiss Re",
-    "count": 50
+    "count": 51
    },
    {
     "name": "Climate Policy Initiative",
@@ -356,6 +356,10 @@
     "count": 20
    },
    {
+    "name": "Quantified Ventures",
+    "count": 19
+   },
+   {
     "name": "Rebuild by Design",
     "count": 19
    },
@@ -368,11 +372,11 @@
     "count": 18
    },
    {
-    "name": "Economic Architecture",
+    "name": "Citizens Property Insurance Corporation",
     "count": 18
    },
    {
-    "name": "Quantified Ventures",
+    "name": "Economic Architecture",
     "count": 18
    },
    {
@@ -409,10 +413,6 @@
    },
    {
     "name": "African Development Bank",
-    "count": 15
-   },
-   {
-    "name": "Citizens Property Insurance Corporation",
     "count": 15
    },
    {
@@ -480,6 +480,10 @@
     "count": 12
    },
    {
+    "name": "Allstate",
+    "count": 11
+   },
+   {
     "name": "Blue Forest",
     "count": 11
    },
@@ -489,6 +493,14 @@
    },
    {
     "name": "European Bank for Reconstruction and Development",
+    "count": 11
+   },
+   {
+    "name": "Florida Hurricane Catastrophe Fund",
+    "count": 11
+   },
+   {
+    "name": "Goldman Sachs",
     "count": 11
    },
    {
@@ -504,15 +516,7 @@
     "count": 11
    },
    {
-    "name": "Allstate",
-    "count": 10
-   },
-   {
     "name": "Center for Coastal Climate Resilience at UC Santa Cruz",
-    "count": 10
-   },
-   {
-    "name": "Goldman Sachs",
     "count": 10
    },
    {
@@ -588,6 +592,10 @@
     "count": 9
    },
    {
+    "name": "US Environmental Protection Agency",
+    "count": 9
+   },
+   {
     "name": "Adaptation Fund",
     "count": 8
    },
@@ -612,15 +620,19 @@
     "count": 8
    },
    {
-    "name": "Florida Hurricane Catastrophe Fund",
-    "count": 8
-   },
-   {
     "name": "Global Center on Adaptation",
     "count": 8
    },
    {
+    "name": "Global Facility for Disaster Reduction and Recovery",
+    "count": 8
+   },
+   {
     "name": "Government Finance Officers Association",
+    "count": 8
+   },
+   {
+    "name": "Mercury Insurance",
     "count": 8
    },
    {
@@ -637,10 +649,6 @@
    },
    {
     "name": "U.S. Geological Survey",
-    "count": 8
-   },
-   {
-    "name": "US Environmental Protection Agency",
     "count": 8
    },
    {
@@ -668,7 +676,7 @@
     "count": 7
    },
    {
-    "name": "Global Facility for Disaster Reduction and Recovery",
+    "name": "Hannover Re",
     "count": 7
    },
    {
@@ -681,10 +689,6 @@
    },
    {
     "name": "McKinsey & Company",
-    "count": 7
-   },
-   {
-    "name": "Mercury Insurance",
     "count": 7
    },
    {
@@ -752,6 +756,10 @@
     "count": 6
    },
    {
+    "name": "Appleby",
+    "count": 6
+   },
+   {
     "name": "Asian Infrastructure Investment Bank",
     "count": 6
    },
@@ -785,10 +793,6 @@
    },
    {
     "name": "Federal Housing Administration",
-    "count": 6
-   },
-   {
-    "name": "Hannover Re",
     "count": 6
    },
    {
@@ -852,7 +856,15 @@
     "count": 5
    },
    {
+    "name": "CCRIF SPC",
+    "count": 5
+   },
+   {
     "name": "Cadlas",
+    "count": 5
+   },
+   {
+    "name": "Calvert Impact Capital",
     "count": 5
    },
    {
@@ -968,10 +980,6 @@
     "count": 4
    },
    {
-    "name": "Appleby",
-    "count": 4
-   },
-   {
     "name": "Arup",
     "count": 4
    },
@@ -988,15 +996,7 @@
     "count": 4
    },
    {
-    "name": "CCRIF SPC",
-    "count": 4
-   },
-   {
     "name": "California Department of Water Resources",
-    "count": 4
-   },
-   {
-    "name": "Calvert Impact Capital",
     "count": 4
    },
    {
@@ -1024,6 +1024,10 @@
     "count": 4
    },
    {
+    "name": "DC Water",
+    "count": 4
+   },
+   {
     "name": "European Central Bank",
     "count": 4
    },
@@ -1033,6 +1037,10 @@
    },
    {
     "name": "Florida Department of Environmental Protection",
+    "count": 4
+   },
+   {
+    "name": "Florida Legislature",
     "count": 4
    },
    {
@@ -1224,11 +1232,19 @@
     "count": 3
    },
    {
+    "name": "Artemis.bm",
+    "count": 3
+   },
+   {
     "name": "Bank of America",
     "count": 3
    },
    {
     "name": "Battery Park City Authority",
+    "count": 3
+   },
+   {
+    "name": "Beazley",
     "count": 3
    },
    {
@@ -1280,10 +1296,6 @@
     "count": 3
    },
    {
-    "name": "DC Water",
-    "count": 3
-   },
-   {
     "name": "ETH Zurich",
     "count": 3
    },
@@ -1316,15 +1328,15 @@
     "count": 3
    },
    {
+    "name": "Florida Commission on Hurricane Loss Projection Methodology",
+    "count": 3
+   },
+   {
     "name": "Florida Department of Financial Services",
     "count": 3
    },
    {
     "name": "Florida Division of Emergency Management",
-    "count": 3
-   },
-   {
-    "name": "Florida Legislature",
     "count": 3
    },
    {
@@ -1512,6 +1524,10 @@
     "count": 3
    },
    {
+    "name": "SageSure",
+    "count": 3
+   },
+   {
     "name": "Schauble Family Foundation",
     "count": 3
    },
@@ -1521,6 +1537,18 @@
    },
    {
     "name": "Standard Chartered",
+    "count": 3
+   },
+   {
+    "name": "State Board of Administration Finance Corporation",
+    "count": 3
+   },
+   {
+    "name": "State Board of Administration of Florida",
+    "count": 3
+   },
+   {
+    "name": "Steve Evans Ltd.",
     "count": 3
    },
    {
@@ -1553,6 +1581,10 @@
    },
    {
     "name": "US Securities and Exchange Commission (SEC)",
+    "count": 3
+   },
+   {
+    "name": "USAA",
     "count": 3
    },
    {
@@ -1713,10 +1745,6 @@
    },
    {
     "name": "Basel Committee on Banking Supervision",
-    "count": 2
-   },
-   {
-    "name": "Beazley",
     "count": 2
    },
    {
@@ -1928,6 +1956,10 @@
     "count": 2
    },
    {
+    "name": "Crowe LLP",
+    "count": 2
+   },
+   {
     "name": "Crédit Agricole",
     "count": 2
    },
@@ -2069,6 +2101,10 @@
    },
    {
     "name": "G20 Sustainable Finance Working Group",
+    "count": 2
+   },
+   {
+    "name": "GAREAT",
     "count": 2
    },
    {
@@ -2228,11 +2264,19 @@
     "count": 2
    },
    {
+    "name": "Los Angeles Department of Water & Power",
+    "count": 2
+   },
+   {
     "name": "Los Angeles Department of Water and Power",
     "count": 2
    },
    {
     "name": "Louisiana Governor's Office of Homeland Security and Emergency Preparedness (GOHSEP)",
+    "count": 2
+   },
+   {
+    "name": "MAPFRE Re",
     "count": 2
    },
    {
@@ -2444,6 +2488,10 @@
     "count": 2
    },
    {
+    "name": "Prologis",
+    "count": 2
+   },
+   {
     "name": "Prudential Regulation Authority",
     "count": 2
    },
@@ -2497,10 +2545,6 @@
    },
    {
     "name": "Rhode Island Department of Environmental Management",
-    "count": 2
-   },
-   {
-    "name": "SageSure",
     "count": 2
    },
    {
@@ -2661,10 +2705,6 @@
    },
    {
     "name": "US Geological Survey",
-    "count": 2
-   },
-   {
-    "name": "USAA",
     "count": 2
    },
    {
@@ -3048,6 +3088,10 @@
     "count": 1
    },
    {
+    "name": "Anguilla Electricity Company",
+    "count": 1
+   },
+   {
     "name": "Anthropocene Fixed Income Institute",
     "count": 1
    },
@@ -3104,11 +3148,11 @@
     "count": 1
    },
    {
-    "name": "Arizona Department of Transportation",
+    "name": "Ariel Re",
     "count": 1
    },
    {
-    "name": "Artemis.bm",
+    "name": "Arizona Department of Transportation",
     "count": 1
    },
    {
@@ -3460,6 +3504,10 @@
     "count": 1
    },
    {
+    "name": "CARICOM",
+    "count": 1
+   },
+   {
     "name": "CBRE",
     "count": 1
    },
@@ -3653,6 +3701,10 @@
    },
    {
     "name": "Cargill",
+    "count": 1
+   },
+   {
+    "name": "Caribbean Development Bank",
     "count": 1
    },
    {
@@ -4252,10 +4304,6 @@
     "count": 1
    },
    {
-    "name": "Crowe LLP",
-    "count": 1
-   },
-   {
     "name": "Crucian Heritage and Nature Tourism",
     "count": 1
    },
@@ -4640,6 +4688,10 @@
     "count": 1
    },
    {
+    "name": "European Union",
+    "count": 1
+   },
+   {
     "name": "European Union Sustainable Finance Advisory Hub",
     "count": 1
    },
@@ -4844,10 +4896,6 @@
     "count": 1
    },
    {
-    "name": "Florida Commission on Hurricane Loss Projection Methodology",
-    "count": 1
-   },
-   {
     "name": "Florida Department of Business and Professional Regulation",
     "count": 1
    },
@@ -4952,10 +5000,6 @@
     "count": 1
    },
    {
-    "name": "GAREAT",
-    "count": 1
-   },
-   {
     "name": "GC Securities",
     "count": 1
    },
@@ -5053,6 +5097,10 @@
    },
    {
     "name": "Glasgow Financial Alliance for Net Zero (GFANZ)",
+    "count": 1
+   },
+   {
+    "name": "Global Affairs Canada",
     "count": 1
    },
    {
@@ -5940,6 +5988,10 @@
     "count": 1
    },
    {
+    "name": "KPMG LLP",
+    "count": 1
+   },
+   {
     "name": "KTH Climate Action Centre",
     "count": 1
    },
@@ -5985,6 +6037,10 @@
    },
    {
     "name": "Kestrel",
+    "count": 1
+   },
+   {
+    "name": "KfW",
     "count": 1
    },
    {
@@ -6136,10 +6192,6 @@
     "count": 1
    },
    {
-    "name": "Los Angeles Department of Water & Power",
-    "count": 1
-   },
-   {
     "name": "Los Angeles Unified School District",
     "count": 1
    },
@@ -6189,10 +6241,6 @@
    },
    {
     "name": "Lyda Hill Philanthropies",
-    "count": 1
-   },
-   {
-    "name": "MAPFRE Re",
     "count": 1
    },
    {
@@ -6564,6 +6612,10 @@
     "count": 1
    },
    {
+    "name": "NN Group",
+    "count": 1
+   },
+   {
     "name": "NOAA Climate Prediction Center",
     "count": 1
    },
@@ -6673,6 +6725,10 @@
    },
    {
     "name": "National Governors Association",
+    "count": 1
+   },
+   {
+    "name": "National Green Infrastructure Certification Program",
     "count": 1
    },
    {
@@ -7216,6 +7272,10 @@
     "count": 1
    },
    {
+    "name": "Paragon Strategic Solutions Inc.",
+    "count": 1
+   },
+   {
     "name": "Paris Agreement Capital Transition Assessment",
     "count": 1
    },
@@ -7397,10 +7457,6 @@
    },
    {
     "name": "Projekt DEAL",
-    "count": 1
-   },
-   {
-    "name": "Prologis",
     "count": 1
    },
    {
@@ -8076,14 +8132,6 @@
     "count": 1
    },
    {
-    "name": "State Board of Administration Finance Corporation",
-    "count": 1
-   },
-   {
-    "name": "State Board of Administration of Florida",
-    "count": 1
-   },
-   {
     "name": "State Water Contractors",
     "count": 1
    },
@@ -8109,10 +8157,6 @@
    },
    {
     "name": "Stats NZ",
-    "count": 1
-   },
-   {
-    "name": "Steve Evans Ltd.",
     "count": 1
    },
    {
@@ -8249,6 +8293,14 @@
    },
    {
     "name": "Tailwind Futures",
+    "count": 1
+   },
+   {
+    "name": "Taiping Reinsurance",
+    "count": 1
+   },
+   {
+    "name": "Talanx",
     "count": 1
    },
    {
@@ -8429,6 +8481,10 @@
    },
    {
     "name": "The University of Tokyo",
+    "count": 1
+   },
+   {
+    "name": "The University of the West Indies",
     "count": 1
    },
    {
@@ -9148,6 +9204,10 @@
     "count": 1
    },
    {
+    "name": "University of the District of Columbia",
+    "count": 1
+   },
+   {
     "name": "Université Grenoble Alpes",
     "count": 1
    },
@@ -9487,7 +9547,7 @@
   "access": [
    {
     "name": "source",
-    "count": 891
+    "count": 898
    },
    {
     "name": "paywall",
@@ -11106,12 +11166,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "A LinkedIn article arguing that homeowners' expectation that a resilient roof pays for itself through lower insurance premiums does not match how the return is experienced. Using a $10,000 code-built roof against a $13,000 FORTIFIED roof and a 20% premium discount, it shows that rising premiums mean a homeowner still pays more each year even while saving against the counterfactual. It concludes that resilience messaging should start from insurance discounts but extend to future insurability, avoided damage and safety.",
+   "summary": "A LinkedIn article arguing that homeowners' expectation that a resilient roof pays for itself through lower insurance premiums does not match how the return is experienced. The writer imagines a $10,000 code-built roof, a $13,000 FORTIFIED roof and a 20% premium discount to argue that, because the cost of insurance keeps rising, homeowners still pay more, and will not know what they would have paid without the roof. It concludes that resilience messaging should start from insurance discounts but extend to future insurability, avoided damage and safety.",
    "insights": [
-    "The worked example sets a standard roof at $10,000 and a FORTIFIED roof at $13,000, a $3,000 resilience premium.",
-    "A 20% discount on a $100 monthly premium saves $20 a month in year one.",
-    "If premiums in at-risk places rise 50% over three years, the resilient homeowner pays $128 a month instead of $160, but still sees costs rising.",
-    "Because the counterfactual $160 is invisible to the homeowner, lower insurance costs cannot be the main justification for resilience.",
+    "The writer imagines a standard code-built roof at $10,000 and a FORTIFIED roof at $13,000, so that the investment in resilience is $3,000; neither is an observed price.",
+    "The writer imagines a homeowner paying $100 a month in premiums with a 20% discount for a resilient roof, a saving of $20 a month; no insurer's discount is cited.",
+    "The writer says, with no source, that in at-risk places \"the average increase in the cost of insurance can increase by 50% over the next three years\". Separately, the imagined homeowner pays $128 a month instead of $160; the page does not show how $100 becomes $160, a rise of 60%, and a table it points to is missing from the copy read.",
+    "The writer argues that, because homeowners will not know what they would have paid without the roof, lower insurance costs cannot be the justification for making a roof resilient, though the roof may well lower the cost of insurance.",
     "The author recommends messaging on future insurability, avoided damage and household safety alongside discounts."
    ],
    "keywords": [
@@ -12317,10 +12377,10 @@
    "mirror_licence": null,
    "summary": "Written after the first Resilient America Summit, which gathered more than 100 leaders from government, public finance, insurance, investing and philanthropy, this article argues that resilience needs a fuller narrative than one tethered to disasters. It sets out three parts: making explicit the tacit climate assumptions built into infrastructure, translating physical risk into fiscal risk to budgets, reserves, capital plans and debt, and giving reasons to believe through concrete financing examples. It concludes that the response depends on dedicated, predictable funding mechanisms rather than improvisation after disasters.",
    "insights": [
-    "State and local governments finance, build and maintain around 70% of the country's shared physical infrastructure.",
-    "Most fiscal risk is said to come from chronic stresses such as heat, repeated fires, ponding and freeze-thaw cycles rather than headline disasters, through higher maintenance costs, eroded tax revenue and higher borrowing costs.",
-    "With the Government Finance Officers Association, the summit showed how to translate physical risk into fiscal risk for budgets, reserves, capital plans and debt.",
-    "Examples presented include a state tool transferring disaster risk to capital markets, an independent public resilience authority, and an insurance premium tax funding FORTIFIED home retrofits."
+    "The post says that state and local governments finance, build and maintain around 70% of the country's shared physical infrastructure; it names no source or year for the figure.",
+    "The post says that most fiscal risk comes from daily stresses such as heat, repeated fires, ponding and more intense freeze-thaw cycles rather than headline disasters, through higher maintenance costs, eroded tax revenue and higher borrowing costs; it gives no figure and asks \"But by how much?\"",
+    "The post says that at the summit its hosts, in partnership with the Government Finance Officers Association, showed how to translate physical risk into fiscal risk, whether to budgets, reserves, capital plans or debt; it does not describe the method.",
+    "The post gives examples from the summit, among them a financing tool that transfers disaster risk to capital markets and provides the state with post-disaster funding, an independent public authority that finances and delivers resilience infrastructure projects, and an effort funded by an insurance premium tax that has helped homeowners build or retrofit FORTIFIED homes."
    ],
    "keywords": [
     "Resilient America Summit",
@@ -15200,11 +15260,11 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "FEMA's program page describes the Safeguarding Tomorrow Revolving Loan Fund, authorised under Section 205 of the Stafford Act by the STORM Act, which gives capitalization grants to states, territories, eligible tribes and DC to establish revolving loan funds for local hazard mitigation. The IIJA appropriated $500 million over five years through fiscal year 2026. Unlike other Hazard Mitigation Assistance programs, entities make lending decisions directly, project types are not restricted beyond statute, no benefit-cost analysis is required, and loans can serve as non-federal cost match for other HMA grants. FEMA announced selections for $150 million in fiscal year 2024.",
+   "summary": "FEMA's program page describes the Safeguarding Tomorrow Revolving Loan Fund, authorised under Section 205 of the Stafford Act; the program gives capitalization grants, which the STORM Act allows FEMA to award, to states, territories, eligible tribes and DC to establish revolving loan funds for local hazard mitigation. The IIJA appropriated $500 million over five years through fiscal year 2026. Unlike other Hazard Mitigation Assistance programs, entities make lending decisions directly, project types are not restricted beyond statute, no benefit-cost analysis is required, and loans can serve as non-federal cost match for other HMA grants. FEMA announced its fiscal year 2024 selections for the $150 million made available in the program's second year.",
    "insights": [
     "The IIJA, law on Nov. 15, 2021, appropriated $500 million over five years for the program, lasting through fiscal year 2026.",
     "On Sept. 16, 2024, FEMA announced selections for the $150 million available in the program's second year.",
-    "In the inaugural year, applicants could apply for up to $50 million in capitalization grants.",
+    "In the inaugural year, qualified applicants could apply for up to $50 million in capitalization grants; the page does not say whether that was the round's total or one applicant's limit.",
     "Loans may be used as non-federal cost match for another HMA grant, and FEMA does not require a benefit-cost analysis.",
     "Entities make funding decisions and award loans directly, rather than passing subapplications through to FEMA."
    ],
@@ -16083,9 +16143,9 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This essay argues that state and local governments are becoming the most consequential actors in closing the gap between climate risk and investment, and that resilience will be won through their finance functions rather than through Chief Resilience Officers, who rarely control budgets, debt or reserves. It urges philanthropy and nonprofits to engage finance officers, budget directors, treasurers and housing finance agencies, and to reframe risk as a direct fiscal burden. It identifies housing finance agencies as a key entry point, since they can embed resilience criteria in mortgage products, bond issuance and development incentives, and it calls for adapting existing tools rather than building new systems.",
+   "summary": "This essay argues that state and local governments are re-emerging as the most consequential actors in addressing a growing gap between risk and investment, and that the focus must shift to the officials who control capital programs, because in most jurisdictions Chief Resilience Officers do not control budgets, issue debt or set reserve policies, though it says supporting them remains important. The essay urges philanthropy to direct resources, beyond Chief Resilience Officers and planning, toward engaging the financial architecture of government, building capacity within finance offices and developing transaction-ready models, and it says that making the resilience field's work more operational starts with reframing risk as a direct fiscal burden. It identifies housing finance agencies as a key entry point, since they can embed resilience criteria in mortgage products, bond issuance and development incentives, and it calls for adapting existing tools rather than building new systems.",
    "insights": [
-    "Chief Resilience Officers are described as advisory: they do not control budgets, issue debt or set reserve policies.",
+    "The essay says that in most jurisdictions Chief Resilience Officers do not control budgets, issue debt or set reserve policies, and that their influence is often advisory.",
     "Housing Finance Agencies are singled out as leverage points because they can standardize products, aggregate demand and embed resilience criteria in mortgages and bond issuances.",
     "Existing tools named for adaptation to risk reduction include tax-exempt bonds, revolving loan funds and housing finance programs.",
     "The placement of the Greenhouse Gas Reduction Fund in EPA rather than Treasury is cited as an example of environmental programs separated from financial infrastructure.",
@@ -19779,12 +19839,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This Global Innovation Lab for Climate Finance portfolio page describes BRACCE, a combined insurance and credit mechanism developed by Stone and Zurich for small and medium-sized enterprises in climate-vulnerable regions of Brazil. Insurance is built into each loan to protect both borrower and lender after a climate disaster, lowering default risk so lenders can extend more affordable credit. A USD 10M-20M insurance facility is intended to unlock up to USD 200M in lending, with part of the returns sustaining the insurance pool and financial education supporting borrowers.",
+   "summary": "This Global Innovation Lab for Climate Finance portfolio page describes BRACCE, a combined insurance and credit mechanism developed by Stone and Zurich for small and medium-sized enterprises in climate-vulnerable regions of Brazil. The page says insurance is built into each loan to protect both the business and the lender if a climate disaster occurs, and that by reducing the risk of losses the mechanism helps unlock more affordable lending; it reports no lending result. A USD 10M-20M insurance facility is intended to unlock up to USD 200M in lending, with part of the returns sustaining the insurance pool and financial education supporting borrowers.",
    "insights": [
     "A USD 10M-20M insurance facility is designed to unlock up to USD 200M in lending to climate-resilient SMEs in Brazil.",
     "Insurance embedded in each loan protects both the business and the lender if a climate disaster occurs.",
     "A portion of financial returns is recycled to sustain the insurance pool over time.",
-    "The instrument aims to strengthen resilience for up to 200,000 SMEs in high-risk areas by reducing post-disaster defaults and closures.",
+    "According to Stone and Zurich, its developers, the instrument aims to strengthen climate resilience for up to 200,000 SMEs in high-risk areas and to help reduce post-disaster loan defaults and business closures; the page reports no result.",
     "Listed mechanisms include structured products, securitization, private debt, credit enhancement, insurance, a fund and an SPV; the stage is Development in the 2026 Lab cycle."
    ],
    "keywords": [
@@ -25583,14 +25643,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "Written for homeowners rebuilding after the Eaton and Palisades fires, this article presents three US cases where rebuilding to IBHS resilience standards kept homes insurable and raised their value. It covers Florida's FORTIFIED premium discounts, the Strengthen Alabama Homes grant program and its effect on home prices and losses, and KB Home's Dixon Trail community in Escondido built to the Wildfire Prepared Home Plus standard. It argues that insurers reward clear, science-based construction standards adopted at scale, a model California can learn from.",
+   "summary": "This article, written for homeowners rebuilding after the Eaton and Palisades fires, argues from three US examples that building to IBHS resilience standards can increase the likelihood that homes withstand the next disaster, remain insurable and preserve their value. The article covers Florida's FORTIFIED premium discounts, the Strengthen Alabama Homes grant program, reported prices and Hurricane Sally losses for FORTIFIED construction, and KB Home's Dixon Trail community in Escondido, built to the Wildfire Prepared Home Plus standard. It argues that insurers reward clear, science-based construction standards adopted at scale, a model California can learn from.",
    "insights": [
-    "Insurers in Florida offer discounts of 20% to 60% for homes built to the IBHS FORTIFIED standard, which has reduced premiums by up to 60% according to SageSure.",
-    "Strengthen Alabama Homes offers grants of up to $10,000 with no income limit, has fortified more than 50,000 roofs, and homeowners can save as much as 55% on premiums, particularly wind coverage.",
-    "FORTIFIED homes sold for 6.8% more than conventionally built homes in a University of Alabama study, and a 2022 study found returns on FORTIFIED roofs of 8.1% inland to 72% on the coast at the Gold designation.",
-    "When Hurricane Sally hit in 2020, FORTIFIED construction produced 55% to 74% fewer overall losses than conventional construction.",
-    "Dixon Trail in Escondido, California, built by KB Home to the Wildfire Prepared Home Plus standard, is described as the first purpose-built wildfire-resilient neighbourhood in the US, and such homes can save up to 21% on premiums.",
-    "The article cites a figure that every $1 spent rebuilding with resilience can save $210 in avoided future losses, and a Mercury Insurance executive says certified homes are much more likely to be renewed."
+    "The article says, naming no source, that insurers discount premiums by 20% to 60% for homes built to the IBHS FORTIFIED standard, and cites the insurer Sage Sure for reductions of up to 60% in Florida.",
+    "The article says Strengthen Alabama Homes offers grants of up to $10,000 with no income limit and has allowed homeowners to fortify more than 50,000 roofs in the state, and that once a roof is rebuilt to the standards homeowners can save as much as 55% on premiums, particularly wind coverage; it names no source for the 55%.",
+    "The article reports a University of Alabama study in which the price of FORTIFIED-designated homes increased by 6.8% compared with conventionally built homes, a figure its takeaways give as appraised value for homes with storm-resilient roofs. Citing IBHS, it reports a 2022 University of Alabama study in which homeowners' return on the FORTIFIED roofing standard ranged from 8.1% inland to 72% on the coast with the Gold designation, without saying what the return counts.",
+    "The article says FORTIFIED-designated construction had 55% to 74% fewer overall losses than conventional construction in Hurricane Sally (2020); it names no source and does not say whether losses means claims, payments or damage.",
+    "The article describes Dixon Trail in Escondido, California, developed by KB Home with all homes built to the Wildfire Prepared Home Plus standard, as the first purpose-built wildfire-resilient neighborhood in the US, with its neighborhood certification to come on completion. It separately reports, citing Insurance for Good, that homes built to that standard can save up to 21% on premiums.",
+    "The article says, naming no source, that every $1 spent rebuilding with resilience has the potential to save $210 in avoided future losses. It also quotes a Mercury Insurance executive, speaking to Forbes, who believes homes certified as Wildfire Prepared Home or Home Plus would be much more likely to be renewed, though other factors are also considered."
    ],
    "keywords": [
     "FORTIFIED",
@@ -26245,6 +26305,56 @@
    ],
    "has_attachment": true,
    "publisher": "McKinsey and Company"
+  },
+  {
+   "nnn": 1118,
+   "title": "2026 Operating Budget: Financial Schedules & Supporting Information",
+   "authors": "Citizens Property Insurance Corporation",
+   "date": "2025-12-10",
+   "year": 2025,
+   "resource_type": "Report",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "State / Local / Community Resilience Finance"
+   ],
+   "geographies": [
+    "US",
+    "Florida"
+   ],
+   "institutions": [
+    "Citizens Property Insurance Corporation",
+    "Florida Hurricane Catastrophe Fund"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.citizensfla.com/documents/20702/42553/2026+Budget.pdf/167cb60e-3832-9327-4713-7e29b53c9d01",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This is the 2026 operating budget of Citizens Property Insurance Corporation in Florida, prepared for its Board of Governors meeting of December 10, 2025. It budgets direct written premium of $1,415,471,132, down 47.2% from the 2025 projection, as policies move to the private market. It sets out reinsurance spending, loss and expense ratios, administrative costs by division and a budgeted net income of $469,132,001. Hurricane loss scenarios show how the Florida Hurricane Catastrophe Fund and private risk transfer would absorb losses. Under the projected program a 1-in-100 year event would not trigger a policyholder surcharge or emergency assessment.",
+   "insights": [
+    "Citizens projects 385,000 policies in force at the end of 2025, while the average number serviced in 2026 will exceed 600,000 because removed policies are serviced until they expire.",
+    "The 2026 budget cedes $350,000,000 to private reinsurance, 33.8% less than the 2025 projection, and $140,185,286 to the Florida Hurricane Catastrophe Fund.",
+    "In a 1-100 year event, gross losses of $6,493.4 million would be reduced to net losses of $1,510.4 million by $1,754.0 million from the catastrophe fund and $3,229.0 million from private risk transfer.",
+    "Projected year-end 2026 surplus is $5,442.9 million, falling to $3,932.5 million after a 1-100 year event.",
+    "The incurred loss and loss adjustment expense ratio is budgeted at 25.7%, down from a projected 28.8% in 2025, which Citizens links to legislative reforms on attorney fees and assignment of benefits.",
+    "The administrative cost ratio rises to 12.1% from 6.7% as premium falls faster than operating costs."
+   ],
+   "keywords": [
+    "Citizens Property Insurance Corporation",
+    "Florida property insurance",
+    "depopulation",
+    "operating budget",
+    "reinsurance",
+    "Florida Hurricane Catastrophe Fund",
+    "probable maximum loss",
+    "emergency assessments",
+    "policyholder surcharge",
+    "surplus",
+    "hurricane losses",
+    "written premium"
+   ],
+   "has_attachment": true,
+   "publisher": "Citizens Property Insurance Corporation"
   },
   {
    "nnn": 683,
@@ -28295,13 +28405,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This Resilient Los Angeles explainer describes the IBHS Wildfire Prepared Home Plus standard, the highest evidence-based wildfire designation, created in 2022 and intended for new construction. It argues that rebuilding to Plus after the Eaton and Palisades fires costs little extra and earns insurance premium discounts, improves insurability and raises resale value. It cites Dixon Trail in Escondido as the first Wildfire Prepared Neighborhood in the US. It also points to the PILLAR platform and the Delta Fund, which help cover the gap between insurer payouts at code and the cost of the Plus designation.",
+   "summary": "This Resilient Los Angeles explainer describes the IBHS Wildfire Prepared Home Plus standard, which it calls the highest evidence-based level of wildfire protection available and says is intended for new home construction; IBHS created the program it belongs to in 2022. The article argues that rebuilding to Plus after the Eaton and Palisades fires costs little extra, earns insurance premium discounts, improves long-term insurability and can raise resale value, though the only price figure it gives is for homes meeting a different standard, FORTIFIED. It cites Dixon Trail in Escondido as the first Wildfire Prepared Neighborhood in the US. The article also points to the PILLAR platform and the Delta Fund, which it says are designed to guide homeowners through rebuilding and to help bridge the financial gap between what insurers pay, which typically covers the cost to rebuild to local codes, and what it takes to achieve the Plus designation.",
    "insights": [
-    "Building to the Plus standard adds about $15,000 to rebuilding costs, roughly 3% for a typical Altadena home and about $2,000 more than current California code (Headwaters Economics).",
-    "Insurance for Good estimates homeowners who rebuild to Plus save approximately 21% on premiums.",
-    "The Plus standard goes beyond Part 7 of the California Wildland Urban Interface Code for Very High fire hazard zones.",
-    "University of Alabama research found FORTIFIED homes sold for 6.8% more, and IBHS puts homeowner ROI on FORTIFIED at 8.1% to 72%.",
-    "The Delta Fund is designed to bridge the gap between what insurers pay (rebuild to code) and the cost of reaching Plus."
+    "The article reports, citing Headwaters Economics, that building to the Plus standard adds an incremental $15,000 to rebuilding costs, and does not say what that is measured against; for a typical Altadena home it gives about a 3% increase, roughly $2,000 more than required by California's current building code.",
+    "Insurance for Good estimates, as the article reports, that homeowners who rebuild to the Plus standard save approximately 21% on premiums; the article does not name the insurers, the place or the premium this is measured against.",
+    "The article says that the Plus standard goes beyond Part 7 of the California Wildland Urban Interface Code, which applies to homes in the Very High fire hazard zone.",
+    "University of Alabama research, as the article cites it, found that the price of homes meeting the FORTIFIED standard, a different standard from Plus, increased by 6.8% compared to properties built to conventional construction standards; the article also cites IBHS for a return of 8.1% to 72% for homeowners who invested in meeting FORTIFIED, and does not say what the return counts.",
+    "The article says that the Delta Fund, with the PILLAR platform, is designed to help bridge the gap between what insurers pay, which typically covers the cost to rebuild to local codes, and what it takes to achieve the Plus designation; it does not say what form the fund's money takes."
    ],
    "keywords": [
     "wildfire",
@@ -30465,6 +30575,62 @@
    "publisher": "The Epicenter"
   },
   {
+   "nnn": 1117,
+   "title": "Q3 2025 Catastrophe Bond & ILS Market Report: Market on Track for First $20bn+ Year After Above-Average Q3",
+   "authors": "Artemis.bm",
+   "date": "2025-10-01",
+   "year": 2025,
+   "resource_type": "Report",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global",
+    "US"
+   ],
+   "institutions": [
+    "Artemis.bm",
+    "Steve Evans Ltd.",
+    "Appleby",
+    "Swiss Re",
+    "SageSure",
+    "Mercury Insurance",
+    "Los Angeles Department of Water & Power",
+    "Ariel Re"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.artemis.bm/news/catastrophe-bond-market-on-track-for-first-20bn-year-after-above-average-q3-report/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This Artemis market report covers catastrophe bond and related insurance-linked securities issuance in the third quarter and first nine months of 2025. The quarter brought $1.036 billion from 23 transactions, 17 of them privately placed, and took nine-month issuance to a record $18.6 billion. The outstanding market stood at $56.1 billion at the end of September, 1% below its June high because maturities outpaced new deals. The report breaks issuance down by trigger, peril, expected loss and spread. It finds further softening, with the average multiple down to 2.84.",
+   "insights": [
+    "Third quarter 2025 issuance rose 81% year on year and exceeded the 10-year average for the quarter of $862 million.",
+    "Rule 144A property cat bonds made up $665 million, or 64%, of quarterly issuance, from six transactions.",
+    "California wildfire bonds from Mercury Insurance and the Los Angeles Department of Water & Power totalled $250 million.",
+    "Industry loss triggers covered 40% of quarterly issuance and indemnity triggers only 24%.",
+    "The average multiple for nine-month issuance fell to 3.26 in 2025 from 4.14 in 2024 and 5.15 in 2023.",
+    "A further $1.4 billion of fourth quarter issuance would take annual issuance to $20 billion for the first time."
+   ],
+   "keywords": [
+    "catastrophe bonds",
+    "insurance-linked securities",
+    "reinsurance",
+    "Rule 144A",
+    "private cat bonds",
+    "California wildfire",
+    "industry loss trigger",
+    "indemnity trigger",
+    "expected loss",
+    "spread multiple",
+    "casualty sidecars",
+    "maturities"
+   ],
+   "has_attachment": true,
+   "publisher": "Artemis"
+  },
+  {
    "nnn": 919,
    "title": "Financing Climate Adaptation: Mobilising Investment at Scale",
    "authors": "OECD Environment Directorate",
@@ -31234,14 +31400,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This summary of a qualitative study underwritten by The Resiliency Company and conducted by Formidable Services reports interviews with US municipal bond issuers, advisors, rating agencies, investors and insurers on how the market treats physical climate risk. Its central finding is that the muni market is backward-looking, pricing climate risk only once losses appear in financial data, and so likely underprices foreseeable long-term risk to tax bases. It attributes this to incentive misalignment, time horizon mismatch and institutional risk aversion. It concludes that high-exposure issuers face a temporary window of relatively cheap capital to finance resilience before repricing.",
+   "summary": "This summary of a qualitative study underwritten by The Resiliency Company and conducted by Formidable Services reports interviews with US municipal bond issuers, advisors, rating agencies, investors and insurers on how the market treats physical climate risk. The study's central finding is that the U.S. municipal bond market remains backward-looking, primarily pricing climate risk only when losses have already appeared in financial or operational data, and so is likely underpricing foreseeable long-term physical climate risk, in effect assuming that tax bases will remain intact until proven otherwise. The study describes three dynamics that emerged across market participants: incentive misalignment, time horizon mismatch, and professional and institutional risk aversion. The memo concludes that borrowing is likely to become more expensive for high-exposure municipalities, and that the present may be a temporary window in which borrowing costs do not yet fully reflect hazard risk and capital to finance resilience investments remains relatively affordable; it gives no figure or date for either.",
    "insights": [
     "The study finds that the US municipal bond market prices climate risk mainly after losses materialise rather than on forward-looking projections, and is therefore likely underpricing long-term physical risk.",
-    "Three structural dynamics are identified: no dominant actor is rewarded for integrating forward risk, political and investor horizons of two to four years are shorter than climate risk horizons of ten to thirty years, and institutions avoid the cost and scrutiny of deeper disclosure.",
-    "Rating agencies define their role as responding once risk is financially demonstrable, which the study argues embeds cliff risk: ratings move sharply only when population decline or lost assessed value become inarguable, as with post-wildfire reassurances on Maui.",
-    "Insurance retreat, rising premiums and greater reliance on state-backed insurers are treated as leading indicators, alongside uncertainty over the federal disaster backstop.",
+    "The study reports three structural dynamics: no dominant actor is rewarded for integrating forward-looking climate risk; time horizons do not match, with political and administrative planning cycles typically of two to four years against climate risks often framed over ten to thirty years, and investor holding periods, given no figure, also generally shorter than climate risk horizons; and deeper disclosure is avoided unless required because of its cost, scrutiny and reputational exposure.",
+    "The study reports that rating agencies generally define their role as responding once risk is financially demonstrable, and the memo argues that this embeds cliff risk: a likelihood that ratings move sharply only once population decline, lost assessed value or service strain become inarguable. To illustrate credit systems oriented to current stability, it cites reassurances after the Maui wildfire from major rating agencies, unnamed, that emphasized near-term liquidity and governance capability rather than long-term viability.",
+    "The memo treats insurance markets as leading indicators, citing insurers' retreat in high-risk regions, rising premiums, policy withdrawal and greater reliance on state-backed insurers, and separately says the sustainability of the federal disaster backstop is increasingly uncertain; it gives no figure for either.",
     "It sets out a pathway from disaster costs and fewer FEMA declarations to shrinking tax bases, declining revenue capacity and out-migration.",
-    "It recommends framing resilience as financial stabilisation and building local capability to translate risk into budgeting and capital plans, rather than relying on disclosure mandates or investor activism to force repricing."
+    "The memo recommends framing resilience first as financial stabilization and building practical local capability to translate risk into budgeting and capital planning decisions, instead of relying solely on regulatory pressure, disclosure mandates or investor activism to force repricing."
    ],
    "keywords": [
     "municipal bonds",
@@ -38032,6 +38198,127 @@
    "publisher": "Munich Re"
   },
   {
+   "nnn": 1116,
+   "title": "Florida Hurricane Catastrophe Fund 2024 Annual Report",
+   "authors": "State Board of Administration of Florida; Florida Hurricane Catastrophe Fund",
+   "date": "2025-01-01",
+   "year": 2025,
+   "resource_type": "Report",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing",
+    "State / Local / Community Resilience Finance",
+    "Policy / Regulation / Supervision"
+   ],
+   "geographies": [
+    "US",
+    "Florida"
+   ],
+   "institutions": [
+    "State Board of Administration of Florida",
+    "Florida Hurricane Catastrophe Fund",
+    "State Board of Administration Finance Corporation",
+    "Florida Commission on Hurricane Loss Projection Methodology",
+    "Citizens Property Insurance Corporation",
+    "Florida Legislature",
+    "Crowe LLP"
+   ],
+   "permissions": "Open Access",
+   "url": "https://fhcf.sbafla.com/media/kfuhfqjv/2024-sba-catf-annual-report-final.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This annual report describes the finances and operations of the Florida Hurricane Catastrophe Fund, a state trust fund that reimburses residential property insurers for a portion of their catastrophic hurricane losses in Florida, for the calendar year ending December 31, 2024. For the 2024-2025 contract year the fund collected $1.433 billion in reimbursement premiums from 137 participating insurers and reported a fund balance of $7.12 billion against a statutory single-season maximum obligation of $17.0 billion. Obligations beyond its cash can be met with pre-event bonds and with post-event revenue bonds backed by emergency assessments on most Florida property and casualty premiums. Actuaries projected fund losses of $3.5 billion for Hurricane Milton and $10 million for Hurricane Helene, while Hurricane Ian losses were estimated at $9.0 billion. The report also records the fund's legislative history, its loss payments by storm and its annual appropriations for hurricane loss mitigation.",
+   "insights": [
+    "The fund says it can offer coverage below private reinsurance prices because its rates include no profit factor or risk load and it is exempt from federal taxes.",
+    "October 2024 estimates put post-event bonding capacity at $7.9 billion for the first 12 months after an event and $6.8 billion for the following 12 months, a 24-month total of $14.7 billion.",
+    "Post-event bonds are repaid mainly from emergency assessments on a $92.8 billion premium base, capped at six percent for losses attributable to any one year and ten percent for losses from multiple years.",
+    "The fund chose not to purchase reinsurance in 2024, citing hardening market conditions, although it had used a private risk transfer placement in prior years.",
+    "Insurers choose 90, 75 or 45 percent coverage above their retention; the average selection slipped to 86.874 percent in the 2024-2025 contract year from 87.362 percent the year before, and aggregate industry retention was $9.93 billion.",
+    "State law requires at least $10 million a year from the fund's investment income to be appropriated for reducing future hurricane losses, up to 35 percent of the prior audited year's investment income."
+   ],
+   "keywords": [
+    "Florida Hurricane Catastrophe Fund",
+    "state catastrophe fund",
+    "hurricane losses",
+    "reinsurance",
+    "residential property insurance",
+    "claims-paying capacity",
+    "post-event bonds",
+    "pre-event bonds",
+    "emergency assessments",
+    "insurer retention",
+    "reimbursement premium",
+    "Hurricane Milton",
+    "Hurricane Ian",
+    "loss mitigation funding"
+   ],
+   "has_attachment": true,
+   "publisher": "Florida Hurricane Catastrophe Fund"
+  },
+  {
+   "nnn": 1115,
+   "title": "Q4 2024 Catastrophe Bond & ILS Market Report: Records Fall Once Again as Outstanding Cat Bond Market Nears $50bn",
+   "authors": "Artemis.bm",
+   "date": "2025-01-01",
+   "year": 2025,
+   "resource_type": "Report",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "Global",
+    "US"
+   ],
+   "institutions": [
+    "Artemis.bm",
+    "Steve Evans Ltd.",
+    "Appleby",
+    "GAREAT",
+    "Talanx",
+    "MAPFRE Re",
+    "Taiping Reinsurance",
+    "Beazley",
+    "Hannover Re",
+    "NN Group",
+    "Allstate",
+    "USAA",
+    "Prologis"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.artemis.bm/news/record-cat-bond-issuance-of-17-7bn-in-2024-takes-outstanding-market-near-50bn-report/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This Artemis market report reviews catastrophe bond and related insurance-linked securities issuance in the fourth quarter and full year of 2024. Annual issuance reached a record $17.7 billion from 93 transactions, and the outstanding market ended the year at $49.5 billion, up 10%. The report breaks issuance down by trigger, peril, expected loss and spread, and covers private, cyber and mortgage deals. It shows a softening market: the average fourth quarter multiple fell to 2.78 and the average spread to 7.82%. It also sets scheduled 2025 maturities against past issuance to judge how much new supply is needed to sustain growth.",
+   "insights": [
+    "Fourth quarter 2024 issuance was $4.5 billion from 20 transactions, the second-largest fourth quarter on record.",
+    "Rule 144A property cat bond issuance reached a record $16.6 billion in 2024, up 11% year on year.",
+    "Indemnity triggers accounted for 60% of fourth quarter issuance, down from 67% a year earlier, while parametric triggers rose to 12% from 0.7%.",
+    "Across 29 tranches with full pricing data, notes grew by an average of 34.1% during marketing and spreads fell by an average of 10.8% from the mid-point of initial guidance.",
+    "The French terrorism pool GAREAT secured $105 million of retrocession from the capital markets for the first time.",
+    "$13.34 billion of cat bond notes are due to mature in 2025, against average annual issuance of $11.5 billion since 2015."
+   ],
+   "keywords": [
+    "catastrophe bonds",
+    "insurance-linked securities",
+    "reinsurance",
+    "retrocession",
+    "Rule 144A",
+    "cat bond lite",
+    "parametric trigger",
+    "indemnity trigger",
+    "expected loss",
+    "spread multiple",
+    "cyber cat bonds",
+    "terrorism risk",
+    "market softening"
+   ],
+   "has_attachment": true,
+   "publisher": "Artemis"
+  },
+  {
    "nnn": 1103,
    "title": "Enhancing Climate Resilience and Green Spaces",
    "authors": "City of Boston",
@@ -43031,12 +43318,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This NOAA Climate Resilience Regional Challenge project summary describes a $1,973,267 award to Virginia Tech's Biological Systems Engineering department to build climate resilience capacity in rural agricultural communities of the Delmarva region. Partners will run a needs assessment and community listening sessions, focusing on low-income, minority and agricultural communities, then design educational programming. The aim is enduring capacity among extension professionals and rural localities to start adaptation and resilience projects.",
+   "summary": "This NOAA Climate Resilience Regional Challenge project summary describes a $1,973,267 award to Virginia Tech's Biological Systems Engineering department to build climate resilience capacity in rural agricultural communities of the Delmarva region. Partners will run a needs assessment and a series of community listening sessions, particularly in low-income, minority and agricultural communities; the project will then design and implement educational programming. The aim is enduring capacity among extension professionals and rural localities to start adaptation and resilience projects.",
    "insights": [
     "The award to Virginia Tech Biological Systems Engineering is $1,973,267.",
-    "The project covers coastal Virginia, Maryland and Delaware (the Delmarva region), where agriculture anchors the local economy.",
-    "It begins with a needs assessment and community listening sessions targeted at low-income, minority and agricultural communities.",
-    "It uses Cooperative Extension to build lasting local capacity to initiate climate adaptation projects."
+    "The project covers rural communities in coastal Virginia, Maryland and Delaware (the Delmarva region), where agriculture plays a key role in the local economy.",
+    "It is to begin with a needs assessment and a series of community listening sessions, particularly in low-income, minority and agricultural communities.",
+    "It aims to use Cooperative Extension to build enduring capacity among extension professionals and rural localities to initiate climate adaptation and resilience projects."
    ],
    "keywords": [
     "NOAA",
@@ -43076,12 +43363,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "NOAA's profile of a Climate Resilience Regional Challenge award of $1,999,470 to The Nature Conservancy and Igiugig Village in Southwest Alaska. The project expands community-based environmental monitoring in Igiugig and aims to build a regional guardians network modelled on Canada's Indigenous Guardians programs. It invests in local training and uses Indigenous knowledge to guide natural resource management in a region dependent on sockeye salmon.",
+   "summary": "NOAA's profile of a Climate Resilience Regional Challenge award of $1,999,470 to The Nature Conservancy and Igiugig Village in Southwest Alaska. The project will expand current community-based monitoring in Igiugig and aims to create a regional guardians network based on Canada's Indigenous Guardians programs. Its focus is on investing in communities, expanding training opportunities for residents and uplifting Indigenous and local knowledge in natural resource management, and it uses Indigenous knowledge to guide Western scientific methodologies, in a region whose peoples have been sustained in large part by sockeye salmon.",
    "insights": [
     "The award is $1,999,470 to The Nature Conservancy with Igiugig Village.",
-    "The project will build a regional guardians network based on Canada's Indigenous Guardians programs.",
-    "It expands community-based monitoring in Igiugig and shares the approach with nearby tribal communities.",
-    "The Bristol Bay region supports more wild salmon populations than anywhere else on Earth, and climate impacts are already apparent there."
+    "The project's goal is to create a regional guardians network based on Canada's Indigenous Guardians programs.",
+    "It will expand current community-based monitoring in Igiugig and share lessons learned and approaches taken with nearby tribal communities.",
+    "The page says, without giving a source, that the Bristol Bay region continues to support more wild salmon populations than anywhere else on Earth and that impacts from climate change are readily apparent there."
    ],
    "keywords": [
     "NOAA",
@@ -43119,7 +43406,7 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "NOAA's profile of a Climate Resilience Regional Challenge award of $2,000,000 to the Bristol Bay Native Association in Alaska. The project, led by a consortium of 31 federally recognized tribes, will center Indigenous knowledge in regional climate adaptation planning. Its three phases establish a Bristol Bay Regional Resilience Collaborative to coordinate planning, education and implementation.",
+   "summary": "NOAA's profile of a Climate Resilience Regional Challenge award of $2,000,000 to the Bristol Bay Native Association in Alaska. The project, led by a consortium of 31 federally recognized tribes, will center Indigenous knowledge in regional climate adaptation planning. The three-phase project will establish the Bristol Bay Regional Resilience Collaborative to coordinate regional climate adaptation planning while prioritizing education, action and implementation.",
    "insights": [
     "The award is $2,000,000 to the Bristol Bay Native Association.",
     "The project is led by a consortium of 31 federally recognized tribes in a remote region of Alaska.",
@@ -43164,12 +43451,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This NOAA Climate Resilience Regional Challenge project story describes a $1,998,800 award to Tulane University's ByWater Institute for regional resilience planning in Southwest Louisiana and Central Acadiana. The project analyses existing plans, characterises climate risk, prioritises projects and develops engineering reports to move them toward implementation. It also sets up a regional collaborative for continued coordination across governments, including tribal governments.",
+   "summary": "This NOAA Climate Resilience Regional Challenge project story describes a $1,998,800 award to Tulane University's ByWater Institute for regional resilience planning in Southwest Louisiana and Central Acadiana. The planned activities include analysing existing plans, characterising climate risk, prioritising potential projects and developing engineering reports to move prioritised projects toward implementation. The project will also set up a regional collaborative for continued coordination, implementation and evaluation, and the page says the funding supports strengthening coordination between governments at all scales, including tribal.",
    "insights": [
     "The ByWater Institute at Tulane University received $1,998,800 under the Climate Resilience Regional Challenge.",
     "Activities include analysing existing plans, characterising climate risk, defining best practices, prioritising projects, evaluating policies and developing engineering reports.",
-    "A regional collaborative is to provide continued coordination, implementation, evaluation and resource sharing beyond the award.",
-    "The funding targets foundational gaps: technical and data information, community use of data and tools, coordination between governments at all scales including tribal, and assessing the robustness of existing resilience projects."
+    "To meet future needs, the project will set up a regional collaborative that offers continued coordination, implementation and evaluation, and sustained knowledge and resource sharing.",
+    "The page says the funding supports foundational building blocks needed for long-term success, including filling in technical and data-related information gaps, helping communities identify and use appropriate data and tools, strengthening coordination between governments at all scales, including tribal, and assessing the robustness of existing resilience projects, policies and programs."
    ],
    "keywords": [
     "Southwest Louisiana",
@@ -43209,12 +43496,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This NOAA Climate Resilience Regional Challenge project story describes a $2,000,000 award to Catholic Relief Services for the Strengthening Opportunities for Adaptive Response (SOAR) project in the Federated States of Micronesia. The project aims to elevate the priorities of vulnerable coastal and remote island communities and provide technical and financial resources to jumpstart priority resilience projects. It targets 30,000 individuals across 39 coastal communities in Chuuk and Yap.",
+   "summary": "This NOAA Climate Resilience Regional Challenge project story describes a $2,000,000 award to Catholic Relief Services - United States Conference of Catholic Bishops for the Strengthening Opportunities for Adaptive Response (SOAR) project in the Federated States of Micronesia. The project aims to elevate the priorities of vulnerable coastal and remote island communities and provide technical and financial resources to jumpstart priority resilience projects. It targets 30,000 individuals across 39 coastal communities in Chuuk and Yap.",
    "insights": [
-    "Catholic Relief Services, with the United States Conference of Catholic Bishops, received $2,000,000 under the Climate Resilience Regional Challenge.",
+    "The page lists Catholic Relief Services - United States Conference of Catholic Bishops as recipient of $2,000,000 and points to the Climate Resilience Regional Challenge for more information; it does not say how the two bodies relate.",
     "SOAR aims to reach 30,000 individuals across 39 coastal communities, 14 in Chuuk and 25 in Yap.",
-    "The project provides technical and financial resources to jumpstart priority resilience projects and build collaboration beyond the award.",
-    "It builds a learning network that leverages existing research, encourages natural resource stewardship and generates evidence to expand coastal resilience work."
+    "The project's goal is to provide the technical and financial resources needed to jumpstart priority resilience projects that will set the stage for sustained collaboration beyond the life of the project.",
+    "The planned work is a network of learning and coordination that leverages existing research, encourages the stewardship of natural resources and creates the evidence needed to expand coastal resilience work; the page reports no result."
    ],
    "keywords": [
     "Federated States of Micronesia",
@@ -43254,11 +43541,11 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "NOAA's Climate Resilience Regional Challenge awarded $1,310,142 to the Northeast Ohio Black Health Coalition to set up a resilience hub of 30 community-based organizations in a region with high poverty rates and climate vulnerability. The coalition will address barriers to climate resilience, invest in climate literacy and public engagement, and secure funding for executable resilience projects. The project builds on efforts to address the disproportionate impact of extreme weather and flooding in the region while building capacity among newer community-based organizations.",
+   "summary": "NOAA's Office for Coastal Management lists the Northeast Ohio Black Health Coalition as the recipient of $1,310,142 in funding and says the coalition will establish a resilience hub of 30 community-based organizations in a region experiencing high poverty rates and climate change vulnerability; the page points to the Climate Resilience Regional Challenge for more information. The coalition will address barriers to climate resilience, invest in climate literacy and public engagement, and secure funding for executable resilience projects. The project builds on efforts to address the disproportionate impact of extreme weather and flooding in the region while building capacity among newer community-based organizations.",
    "insights": [
     "The award to the Northeast Ohio Black Health Coalition is $1,310,142.",
-    "The resilience hub joins 30 community-based organizations.",
-    "One stated aim is securing funding to implement executable resilience projects, so the award is capacity-building ahead of project finance."
+    "The coalition will establish a resilience hub of 30 community-based organizations; the hub is planned, and the page reports no result.",
+    "The coalition will also secure funding to implement executable resilience projects, and the project is to build capacity among newer community-based organizations."
    ],
    "keywords": [
     "Climate Resilience Regional Challenge",
@@ -43303,13 +43590,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "NOAA's Office for Coastal Management profiles a $1,999,777 Climate Resilience Regional Challenge award to the Aquidneck Land Trust (formerly City of Newport) for island-wide resilience on Aquidneck Island, Rhode Island. The project partners the land trust with Newport, Middletown, Portsmouth and Naval Station Newport. It will provide technical assistance, capacity building and strategies, and implement nature-based projects against flooding, sea level rise and water pollution. The land trust has already conserved over 2,800 acres.",
+   "summary": "NOAA's Office for Coastal Management profiles a $1,999,777 Climate Resilience Regional Challenge award to the Aquidneck Land Trust (formerly City of Newport) for island-wide resilience on Aquidneck Island, Rhode Island. The land trust leads the project in partnership with the island municipalities and the Navy, and in collaboration with many local stakeholders. The land trust is to offer technical assistance, capacity building and strategies for responding to climate change, and to work with its partners to implement resilience projects that include nature-based solutions to address threats from flooding, sea level rise and water pollution. The page reports no result. The land trust has already conserved over 2,800 acres.",
    "insights": [
     "The award is $1,999,777, with the Aquidneck Land Trust as recipient (formerly City of Newport).",
-    "The land trust warns that at current development rates all remaining unprotected open space on the island will be developed by 2050.",
+    "According to the land trust, at the current rate of development, all of the island's remaining unprotected open spaces, if not conserved, will be developed between now and 2050; the page gives no method for this projection.",
     "The land trust has conserved over 2,800 acres in prior projects.",
-    "Planned projects use nature-based solutions to address flooding, sea level rise and water pollution.",
-    "The partnership spans three municipalities and Naval Station Newport."
+    "Planned resilience projects include nature-based solutions to address threats from flooding, sea level rise and water pollution.",
+    "The land trust leads the project in partnership with the island municipalities and the Navy."
    ],
    "keywords": [
     "Climate Resilience Regional Challenge",
@@ -43351,12 +43638,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This NOAA Climate Resilience Regional Challenge project summary describes a $1,999,963 award to King County, Washington, to fund staffing and programming for the Puget Sound Climate Preparedness Collaborative. The collaborative links local and county governments, tribes and regional agencies building resilience to climate change. The funding will strengthen regional capacity, partner with Coast Salish tribes on climate impacts, and build a knowledge base of climate preparedness resources.",
+   "summary": "This NOAA Climate Resilience Regional Challenge project summary describes a $1,999,963 award to King County, Washington, to fund staffing and programming for the Puget Sound Climate Preparedness Collaborative. The collaborative is a network of local and county governments, tribes, regional agencies and other organizations working to build resilience to climate change. With this funding, the collaborative will strengthen local and regional capacity, partner with Coast Salish tribes to increase regional understanding of climate change impacts, and establish a knowledge base of climate preparedness resources.",
    "insights": [
     "King County, Washington received $1,999,963.",
     "The Puget Sound basin holds more than five million people and 19 federally recognized Coast Salish tribes.",
     "Funds support staffing and programming for the Puget Sound Climate Preparedness Collaborative.",
-    "The project will partner with Coast Salish tribes and build a regional knowledge base of preparedness resources."
+    "The collaborative will partner with Coast Salish tribes to increase regional understanding of climate change impacts and establish a knowledge base of climate preparedness resources."
    ],
    "keywords": [
     "NOAA",
@@ -43846,14 +44133,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "Ceres's second annual analysis, conducted with Manifest Climate, assesses major US insurers' climate risk strategies through their responses to the NAIC Climate Risk Disclosure Survey, which is aligned with the TCFD framework. It finds more groups reporting, and improvement in some risk management and emissions sub-areas, but significant gaps, especially in metrics and targets. It argues that the pace of improvement is too slow given the materiality of climate risk to insurer solvency.",
+   "summary": "Ceres's second annual analysis, conducted with Manifest Climate, assesses major US insurers' climate risk strategies through their responses to the NAIC Climate Risk Disclosure Survey, which is aligned with the TCFD framework. It finds more groups reporting, and improvement in some risk management and emissions sub-areas, but significant gaps, especially in metrics and targets. Ceres argues that the urgency of climate risk for the insurance sector requires a significantly faster ramp-up in all areas of the survey.",
    "insights": [
-    "The analysis covers responses from 516 insurance groups, over 1,695 companies, representing 80% of the US insurance market and over $2 trillion in direct premiums written in 2022; 494 groups reported the year before.",
-    "94% of groups report on risk management, 86% on strategy, 81% on governance and only 29% on metrics and targets.",
-    "Just 26% of the 516 groups reported across all four TCFD categories, while 44% disclosed on three of the four.",
-    "Reporting declined in two sub-areas: management's role in assessing climate risks and opportunities, and the targets used to manage them.",
-    "Between 2017 and 2023, 137 separate billion-dollar disasters cost over $1 trillion in damage.",
-    "Adoption of climate scenario analysis by insurers is increasing, but transparency on greenhouse gas emissions reductions remains limited."
+    "Ceres reports responses from 516 insurance groups \"this year\", up from 494 \"last year\", and the page prints neither survey year; the 516 groups total more than 1,695 companies, representing 80% of the US insurance market and over $2 trillion in direct premiums written in 2022.",
+    "Ceres reports that of the 516 insurance groups, 94% are reporting on risk management, 86% on strategy, 81% on governance and 29% on metrics and targets; the page does not say what counts as reporting.",
+    "Ceres reports that just 26% of the 516 groups reported on parameters across all four TCFD categories, while 44% disclosed on three of the four.",
+    "Ceres reports that the number of insurer groups reporting declined in two sub-areas, with no size given for either: management's role in assessing and managing climate-related risks and opportunities, and the targets used to manage risks and opportunities and performance against them.",
+    "Ceres states that between 2017 and 2023, 137 separate billion-dollar disasters cost over $1 trillion in damage; the page names no source or country for the figures.",
+    "Ceres reports increasing adoption of climate scenario analysis by insurers, with no figure given, but points to a lack of transparency on greenhouse gas emissions reductions."
    ],
    "keywords": [
     "insurance",
@@ -48016,11 +48303,11 @@
    "mirror_licence": null,
    "summary": "An NGA issue brief explaining state green banks to governors: the actions a governor can take to create or support one, the financing tools green banks use with large private investors and with consumers, and profiles of seven existing state institutions. It describes direct lending, co-lending, loan guarantees, credit enhancement, warehousing and securitization, green bonds, C-PACE, on-bill repayment and PPAs. It closes with the Inflation Reduction Act's $27 billion Greenhouse Gas Reduction Fund and its three grant competitions.",
    "insights": [
-    "More than ten states and territories have established green banks since the Connecticut Green Bank was created in 2011 under Public Act 11-80.",
+    "Since the Connecticut Green Bank was established in 2011 under Public Act 11-80, more than ten states have established similar institutions, the brief says; its later count is more than ten states and territories.",
     "NY Green Bank enhanced its liquidity by $314 million through a 2021 portfolio monetization with Bank of America, described as the largest by a green bank in the United States.",
-    "Hawai'i's Act 211 (2013) authorized $150.0 million of Green Energy Market Securitization bonds to capitalize the Hawai'i Green Infrastructure Authority, which later took on C-PACER financing for resiliency projects.",
+    "Hawai'i's Act 211 (2013) authorized $150.0 million of Green Energy Market Securitization bonds to capitalize the Hawai'i Green Infrastructure Authority, which a 2022 act authorized to administer C-PACER, listed as in development: commercial property assessed financing for water, clean energy, energy efficiency and resiliency projects.",
     "Connecticut Green Bank green notes let individuals invest as little as $100, and its Green Liberty Bonds program raised $25 million.",
-    "38 states have enacted PACE-enabling legislation, many without a green bank.",
+    "The brief counts 38 states that have enacted PACE-enabling legislation, many without a green bank; the source it cites is dated 2019.",
     "EPA's April 19, 2023 plan split the Greenhouse Gas Reduction Fund into $14 billion, $6 billion and $7 billion (Solar for All) competitions."
    ],
    "keywords": [
@@ -48223,14 +48510,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "An NCSL Snapshot for state legislators on the federal programs that fund disaster mitigation and resilience. It covers FEMA's BRIC program, the new Safeguarding Tomorrow Revolving Loan Fund, the Department of Defense REPI program, and how federal funds can be layered and used as match. It gives state examples from New York, Kentucky, Sonoma County and North Carolina and notes that some mitigation money requires a presidential major disaster declaration.",
+   "summary": "An NCSL Snapshot for state legislators on the federal programs that fund disaster mitigation and resilience. The page covers FEMA's BRIC program, the Safeguarding Tomorrow Revolving Loan Fund, the Department of Defense REPI program, how federal funds can be layered with non-federal funds, and how REPI funds can be used as match. It gives state examples from New York, Kentucky, Sonoma County and North Carolina and notes that some mitigation money requires a presidential major disaster declaration.",
    "insights": [
-    "NOAA counted 18 disasters costing more than $1 billion each in 2022, against an annual average of eight from 1980 to 2022.",
-    "Mitigation investment by FEMA, EDA and HUD over 25 years saved $6 per $1 spent, totaling $160 billion.",
-    "The Safeguarding Tomorrow Revolving Loan Fund, funded by the Bipartisan Infrastructure Law, is the first federal revolving loan fund for hazard mitigation.",
-    "REPI has leveraged over $1.18 billion, $1.05 billion of it from non-DoD partners, to preserve 830,000 acres, and its funds can serve as match for any federal conservation or resilience program.",
-    "New York created a Storm Mitigation Loan Program within its Clean Water SRF after Hurricane Sandy.",
-    "In 2021 every jurisdiction with a COVID-19 major disaster declaration was eligible for 4% of disaster costs for mitigation projects."
+    "NCSL says NOAA reports 18 disasters causing more than $1 billion each in the United States in 2022, against an annual average of eight between 1980 and 2022; the page names no NOAA edition.",
+    "NCSL says mitigation investments by FEMA, EDA and HUD over the past 25 years have saved $6 per $1 spent, totaling $160 billion; the page names no study for either figure.",
+    "NCSL says the Safeguarding Tomorrow Revolving Loan Fund Program, funded by the Bipartisan Infrastructure Law, is the first federal revolving loan fund for hazard mitigation projects against severe storms, droughts and wildfires.",
+    "NCSL says REPI has leveraged over $1.18 billion with $1.05 billion from non-DoD partners to preserve 830,000 acres, without saying whether the second amount is part of the first, and that recipients can use REPI funds as match for any federal agency's conservation or resilience programs.",
+    "NCSL says New York created a Storm Mitigation Loan Program for Clean Water SRF projects after Hurricane Sandy, using congressional funding.",
+    "NCSL says that in 2021 every state, tribe and territory that received a major disaster declaration in response to COVID-19 was eligible to receive 4% of those disaster costs for mitigation projects; the page does not say clearly which program's money that is."
    ],
    "keywords": [
     "federal funding",
@@ -51193,6 +51480,65 @@
    ],
    "has_attachment": true,
    "publisher": "World Resources Institute"
+  },
+  {
+   "nnn": 1121,
+   "title": "CCRIF Strategic Plan 2022 – 2025: Reach, Impact and Future Directions",
+   "authors": "CCRIF SPC",
+   "date": "2022-03-01",
+   "year": 2022,
+   "resource_type": "Report",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "Adaptation Finance Flows & Capital Mobilization"
+   ],
+   "geographies": [
+    "Caribbean",
+    "Latin America"
+   ],
+   "institutions": [
+    "CCRIF SPC",
+    "World Bank",
+    "CARICOM",
+    "Caribbean Development Bank",
+    "European Union",
+    "Global Affairs Canada",
+    "KfW",
+    "Global Facility for Disaster Reduction and Recovery",
+    "The University of the West Indies",
+    "Anguilla Electricity Company"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.ccrif.org/sites/default/files/publications/strategic-plans/CCRIFSPC-StrategicPlan-2022-2025_web.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This strategic plan sets CCRIF SPC's direction for 2022 to 2025. CCRIF describes itself as the world's first multi-country risk pool based on parametric insurance, providing governments in the Caribbean and Central America with payouts within 14 days of an event. The plan reviews results from 2018 to 2021, including payouts, coverage growth and new products for fisheries and electric utilities. It reports a SWOT analysis and a 2021 survey of members, partners and donors. It then lists 47 initiatives under seven strategic objectives, among them new products for drought, runoff, agriculture, water utilities and housing.",
+   "insights": [
+    "Between 2018 and 2021 total coverage rose from US$872.0 m to US$1,103.1 m, an increase of 26.5%.",
+    "CCRIF says parametric cover is generally less expensive than equivalent indemnity insurance because no loss assessment is needed after a disaster.",
+    "Only 40% of members feel CCRIF has been successful in meeting their country's disaster risk financing needs, although 85% are satisfied or very satisfied with being members.",
+    "In the survey, 78.9% of members said they had other disaster risk financing instruments that complement CCRIF cover, but only 42.1% had a disaster risk financing policy or strategy.",
+    "Donors gave premium support during COVID-19, including US$12.4 million under the Canada-CARICOM Climate Adaptation Fund.",
+    "By 2030 CCRIF aims to double its membership, increase coverage 5-fold and give over 5 million individuals access to climate risk insurance through microinsurance."
+   ],
+   "keywords": [
+    "parametric insurance",
+    "sovereign risk pool",
+    "disaster risk financing",
+    "Caribbean",
+    "Central America",
+    "microinsurance",
+    "tropical cyclone",
+    "earthquake",
+    "excess rainfall",
+    "COAST fisheries product",
+    "electric utilities",
+    "premium support",
+    "strategic plan"
+   ],
+   "has_attachment": true,
+   "publisher": "CCRIF SPC"
   },
   {
    "nnn": 613,
@@ -55956,6 +56302,60 @@
    "publisher": "Insurance Institute for Business and Home Safety"
   },
   {
+   "nnn": 1119,
+   "title": "DC Water Found a Better Way",
+   "authors": "Quantified Ventures",
+   "date": "2019-05-01",
+   "year": 2019,
+   "resource_type": "Case Study / Deal Profile",
+   "themes": [
+    "Blended / Catalytic / Outcomes-Based Finance",
+    "Nature-Based Solutions & Natural Capital",
+    "Infrastructure & Real Estate Resilience"
+   ],
+   "geographies": [
+    "US"
+   ],
+   "institutions": [
+    "Quantified Ventures",
+    "DC Water",
+    "Goldman Sachs",
+    "Calvert Impact Capital",
+    "US Environmental Protection Agency",
+    "National Green Infrastructure Certification Program",
+    "University of the District of Columbia"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.quantifiedventures.com/s/DC-Water-Case-Study_Quantified-Ventures",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This case study describes how DC Water financed green infrastructure to control stormwater with an Environmental Impact Bond, developed with Quantified Ventures. The $25MM bond was privately placed with Goldman Sachs and Calvert Impact Capital. Payments depend on how well the projects reduce stormwater flow during peak storms, so performance risk is shared between the utility and investors. The case study presents the bond as an alternative to relying only on underground tunnels costing over $2 billion. It also reports benefits in green space and workforce training.",
+   "insights": [
+    "The bond has a 30 year term with a mandatory tender in year 5 and a 3.43% coupon rate for 5 years.",
+    "If the projects underperform, investors pay DC Water $3.3M; if they overperform, DC Water pays investors $3.3M.",
+    "The base case carries a 95.0% probability, with 2.5% each for low and high performance.",
+    "The effective return to investors ranges from 0.5% in the low case to 6.3% in the high case.",
+    "The metric was stormwater flow volume during peak storms, chosen as an easy and inexpensive proxy for a cleaner Potomac River.",
+    "Washington's combined sewer system discharged an average of 2.5 billion gallons of overflow a year into 3 rivers, leading to a consent decree in 2005."
+   ],
+   "keywords": [
+    "Environmental Impact Bond",
+    "pay for success",
+    "outcomes-based finance",
+    "green infrastructure",
+    "stormwater",
+    "combined sewer overflow",
+    "DC Water",
+    "municipal bond",
+    "performance risk sharing",
+    "private placement",
+    "workforce development"
+   ],
+   "has_attachment": true,
+   "publisher": "Quantified Ventures"
+  },
+  {
    "nnn": 87,
    "title": "DC Water: First Ever Environmental Impact Bond",
    "authors": "",
@@ -56392,6 +56792,62 @@
    ],
    "has_attachment": true,
    "publisher": "The Wharton School"
+  },
+  {
+   "nnn": 1120,
+   "title": "Florida Hurricane Catastrophe Fund 2018 Annual Report",
+   "authors": "Florida Hurricane Catastrophe Fund; State Board of Administration of Florida",
+   "date": "2019-01-01",
+   "year": 2019,
+   "resource_type": "Report",
+   "themes": [
+    "Insurance / Risk Transfer",
+    "State / Local / Community Resilience Finance",
+    "Capital Markets / Credit / Risk Pricing"
+   ],
+   "geographies": [
+    "US",
+    "Florida"
+   ],
+   "institutions": [
+    "Florida Hurricane Catastrophe Fund",
+    "State Board of Administration of Florida",
+    "State Board of Administration Finance Corporation",
+    "Florida Commission on Hurricane Loss Projection Methodology",
+    "Citizens Property Insurance Corporation",
+    "Paragon Strategic Solutions Inc.",
+    "KPMG LLP"
+   ],
+   "permissions": "Open Access",
+   "url": "https://fhcf.sbafla.com/media/202jugwk/20190418_2018_fhcf_annualreport.pdf",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This annual report describes the finances and operations of the Florida Hurricane Catastrophe Fund in 2018, the year Hurricane Michael struck the Florida Panhandle. The state fund reimbursed residential property insurers for part of their hurricane losses, with a statutory obligation capped at $17 billion. It held a fund balance of $12.4 billion at the end of 2018 after revising projected Hurricane Irma losses to $3.75 billion. The report explains how premiums, pre-event debt, reinsurance, post-event bonds and emergency assessments fund claims. Historical tables cover capacity, coverage choices, exposure examinations and mitigation funding.",
+   "insights": [
+    "For the 2018-2019 contract year the fund collected $1.103 billion in reimbursement premium from 165 insurers covering $2.275 trillion of exposure.",
+    "Projected losses were $1.45 billion for Hurricane Michael and $3.75 billion for Hurricane Irma.",
+    "The fund bought $1 billion of reinsurance attaching at a fund loss of $10.5 billion.",
+    "After the 2005 season, $2.65 billion of post-event revenue bonds were issued and repaid through emergency assessments of 1.0%, later 1.3%.",
+    "The fund had $2.2 billion of pre-event debt outstanding with staggered maturities, which adds liquidity but not claims-paying capacity.",
+    "The Legislature appropriated $13.5 million of fund money for fiscal year 2018-19, covering shelter retrofits, wind resistance of homes and a statewide emergency notification system."
+   ],
+   "keywords": [
+    "Florida Hurricane Catastrophe Fund",
+    "state reinsurance",
+    "residential property insurance",
+    "Hurricane Michael",
+    "Hurricane Irma",
+    "reimbursement premium",
+    "pre-event debt",
+    "post-event bonds",
+    "emergency assessments",
+    "risk transfer",
+    "claims-paying capacity",
+    "loss mitigation funding"
+   ],
+   "has_attachment": true,
+   "publisher": "Florida Hurricane Catastrophe Fund"
   },
   {
    "nnn": 961,
@@ -57862,14 +58318,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This page describes the RE.invest Initiative, launched by re:focus partners in January 2013 with a $3 million Rockefeller Foundation grant, which worked for two years (to March 2015) with eight US partner cities to develop design and finance strategies for resilient infrastructure. The team, with Bechtel, Akin Gump and Wall Street Without Walls, aimed to aggregate cross-sector priority projects in water, communications, energy and transportation into portfolios that could attract large-scale, long-term private investment through public-private partnerships. It sets out six solution concepts that combine project elements to capture multiple revenue streams, and points to the Rockefeller and RAND Resilience Dividend Valuation Model as applied in Hoboken.",
+   "summary": "This page describes the RE.invest Initiative, launched by re:focus partners in January 2013 with a $3 million Rockefeller Foundation grant, which worked for two years (to March 2015) with eight US partner cities to develop design and finance strategies for resilient infrastructure. re:focus partners says that the team, with Bechtel, Akin Gump and Wall Street Without Walls, worked on strategies to aggregate high-priority projects across sectors including water, communications, energy and transportation and to leverage large-scale, long-term private investment, and that the cities' projects can be bundled into large-scale portfolios through new public-private partnerships. The page sets out six solution concepts that, by bringing together project ideas from multiple sectors, open up the potential to capture multiple revenue streams, and it reports that the Rockefeller Foundation developed the Resilience Dividend Valuation Model with the RAND Corporation, giving early conceptual design work with Hoboken as an example.",
    "insights": [
     "The initiative was funded by a $3 million Rockefeller Foundation grant awarded in January 2013 and concluded in March 2015.",
     "Eight partner cities were chosen by national competition: El Paso, Hoboken, Honolulu, Miami Beach, Milwaukee, New Orleans, Norfolk and San Francisco.",
     "re:park combines stormwater retention with underground parking so that water rates and parking fees form two linked revenue streams.",
     "re:pave repays private investors who provide upfront capital for street-level green infrastructure out of street parking revenues.",
     "re:inforce proposes collective seawall and natural infrastructure upgrades by private owners, repaid over time through property value increases and insurance savings.",
-    "The Rockefeller Foundation defines the resilience dividend as the difference in value between a resilience approach and business as usual."
+    "re:focus partners quotes the Rockefeller Foundation as defining a resilience dividend as the difference in value between a resilience approach and business as usual."
    ],
    "keywords": [
     "RE.invest",

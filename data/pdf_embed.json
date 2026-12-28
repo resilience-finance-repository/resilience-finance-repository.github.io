@@ -1,11 +1,11 @@
 {
   "_readme": "Which PDF source URLs may be framed, so site/viewer.html can offer to render them. Written by scripts/check_pdf_embedding.py, never by hand and never by the exporter. `embeddable: null` is UNCONFIRMED, a recorded outcome rather than a soft no, and the page treats it exactly as it treats a refusal: no button. A blocked frame renders blank, which is why this is measured rather than assumed.",
-  "generated_utc": "2026-12-23T20:33:39Z",
-  "payload_generated_utc": "2026-12-23T20:32:19Z",
+  "generated_utc": "2026-12-28T20:17:27Z",
+  "payload_generated_utc": "2026-12-28T20:16:41Z",
   "counts": {
-    "embeddable": 97,
-    "refused": 55,
-    "unconfirmed": 17
+    "embeddable": 95,
+    "refused": 56,
+    "unconfirmed": 21
   },
   "records": {
     "15": {
@@ -244,8 +244,8 @@
       "host_url": "https://coastal.la.gov/wp-content/uploads/2022/11/AGI-Report-Combined.pdf"
     },
     "513": {
-      "embeddable": true,
-      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "embeddable": null,
+      "reason": "HTTP 404, unconfirmed",
       "host_url": "https://southeastfloridaclimatecompact.org/wp-content/uploads/2022/12/SEFL_RCAP3_Final.pdf"
     },
     "514": {
@@ -259,8 +259,8 @@
       "host_url": "https://www.usda.gov/sites/default/files/documents/13_DepartmentalOffices_ClimateAdaptationPlan_2022.pdf"
     },
     "518": {
-      "embeddable": true,
-      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "embeddable": null,
+      "reason": "HTTP 522, unconfirmed",
       "host_url": "https://www.moore.org/docs/default-source/initiative/wildfire-resilience-initiative/wildfire-resilience-an-emerging-opportunity-for-philanthropy-(january-2025).pdf?sfvrsn=e639630c_0"
     },
     "522": {
@@ -744,8 +744,8 @@
       "host_url": "https://www.aon.com/getmedia/01e165ae-1788-4997-a51b-9225bce850dd/1H-2025-Global-Catastrophe-Recap.pdf"
     },
     "1001": {
-      "embeddable": true,
-      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "embeddable": null,
+      "reason": "HTTP 403, unconfirmed",
       "host_url": "https://unfccc.int/sites/default/files/resource/Doubling%20Adaptation%20Finance_Efforts%20to%20Respond%20to%20the%20Call%20of%20the%20Glasgow%20Climate%20Pact.pdf"
     },
     "1003": {
@@ -799,8 +799,8 @@
       "host_url": "https://nicholasinstitute.duke.edu/sites/default/files/project/green-banks-and-community-lenders-financing-nature-based-solutions/case-study-library/lookout-slough-NBS-case-study.pdf"
     },
     "1019": {
-      "embeddable": false,
-      "reason": "served text/html; charset=utf-8 rather than a PDF",
+      "embeddable": null,
+      "reason": "HTTP 500, unconfirmed",
       "host_url": "https://nicholasinstitute.duke.edu/sites/default/files/project/green-banks-and-community-lenders-financing-nature-based-solutions/case-study-library/dc-stormwater-retention-credit-trading-program_1.pdf"
     },
     "1020": {
@@ -852,6 +852,21 @@
       "embeddable": null,
       "reason": "HTTP 403, unconfirmed",
       "host_url": "https://publications.iadb.org/publications/english/document/A_Framework_and_Principles_for_Climate_Resilience_Metrics_in_Financing_Operations_en.pdf"
+    },
+    "1116": {
+      "embeddable": false,
+      "reason": "X-Frame-Options: SAMEORIGIN",
+      "host_url": "https://fhcf.sbafla.com/media/kfuhfqjv/2024-sba-catf-annual-report-final.pdf"
+    },
+    "1120": {
+      "embeddable": false,
+      "reason": "X-Frame-Options: SAMEORIGIN",
+      "host_url": "https://fhcf.sbafla.com/media/202jugwk/20190418_2018_fhcf_annualreport.pdf"
+    },
+    "1121": {
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "host_url": "https://www.ccrif.org/sites/default/files/publications/strategic-plans/CCRIFSPC-StrategicPlan-2022-2025_web.pdf"
     }
   }
 }
