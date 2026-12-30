@@ -1,11 +1,11 @@
 {
   "_readme": "Which PDF source URLs may be framed, so site/viewer.html can offer to render them. Written by scripts/check_pdf_embedding.py, never by hand and never by the exporter. `embeddable: null` is UNCONFIRMED, a recorded outcome rather than a soft no, and the page treats it exactly as it treats a refusal: no button. A blocked frame renders blank, which is why this is measured rather than assumed.",
-  "generated_utc": "2026-12-28T20:17:27Z",
-  "payload_generated_utc": "2026-12-28T20:16:41Z",
+  "generated_utc": "2026-12-30T20:44:04Z",
+  "payload_generated_utc": "2026-12-30T20:43:29Z",
   "counts": {
-    "embeddable": 95,
-    "refused": 56,
-    "unconfirmed": 21
+    "embeddable": 96,
+    "refused": 58,
+    "unconfirmed": 18
   },
   "records": {
     "15": {
@@ -244,9 +244,9 @@
       "host_url": "https://coastal.la.gov/wp-content/uploads/2022/11/AGI-Report-Combined.pdf"
     },
     "513": {
-      "embeddable": null,
-      "reason": "HTTP 404, unconfirmed",
-      "host_url": "https://southeastfloridaclimatecompact.org/wp-content/uploads/2022/12/SEFL_RCAP3_Final.pdf"
+      "embeddable": false,
+      "reason": "served text/html rather than a PDF",
+      "host_url": "https://web.archive.org/web/20240302141647/http://southeastfloridaclimatecompact.org/wp-content/uploads/2023/10/SEFL_RCAP3_Final.1.pdf"
     },
     "514": {
       "embeddable": true,
@@ -744,8 +744,8 @@
       "host_url": "https://www.aon.com/getmedia/01e165ae-1788-4997-a51b-9225bce850dd/1H-2025-Global-Catastrophe-Recap.pdf"
     },
     "1001": {
-      "embeddable": null,
-      "reason": "HTTP 403, unconfirmed",
+      "embeddable": true,
+      "reason": "no X-Frame-Options and no restricting frame-ancestors",
       "host_url": "https://unfccc.int/sites/default/files/resource/Doubling%20Adaptation%20Finance_Efforts%20to%20Respond%20to%20the%20Call%20of%20the%20Glasgow%20Climate%20Pact.pdf"
     },
     "1003": {
@@ -799,8 +799,8 @@
       "host_url": "https://nicholasinstitute.duke.edu/sites/default/files/project/green-banks-and-community-lenders-financing-nature-based-solutions/case-study-library/lookout-slough-NBS-case-study.pdf"
     },
     "1019": {
-      "embeddable": null,
-      "reason": "HTTP 500, unconfirmed",
+      "embeddable": false,
+      "reason": "served text/html; charset=utf-8 rather than a PDF",
       "host_url": "https://nicholasinstitute.duke.edu/sites/default/files/project/green-banks-and-community-lenders-financing-nature-based-solutions/case-study-library/dc-stormwater-retention-credit-trading-program_1.pdf"
     },
     "1020": {

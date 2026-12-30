@@ -1,6 +1,6 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-12-28T20:16:41Z",
+ "generated_utc": "2026-12-30T20:43:29Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
@@ -10,7 +10,7 @@
   "records": 976,
   "with_link": 976,
   "without_link": 0,
-  "with_attachment": 528,
+  "with_attachment": 529,
   "open_access": 898,
   "access_states": {
    "source": 898,
@@ -12741,7 +12741,7 @@
     "grid outages",
     "premium optimisation"
    ],
-   "has_attachment": false,
+   "has_attachment": true,
    "publisher": "arXiv"
   },
   {
@@ -13780,7 +13780,7 @@
     "infrastructure financing"
    ],
    "has_attachment": false,
-   "publisher": null
+   "publisher": "Stanford University"
   },
   {
    "nnn": 389,
@@ -15748,14 +15748,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "Florida TaxWatch evaluates Broward County's Countywide Resilience Plan 2025 on behalf of county taxpayers, asking whether it rests on sound data, sets measurable benchmarks, is financially feasible, assigns clear roles and has legal force. The plan pairs engineered and nature-based adaptations in two tiers (2050 and 2070) totalling $28.0 billion in 2024 dollars, of which about $9 billion is public and $19 billion falls on private property. TaxWatch finds the modeling strong and the plan economically feasible, but judges the funding sources non-dedicated and the private share unexplained. It concludes that the near-term implementation strategy approved on June 9, 2026, a $20 million annual grant program leveraged 5-to-1, largely answers its earlier financial feasibility concerns.",
+   "summary": "Florida TaxWatch evaluates Broward County's Countywide Resilience Plan 2025 on behalf of county taxpayers, asking whether it rests on sound data, sets measurable benchmarks, is financially feasible, assigns clear roles and has legal force. The plan pairs engineered and nature-based adaptations in two tiers (2050 and 2070) totalling $28.0 billion in 2024 dollars, of which about $9 billion is public and $19 billion falls on private property. TaxWatch finds the modeling strong and says the plan, as written, appears to be economically feasible, but judges the funding sources non-dedicated and the private share unclear. It concludes that the near-term implementation strategy approved on June 9, 2026, which plans a $20 million annual grant program to be leveraged 5-to-1 (its grant table prints a 25 percent county cost share), largely answers its earlier financial feasibility concerns.",
    "insights": [
     "Tier 1 (2050) capital cost is estimated at $20.1 billion and Tier 2 adds $7.9 billion, for $28.0 billion in 2024 dollars, with annual costs of $201 million and $280 million.",
     "Of the $28 billion, the public share is about $9 billion and private property improvements (seawalls, storage, swales) about $19 billion, and TaxWatch finds it unclear how owners will fund their share.",
-    "Recurring annual economic benefits are estimated at $1.1 billion (Tier 1) and $5.2 billion (Tier 2), with non-recurring benefits of $20 billion and $51 billion, modeled with the V-ARIO input-output model over 2025 to 2125.",
-    "The adaptations include 190+ miles of enhanced seawalls, 159 flood control structures, 33 new pump stations, 41 upgraded crossings and 1,247 acre-feet of storage, selected from 47 modeled scenarios.",
-    "On June 9, 2026 the Board approved a near-term strategy: a $20 million annual grant program, leveraged 5-to-1 to $100 million a year and $1.5 billion over 15 years, for 263 Tier 1 projects.",
-    "Candidate funding sources include FEMA grants, WIFIA, Resilient Florida grants, the Clean Water SRF, a county sales surtax, stormwater fees, revenue and general obligation bonds and a resilience bond, none of them dedicated."
+    "The Plan estimates recurring annual economic benefits of $1.1 billion (Tier 1) and $5.2 billion (Tier 2) and non-recurring benefits of $20 billion and $51 billion, modeled for works not yet built. The recurring sums include a tax gain that the text gives as two kinds of tax and Table 4 as property tax. Its separate feasibility test runs from 2025 to 2125.",
+    "The proposed adaptations include 190+ miles of enhanced seawalls, 159 flood control structures, 33 new pump stations, 41 upgraded crossings and 1,247 acre-feet of storage, determined through modeling of 47 scenarios of rainfall, sea level rise and tides.",
+    "On June 9, 2026 the Board approved a near-term strategy: a planned $20 million annual grant program, to be leveraged 5-to-1 to generate $100 million a year and $1.5 billion over 15 years, for 263 Tier 1 projects. Its grant table prints a 25 percent county cost share.",
+    "Candidate funding sources include FEMA grants, WIFIA, Resilient Florida grants, the Clean Water SRF, a county sales surtax (only if the state and Broward voters approve it), stormwater fees, revenue and general obligation bonds and a resilience bond; TaxWatch says none can be considered dedicated."
    ],
    "keywords": [
     "Broward County",
@@ -15970,7 +15970,7 @@
     "panel regression"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "MDPI"
   },
   {
    "nnn": 470,
@@ -19839,9 +19839,9 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This Global Innovation Lab for Climate Finance portfolio page describes BRACCE, a combined insurance and credit mechanism developed by Stone and Zurich for small and medium-sized enterprises in climate-vulnerable regions of Brazil. The page says insurance is built into each loan to protect both the business and the lender if a climate disaster occurs, and that by reducing the risk of losses the mechanism helps unlock more affordable lending; it reports no lending result. A USD 10M-20M insurance facility is intended to unlock up to USD 200M in lending, with part of the returns sustaining the insurance pool and financial education supporting borrowers.",
+   "summary": "This Global Innovation Lab for Climate Finance portfolio page, as it stood on September 29, 2026, describes BRACCE, a combined insurance and credit mechanism developed by Stone and Zurich for small and medium-sized enterprises in climate-vulnerable regions of Brazil. The page says insurance is built into each loan to protect both the business and the lender if a climate disaster occurs, and that by reducing the risk of losses the mechanism helps unlock more affordable lending; it reports no lending result. A USD 10M-20M insurance facility is intended to unlock up to USD 200M in lending, with part of the returns sustaining the insurance pool and financial education supporting borrowers. The Lab has since revised its page, which now describes a different fund structure and size.",
    "insights": [
-    "A USD 10M-20M insurance facility is designed to unlock up to USD 200M in lending to climate-resilient SMEs in Brazil.",
+    "As described in September 2026, a USD 10M-20M insurance facility is designed to unlock up to USD 200M in lending to climate-resilient SMEs in Brazil.",
     "Insurance embedded in each loan protects both the business and the lender if a climate disaster occurs.",
     "A portion of financial returns is recycled to sustain the insurance pool over time.",
     "According to Stone and Zurich, its developers, the instrument aims to strengthen climate resilience for up to 200,000 SMEs in high-risk areas and to help reduce post-disaster loan defaults and business closures; the page reports no result.",
@@ -19890,15 +19890,15 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "Louisiana's Regulation 136 mandates that insurers provide hurricane premium discounts to residential properties achieving IBHS Fortified designation, effective January 1, 2027. Discounts are geographically tiered, higher in central and south Louisiana's higher-risk coastal zone than in the north, and benchmarked using catastrophe models from Verisk and Moody's. The state's companion Louisiana Fortify Homes Program provides grants of up to $10,000 for roof fortification; over 11,000 Fortified roofs have been completed statewide, including 4,100+ through grants. The regulation links resilience investment directly to insurance premium reductions, creating a replicable policy-to-market mechanism for hurricane-exposed residential properties.",
+   "summary": "Insurance Journal reports that Louisiana's Regulation 136 requires insurers to give discounts on the hurricane portion of the premium to residential properties that obtain a Fortified designation under IBHS standards, to be implemented no later than January 1, 2027. The article says the discounts are higher in central and south Louisiana than in the north, with rates set by a benchmark table that the Louisiana Department of Insurance established using hurricane catastrophe models from Verisk and Moody's. The article also describes the Louisiana Fortify Homes Program, which offers residents grants of up to $10,000 to fortify their roofs, and cites state insurance department data counting over 11,000 Fortified roofs in Louisiana, including over 4,100 through the grants program. As the article describes it, the regulation ties a premium discount directly to a Fortified designation; the article reports no household savings or change in losses.",
    "insights": [
-    "Regulation 136 establishes mandatory hurricane premium discounts for IBHS Fortified homes in Louisiana, effective January 1, 2027, covering all new or renewed residential property insurance policies, translating a voluntary resilience standard into a binding financial incentive.",
-    "Existing insurer practice already shows discounts of 15%–30% for Fortified roofs, providing a market-derived range against which the new mandatory benchmark discounts can be measured; the regulation locks in and standardizes this range.",
-    "Discounts are geographically tiered using the Louisiana Coastal Zone boundary and CAT model outputs from Verisk and Moody's (RMS), demonstrating how risk analytics can directly underpin premium discount schedules and create regionally differentiated financial incentives.",
-    "The Louisiana Fortify Homes Program has delivered over 4,100 grant-assisted Fortified roofs (grants up to $10,000 each), implying at least $41M in potential grant deployment; total statewide Fortified roof count exceeds 11,000, indicating significant private uptake beyond the grant program.",
-    "Fortified roofs are engineered to withstand wind speeds up to 130 mph, providing a quantifiable physical performance standard that directly grounds the insurance discount in measurable hazard reduction.",
-    "The regulation creates a direct policy linkage between a third-party resilience standard (IBHS Fortified), state grant programs, catastrophe modeling, and mandatory insurer premium adjustments, a replicable model for other hurricane-exposed states.",
-    "Capital allocators (insurers, lenders, ratings agencies) gain a state-sanctioned, model-backed discount table, reducing basis risk in pricing Fortified vs. non-Fortified properties and potentially supporting differentiated mortgage or insurance underwriting criteria."
+    "The article reports that Regulation 136 requires insurers to discount the hurricane portion of the premium for homes with an IBHS Fortified designation, on new or renewed residential property insurance policies, with implementation no later than January 1, 2027.",
+    "The article states that many insurers already provide Fortified roof discounts, most of them ranging from 15% to 30%.",
+    "The article says the table's regions were developed using the existing Louisiana Coastal Zone and an analysis of how model-derived discounts vary across the rest of the state, and that the state insurance department used hurricane models from Verisk and Moody's to set the benchmarks.",
+    "The article cites state insurance department data counting over 11,000 Fortified roofs in Louisiana, including over 4,100 through the Louisiana Fortify Homes Program, whose grants are up to $10,000; it gives no total for grant spending.",
+    "The article says Fortified roofs are designed to withstand wind speeds of up to 130 mph; it names no source, Fortified level or wind-speed measure, and does not tie this figure to the discount rates.",
+    "The article describes a regulation that links insurer premium discounts to a third-party designation (IBHS Fortified), at rates benchmarked with catastrophe models.",
+    "The article prints the state's benchmark table of hurricane-only premium discounts by zone and Fortified level, from 16% (Fortified Roof, North) to 49% (Gold, South); it does not discuss lenders, ratings agencies or underwriting."
    ],
    "keywords": [
     "Fortified home standard",
@@ -22737,7 +22737,7 @@
     "embodied carbon"
    ],
    "has_attachment": false,
-   "publisher": null
+   "publisher": "Urban Land Institute"
   },
   {
    "nnn": 742,
@@ -23028,7 +23028,7 @@
     "firm performance"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Wiley"
   },
   {
    "nnn": 1083,
@@ -23082,7 +23082,7 @@
     "local government finance"
    ],
    "has_attachment": false,
-   "publisher": null
+   "publisher": "Wiley"
   },
   {
    "nnn": 1048,
@@ -23142,7 +23142,7 @@
     "premium credits"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Carlyle"
   },
   {
    "nnn": 1041,
@@ -23263,7 +23263,7 @@
     "rooftop solar"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Hines"
   },
   {
    "nnn": 1031,
@@ -28541,7 +28541,7 @@
     "United Nations"
    ],
    "permissions": "Open Access",
-   "url": "https://www.bloomberg.org/press/michael-r-bloomberg-launches-next-era-of-local-leadership-to-formalize-role-of-cities-states-and-regions-in-global-climate-action/",
+   "url": "https://web.archive.org/web/20251203205540/https://www.bloomberg.org/press/michael-r-bloomberg-launches-next-era-of-local-leadership-to-formalize-role-of-cities-states-and-regions-in-global-climate-action/",
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
@@ -30514,7 +30514,7 @@
     "finance tracker"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "One Earth"
   },
   {
    "nnn": 723,
@@ -31853,7 +31853,7 @@
     "budget stability"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Milliman"
   },
   {
    "nnn": 1059,
@@ -41841,13 +41841,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This short edition of The Weekly summarizes flood insurance gaps, the vulnerability of mobile and manufactured homes in Hurricanes Helene and Milton, microgrids deployed after Helene, and ReBuild NC's funding deficit and displaced applicants. It closes with evidence that climate risk and insurance costs are beginning to depress some home values.",
+   "summary": "This short edition of The Weekly summarizes flood insurance gaps, the vulnerability of mobile and manufactured homes in Hurricanes Helene and Milton, microgrids deployed after Helene, and ReBuild NC's deficit, with 1,600 applicants awaiting assistance and 1,600 people the issue calls still displaced. The issue also says, naming no study, that climate risk, consumer attitudes and insurance costs together are putting some homes on track to become devalued assets.",
    "insights": [
-    "Only 4% of Americans have flood insurance, and 95% of flood policies are written by the NFIP.",
-    "14% of homes in Western North Carolina and 11% in Tampa Bay are mobile or manufactured homes.",
-    "ReBuild NC has a deficit of over $150 million, with 2,700 applicants helped and 1,600 still awaiting assistance.",
+    "The Weekly says that only 4% of Americans have flood insurance, without saying whether it counts people or homes, and that the NFIP writes 95% of all flood insurance policies; it gives no source or year for either figure.",
+    "The Weekly says that 14% of homes in Western North Carolina and 11% of homes in Tampa Bay, Florida are mobile or manufactured; it gives no source or year.",
+    "The Weekly reports that ReBuild NC has a deficit of over $150 million, giving no date, and that it has helped 2,700 applicants and withdrawn 4,000, voluntarily or involuntarily, leaving 1,600 awaiting assistance.",
     "North Carolina appropriated $273M for Hurricane Helene, which cannot be used for earlier disasters.",
-    "Florida property values in 2020 were 5% below their pre-2008 high in one analysis."
+    "The Weekly reports that an analysis it does not name found that Florida property values in 2020 dropped by 5% relative to their pre-2008 recession high; it does not say whether the values are adjusted for inflation."
    ],
    "keywords": [
     "flood insurance",
@@ -42126,13 +42126,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This issue of The Weekly offers five early takeaways from Hurricane Helene in 2024. It reports that climate change worsened the storm's rainfall, that hurricanes now threaten inland places such as Asheville once seen as climate havens, and that adaptation is growing harder as hazards become less predictable. It notes utilities face rebuilding costs and pressure to harden grids, and cites Hunters Point in Cortez, Florida, as a disaster-resistant development that kept power and stayed insurable. It closes with webinars and a recovery fund for supporting affected communities.",
+   "summary": "This issue of The Weekly offers five early takeaways from Hurricane Helene in 2024. It reports that climate change worsened the storm's rainfall, that hurricanes now threaten inland places such as Asheville once seen as climate havens, and that adaptation is growing harder as hazards become less predictable. The newsletter reports, citing E&E News by Politico, that utilities face recovery costs, and adds in its own heading that they face pressure to build more resilient grid systems. Citing Fast Company, it presents Hunters Point in Cortez, Florida, as homes designed to withstand hurricanes, under a headline saying the neighborhood kept the lights on; it places the town about four hours south of the storm's eye and gives no wind, damage or outage there. It adds that insurers have been willing to cover the homes. It closes with webinars and a recovery fund for supporting affected communities.",
    "insights": [
-    "A rapid attribution study by the Berkeley lab found climate change caused over 50% more rainfall during Helene in Georgia and North Carolina.",
-    "As of October 1, 1.6 million customers, out of 6 million who lost power, were still without electricity.",
-    "Asheville published a 2016 article saying it was ready for the next flood, then became one of the hardest-hit communities in 2024.",
-    "Hunters Point in Cortez, Florida, is 31 hurricane-resistant homes with steel roofs, seam-mounted solar and batteries for 10 days of limited power; insurers have covered them while others exit Florida, with prices from $1.25M.",
-    "First Street estimates 57 banks with $627 billion in real estate loans could face material financial risk from climate change."
+    "The Epicenter's newsletter, citing the BBC, reports that a rapid attribution study by \"Berkeley Lawrence National Lab\" (name as printed) found that climate change caused over 50% more rainfall during Helene in Georgia and North Carolina; the page gives no method, baseline or period.",
+    "The newsletter, citing E&E News by Politico, reports that as of October 1st 1.6 million customers, out of 6 million who lost power during Helene, were still without power.",
+    "The newsletter, citing the New York Times, reports that Asheville published a 2016 article titled \"100 years after the Flood of 1916, the City of Asheville is ready for the next one\" and that in 2024 it is largely considered one of the communities hit hardest by the hurricane.",
+    "The newsletter, citing Fast Company, describes Hunters Point in Cortez, Florida, as 31 homes designed to withstand hurricanes, with solar panels connected at the seams of steel roofs and batteries equipped for 10 days of limited power, priced from $1.25M. It says insurers have been willing to cover them because of their high resiliency, while many insurance companies are leaving Florida.",
+    "The newsletter, citing First Street, reports that 57 banks with a collective $627 billion in real estate loans could be exposed to \"material financial risk,\" as defined by the SEC, due to climate change."
    ],
    "keywords": [
     "Hurricane Helene",
@@ -43272,12 +43272,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "NOAA's project summary describes a $69,000,000 Climate Resilience Regional Challenge award to the U.S. Virgin Islands Department of Planning and Natural Resources. The project buys four at-risk land parcels, one on each main island, for a new Territorial Park System, forms a Water Working Group for Climate Resilience and Nature-based Solutions, and creates a U.S. Virgin Islands Climate Corps to train young adults in restoration work. It frames the benefits as water security, flood and drought protection, habitat and workforce capacity. The Challenge was funded with about $575 million that Congress appropriated through the Inflation Reduction Act in 2022.",
+   "summary": "NOAA's project summary describes a $69,000,000 Climate Resilience Regional Challenge award to the U.S. Virgin Islands Department of Planning and Natural Resources. The project is buying four at-risk land parcels, located on each of the main islands (how many are on each is not stated), for a new Territorial Park System, is developing a Water Working Group for Climate Resilience and Nature-based Solutions, and plans a U.S. Virgin Islands Climate Corps to train young adults in restoration work. It frames the benefits as water security, flood and drought protection, habitat and workforce capacity. The Challenge was funded with about $575 million that Congress appropriated through the Inflation Reduction Act in 2022.",
    "insights": [
     "The award is $69,000,000, led by the U.S. Virgin Islands Department of Planning and Natural Resources with the Trust for Virgin Islands Lands and the Trust for Public Lands facilitating purchases.",
     "Four naturally and culturally significant parcels will enter a new Territorial Park System for perpetual conservation.",
-    "The Climate Corps will train 12 to 20 young people (ages 18 to 30) on each island, spending about 50,000 to 75,000 labor hours on adaptation projects.",
-    "The program runs on St. Croix in 2025 and 2027, and on St. Thomas and St. John in 2026 and 2028.",
+    "The Climate Corps is planned to train 12 to 20 young people (ages 18 to 30) on each island, spending approximately 50,000 to 75,000 labor hours on adaptation projects; the page does not say whether the hours are for the whole program or for each island.",
+    "The Climate Corps is planned to operate on St. Croix in 2025 and 2027, and on St. Thomas and St. John in 2026 and 2028.",
     "In 2022 Congress appropriated approximately $575 million through the Inflation Reduction Act for the competitive Climate Resilience Regional Challenge."
    ],
    "keywords": [
@@ -48025,13 +48025,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "Molina and Rudik build a county-level dataset of hurricane wind and precipitation forecasts and outcomes for all major US hurricanes from 2005 to 2020, covering 90 percent of hurricane property damage and deaths on the mainland, and estimate what forecasts are worth. Federal emergency protective funding follows forecast wind speeds before landfall, and under-forecasting wind speed raises damages and post-landfall recovery spending. Their main contribution is a method that values a forecast improvement without observing protective actions, by regressing damages plus recovery spending on the squared forecast error. Forecast improvements from 2007 to 2020 cut total hurricane costs by 19 percent, about $5 billion per hurricane, more than the annual federal weather forecasting budget.",
+   "summary": "Molina and Rudik build a county-level dataset of hurricane wind and precipitation forecasts and outcomes for all major US hurricanes from 2005 to 2020, covering 90 percent of hurricane property damage and deaths on the mainland, and estimate what forecasts are worth. Federal emergency protective funding follows forecast wind speeds before landfall, and under-forecasting wind speed raises damages and post-landfall recovery spending. Their main contribution is a method that values a forecast improvement without observing protective actions, by regressing damages plus recovery spending on the squared forecast error. They estimate that the faster forecast improvement since 2007, compared with a path in which forecasts kept improving at the earlier pace of 0.4 percent a year, cut total hurricane costs by 19 percent, about $5 billion per hurricane, more than the annual federal weather forecasting budget.",
    "insights": [
     "Counties forecast to receive hurricane-force winds receive more federal protective funding before landfall than counties forecast sub-hurricane winds, equivalent to 0.5 percent more of GDP or $200 more per person.",
     "Under-forecasting wind speed by 10 m/s, up to two Saffir-Simpson categories, raises county damages by $500 million and post-landfall federal recovery spending by $30 million, about 40 percent of county GDP in damages.",
     "A one standard deviation forecast improvement lowers protective, damage and recovery costs by $30 million per county per hurricane, about 3 percent of local GDP, and the value comes entirely from counties that experience hurricane-force winds.",
-    "The average annual forecast improvement reduced total per-hurricane costs by $700,000 per county, including unobserved protective spending.",
-    "Improvements in forecasting from 2007 to 2020 reduced total hurricane costs by 19 percent, averaging $5 billion per hurricane, which exceeds the budget for all US federal weather forecasting in 2015."
+    "The authors estimate that the average annual forecast improvement reduced total per-hurricane costs, including unobserved protective spending, by $700,000 for the average county hit with hurricane-force winds; the paper prints no working that links this figure to its preferred estimate.",
+    "The authors estimate that forecasts improving faster since 2007 than the earlier 0.4 percent a year reduced total hurricane costs by 19 percent, averaging $5 billion per hurricane, which exceeds the budget for all US federal weather forecasting in 2015."
    ],
    "keywords": [
     "hurricane forecasts",
@@ -48771,14 +48771,14 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The authors propose debt-for-adaptation swaps, in which bilateral and multilateral creditors forgive sovereign debt on condition that the savings fund climate adaptation and resilience. They argue adaptation is neglected because it generates little revenue, with about $50 billion tracked for adaptation in 2019-2020 against $571 billion for mitigation. Using ND-GAIN vulnerability, IMF and World Bank debt sustainability data and GCF allocations, they identify 11 priority countries holding $32 billion in bilateral and multilateral external debt. They set out five steps for the United States to lead, including convening Paris Club creditors.",
+   "summary": "The authors propose debt-for-adaptation swaps, in which bilateral and multilateral creditors forgive sovereign debt on condition that the savings fund climate adaptation and resilience. They argue adaptation is neglected because it generates little revenue, with roughly $50 billion tracked for adaptation in 2019-2020 (the article also gives $46 billion for the same years) against $571 billion for mitigation. Using ND-GAIN vulnerability, IMF data and World Bank debt sustainability ratings, they identify 11 priority countries, and find that those with the highest climate vulnerability receive little Green Climate Fund money. They put at $32 billion, as an upper end, the external debt that bilateral and multilateral creditors could forgive; their table gives no figure for three of the 11 (Chad, Sudan and Zimbabwe). They set out five steps for the United States to lead, including convening Paris Club creditors.",
    "insights": [
-    "About 90% of climate finance went to mitigation; roughly $50 billion in adaptation finance was tracked in 2019-2020 versus $571 billion for mitigation.",
-    "Grants account for only 6% of climate finance, and 61% of climate finance is delivered through debt instruments.",
-    "Climate vulnerability raised the average cost of borrowing by 1.17%, about $40 billion in additional interest over 10 years.",
-    "Priority countries are Chad, Sudan and Zimbabwe, then Guinea-Bissau, Liberia, Tonga, Mauritania, Sierra Leone, Burundi, Ethiopia and Afghanistan, holding $32 billion of external non-private debt.",
-    "Precedents cited: the 1987 Bolivia swap, the 2018 Seychelles ocean swap ($21 million) and Belize's 2021 repurchase of $553 million of debt.",
-    "Caribbean small island states spend 30-70% of public revenue on debt repayment."
+    "The authors say 90% of all climate finance \"last year\" went exclusively to mitigation, with no year or source printed; they give adaptation finance tracked in 2019-2020 as roughly $50 billion in one place and $46 billion in another, against $571 billion for mitigation.",
+    "Grants account for only 6% of climate finance, and the authors say, with no source or year, that a majority of existing climate finance (61%) is executed through debt-based instruments.",
+    "One study, which the article does not name, found that climate vulnerability raised the average cost of borrowing by 1.17%, translating to $40 billion in additional interest payments over the last 10 years.",
+    "The authors' priority countries for a swap are Chad, Sudan and Zimbabwe, then Guinea-Bissau, Liberia, Tonga, Mauritania, Sierra Leone, Burundi, Ethiopia and Afghanistan; the last eight hold $32 billion of external non-private debt, and the table gives no figure for the first three.",
+    "Past swaps cited, all for conservation and not adaptation: Bolivia in 1987, Seychelles (which the article dates to 2018, with $21 million of debt wiped out, to protect the oceans) and Belize in 2021 ($553 million of debt repurchased); the article names no source for the amounts.",
+    "Small island developing states like those in the Caribbean spend 30-70% of their public revenue on debt repayment, the authors say, with no source or year."
    ],
    "keywords": [
     "debt-for-adaptation swaps",
@@ -49078,7 +49078,7 @@
     "Hurricane Dorian"
    ],
    "has_attachment": false,
-   "publisher": null
+   "publisher": "Oxford University Press"
   },
   {
    "nnn": 478,
@@ -50288,7 +50288,7 @@
     "The Nature Conservancy"
    ],
    "permissions": "Open Access",
-   "url": "https://southeastfloridaclimatecompact.org/wp-content/uploads/2022/12/SEFL_RCAP3_Final.pdf",
+   "url": "https://web.archive.org/web/20240302141647/http://southeastfloridaclimatecompact.org/wp-content/uploads/2023/10/SEFL_RCAP3_Final.1.pdf",
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
@@ -54708,7 +54708,7 @@
     "Atlantic and Gulf Coasts"
    ],
    "has_attachment": true,
-   "publisher": null
+   "publisher": "Proceedings of the National Academy of Sciences"
   },
   {
    "nnn": 451,
@@ -56619,13 +56619,13 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The brochure explains Forecast-based Financing (FbF), the Red Cross Red Crescent approach that releases humanitarian funding for pre-agreed early actions when a weather or climate forecast crosses a defined trigger threshold. Each national society sets out its triggers, actions and responsibilities in an Early Action Protocol, and a dedicated fund, Forecast-based Action, allocates money automatically once a trigger activates. A Bangladesh case study shows cash transfers delivered before the July 2017 Bogra flood. It reports that 16 national societies are piloting FbF and invites donors to contribute to the fund.",
+   "summary": "The brochure explains Forecast-based Financing (FbF), the Red Cross Red Crescent approach that releases humanitarian funding for pre-agreed early actions when a weather or climate forecast crosses a defined trigger threshold. An Early Action Protocol sets out the trigger, the early actions and the most important tasks and responsibilities, and a dedicated fund, Forecast-based Action, automatically allocates money when a trigger is activated, to Red Cross and Red Crescent societies that have developed a protocol. A Bangladesh case study shows cash transfers delivered before the July 2017 Bogra flood. It reports that 16 national societies are piloting FbF and invites donors to contribute to the fund.",
    "insights": [
-    "FbF releases funding automatically when a forecast reaches a pre-defined threshold, solving the problem that humanitarian money is generally available only after a disaster.",
+    "FbF releases funding automatically when a forecast reaches a pre-defined threshold; the brochure says it is trying to solve the problem that humanitarian funding is, generally, only available once a disaster has happened.",
     "The German Red Cross began the first FbF pilots in 2013; the Movement has worked on the approach since 2007 and 16 national societies are now involved.",
     "In Bogra, Bangladesh, the Early Action Protocol activated seven days before the July 2017 flood and 20 staff and 100 volunteers distributed cash to 1,039 families in four communities.",
-    "One recipient received approximately EUR 50, used it to evacuate and feed her cows, and avoided a high-interest loan; FbF households took new loans less often than comparison households.",
-    "The Forecast-based Action fund sits alongside the IFRC Disaster Relief Emergency Fund, established in 1985, which can release funds within 24 hours."
+    "One recipient, after an early warning and approximately EUR 50 in cash, evacuated and fed her cows and avoided a high-interest loan. Separately, the brochure's chart shows new loans among 42% of FbF households against 60% of comparing households, with no sample, date, method or source.",
+    "Apart from the Forecast-based Action fund, the brochure describes the IFRC Disaster Relief Emergency Fund, established in 1985, whose funds can be released and distributed within 24 hours; it does not say how the two funds are related."
    ],
    "keywords": [
     "forecast-based financing",
@@ -58318,12 +58318,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "This page describes the RE.invest Initiative, launched by re:focus partners in January 2013 with a $3 million Rockefeller Foundation grant, which worked for two years (to March 2015) with eight US partner cities to develop design and finance strategies for resilient infrastructure. re:focus partners says that the team, with Bechtel, Akin Gump and Wall Street Without Walls, worked on strategies to aggregate high-priority projects across sectors including water, communications, energy and transportation and to leverage large-scale, long-term private investment, and that the cities' projects can be bundled into large-scale portfolios through new public-private partnerships. The page sets out six solution concepts that, by bringing together project ideas from multiple sectors, open up the potential to capture multiple revenue streams, and it reports that the Rockefeller Foundation developed the Resilience Dividend Valuation Model with the RAND Corporation, giving early conceptual design work with Hoboken as an example.",
+   "summary": "This page describes the RE.invest Initiative, launched by re:focus partners in January 2013 with a $3 million Rockefeller Foundation grant, which worked for two years (to March 2015) with eight US partner cities to develop design and finance strategies for resilient infrastructure. re:focus partners says that the team, with Bechtel, Akin Gump and Wall Street Without Walls, worked on strategies to aggregate high-priority projects across sectors including water, communications, energy and transportation and to leverage large-scale, long-term private investment, and that the cities' projects can be bundled into large-scale portfolios through new public-private partnerships. The page sets out six solution concepts that, it says, open up the potential to capture multiple revenue streams by bringing together project ideas from multiple sectors, and it reports that the Rockefeller Foundation developed the Resilience Dividend Valuation Model with the RAND Corporation, giving early conceptual design work with Hoboken as an example.",
    "insights": [
     "The initiative was funded by a $3 million Rockefeller Foundation grant awarded in January 2013 and concluded in March 2015.",
     "Eight partner cities were chosen by national competition: El Paso, Hoboken, Honolulu, Miami Beach, Milwaukee, New Orleans, Norfolk and San Francisco.",
-    "re:park combines stormwater retention with underground parking so that water rates and parking fees form two linked revenue streams.",
-    "re:pave repays private investors who provide upfront capital for street-level green infrastructure out of street parking revenues.",
+    "re:focus partners describes re:park as a vision that would combine stormwater retention with underground parking and connect two separate revenue streams, water rates and parking fees.",
+    "re:focus partners offers as an example of its re:pave design concept surface parking areas built to retain stormwater overflow, with street parking revenues as a source for repaying private investors who provide upfront capital.",
     "re:inforce proposes collective seawall and natural infrastructure upgrades by private owners, repaid over time through property value increases and insurance savings.",
     "re:focus partners quotes the Rockefeller Foundation as defining a resilience dividend as the difference in value between a resilience approach and business as usual."
    ],
