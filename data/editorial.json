@@ -8,69 +8,114 @@
     "line": "Research, case studies, deal profiles and news coverage on how risk reduction and resilience gets funded."
   },
   "highlights": {
-    "note": "The figures on the Overview (S157). Hand picked, five shown at a time, the first of each five drawn large, and a different five each week. `nnn` is the record, `figure` is what is printed large, `match` is the number that must still appear in that record's published title, summary or insights: the page drops an item whose number has gone, so a corrected record cannot leave an old figure on the front page. Before adding one, read the figure in the source document. scripts/check_highlights.py refuses one whose number is held in the evidence review queue.",
+    "note": "The figures on the Overview (S157). Hand picked, five shown at a time, `kind` is New idea, Progress or Opportunity and every five should hold all three, the first of each five drawn large, and a different five each week. `nnn` is the record, `figure` is what is printed large, `match` is the number that must still appear in that record's published title, summary or insights: the page drops an item whose number has gone, so a corrected record cannot leave an old figure on the front page. Before adding one, read the figure in the source document. scripts/check_highlights.py refuses one whose number is held in the evidence review queue.",
     "heading": "The numbers inside",
-    "lede": "Figures from the documents themselves, each checked against its source. Choose one to open its record.",
+    "lede": "New ideas, progress and opportunities, in figures from the documents. Choose one to open its record.",
     "items": [
       {
-        "nnn": 272,
-        "figure": "$200 million",
-        "match": "200",
-        "text": "The hurricane cover Jamaica sought from its third catastrophe bond, seven months after Hurricane Melissa triggered a full $150 million payout on the second."
-      },
-      {
-        "nnn": 605,
-        "figure": "$575 million",
-        "match": "575",
-        "text": "Roughly what Mexico's parametric catastrophe insurance covers for 2026 into 2027, double the year before."
-      },
-      {
-        "nnn": 978,
-        "figure": "$175 million",
-        "match": "175",
-        "text": "Sporting goods sales tax that Colorado voters redirected, every year, to wildfire mitigation, forests and watersheds."
-      },
-      {
-        "nnn": 1034,
-        "figure": "$5,251",
-        "match": "5,251",
-        "text": "State Farm's median calculated premium in Texas in 2025 for $300,000 of dwelling coverage, up from $3,173 in 2015."
-      },
-      {
-        "nnn": 826,
-        "figure": "$424 billion",
-        "match": "424",
-        "text": "Swiss Re's estimate of the world's natural catastrophe protection gap in 2025, up from $395 billion a year earlier."
-      },
-      {
-        "nnn": 491,
-        "figure": "$186 million",
-        "match": "186",
-        "text": "Commitments to Lightsmith Climate Resilience Partners, which its manager describes as the first private equity fund focused on climate resilience and adaptation."
-      },
-      {
-        "nnn": 298,
-        "figure": "$2 billion",
-        "match": "2 billion",
-        "text": "About what Corpus Christi, Texas owed when Moody's downgraded it over how fast its water supply was running down."
-      },
-      {
-        "nnn": 1018,
-        "figure": "$97 million",
-        "match": "97",
-        "text": "Paid by California's State Water Project and its contractors for habitat at Lookout Slough, to meet endangered species requirements."
+        "nnn": 1029,
+        "kind": "Progress",
+        "figure": "60% off",
+        "match": "60%",
+        "text": "The most Australian insurers have cut the bushfire part of a premium, using a rating that rewards safer homes. More than 66,000 households have made a plan."
       },
       {
         "nnn": 64,
+        "kind": "New idea",
         "figure": "$14 million",
         "match": "14",
         "text": "Atlanta's 2019 bond for green infrastructure around Proctor Creek, the first Environmental Impact Bond sold to the public."
       },
       {
-        "nnn": 1035,
-        "figure": "$17.71 million",
-        "match": "17.71",
-        "text": "Relief grants that reached 2,181 small businesses and nonprofits after the Los Angeles wildfires, funding every eligible applicant."
+        "nnn": 991,
+        "kind": "Progress",
+        "figure": "$500 million",
+        "match": "500",
+        "text": "What Arkansas voters let the state borrow in November 2026 for water, drainage, flood control and wetlands."
+      },
+      {
+        "nnn": 338,
+        "kind": "New idea",
+        "figure": "14,402 farmers",
+        "match": "14,402",
+        "text": "Smallholders in Colombia insured since August 2026 by policies that pay automatically when satellite data show drought or too much rain."
+      },
+      {
+        "nnn": 160,
+        "kind": "Opportunity",
+        "figure": "$100 million",
+        "match": "100",
+        "text": "What Hawaii expects each year from the first US tourist tax set aside for climate adaptation."
+      },
+      {
+        "nnn": 658,
+        "kind": "New idea",
+        "figure": "7x demand",
+        "match": "7x",
+        "text": "Investors bid for seven times what Tokyo was offering in its 2025 resilience bond, the first in the world certified to a resilience standard."
+      },
+      {
+        "nnn": 1009,
+        "kind": "New idea",
+        "figure": "$850,000",
+        "match": "850,000",
+        "text": "The first insurance payout to help a natural asset recover: a coral reef in Mexico, after Hurricane Delta in 2020."
+      },
+      {
+        "nnn": 256,
+        "kind": "Progress",
+        "figure": "54%",
+        "match": "54",
+        "text": "Companies' share of adaptation-related bonds in 2024, ahead of development banks and other public bodies for the first time."
+      },
+      {
+        "nnn": 314,
+        "kind": "New idea",
+        "figure": "39% less",
+        "match": "39",
+        "text": "What good forest management took off the wildfire insurance premium of a homeowners' association in California's Sierra Nevada."
+      },
+      {
+        "nnn": 883,
+        "kind": "Opportunity",
+        "figure": "$33 for every $1",
+        "match": "33",
+        "text": "The most a community can save by investing in disaster resilience, in research by the US Chamber of Commerce and Allstate."
+      },
+      {
+        "nnn": 1021,
+        "kind": "New idea",
+        "figure": "$600 million",
+        "match": "600",
+        "text": "North Carolina's 2025 catastrophe bond, the first that can return money for stronger roofs after a quiet storm year."
+      },
+      {
+        "nnn": 604,
+        "kind": "Progress",
+        "figure": "15,000 acres",
+        "match": "15,000",
+        "text": "California forest restored with private money through the first Forest Resilience Bond, which has repaid its investors in full."
+      },
+      {
+        "nnn": 324,
+        "kind": "Progress",
+        "figure": "$10 billion",
+        "match": "10B",
+        "text": "Bonds California authorized in 2024 for drinking water, wildfire prevention, coasts and flood protection."
+      },
+      {
+        "nnn": 350,
+        "kind": "New idea",
+        "figure": "$12 million",
+        "match": "12 million",
+        "text": "Interest Grenada did not have to pay in late 2024, because its bond lets payments stop after a hurricane."
+      },
+      {
+        "nnn": 777,
+        "kind": "Opportunity",
+        "figure": "$85 million",
+        "match": "85",
+        "text": "A venture fund announced in 2026 for technologies that protect buildings and infrastructure from climate disasters."
       }
     ]
   },

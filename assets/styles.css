@@ -196,15 +196,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .band-stats dt { font-size: 13px; color: color-mix(in srgb, var(--on-deep) 78%, var(--deep)); margin-top: 3px; }
 
 /* ── the Overview's rhythm ────────────────────────────────────────────────
-   Three sections under the band, told apart by space and by a change of background
-   rather than by boxes and rules. One idea each: what is new and what is here, what the
-   documents say, where to go. Before adding a fourth, see what it can replace. */
+   The sections under the band are told apart by space and by a change of background,
+   white then beige by turns, rather than by boxes and rules. One idea each: what is new,
+   what is here, what the documents say, and where. Before adding one, see what
+   it can replace. */
 
 #view-start h2 { font: 400 31px/1.2 Georgia, serif; }
 #view-start .band h2 { font-size: 44px; }
 #view-start .page { padding-top: 76px; padding-bottom: 88px; }
-.wash { background: var(--surface); }
-.split { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 84px; }
+.wash { background: var(--surface); --ground: var(--surface); }
+.head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 20px; }
 .text-link {
   border: 0; background: none; padding: 6px 0; min-height: 32px;
   color: var(--green); font-size: 14.5px;
@@ -216,13 +217,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 /* A bubble is dots, one a record. Zero-length strokes with round caps draw as circles,
    so 2,500 of them cost a few dozen paths. */
-.glance { display: block; width: 100%; max-width: 560px; height: auto; margin: 18px auto 0; overflow: visible; }
+/* The picture on the left, its key and what it says on the right; one column on a phone. */
+#glance { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 84px; }
+.glance { display: block; width: 100%; max-width: 620px; height: auto; margin: 6px 0 0; overflow: visible; grid-row: 1 / 3; }
 .glance text {
   font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--ink); pointer-events: none;
-  paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round;
+  paint-order: stroke; stroke: var(--ground, var(--paper)); stroke-width: 4px; stroke-linejoin: round;
 }
-.gl-link { fill: none; stroke: color-mix(in srgb, var(--green) 26%, var(--paper)); stroke-linecap: round; }
-.gl-back { fill: var(--paper); }
+.gl-pause { grid-row: 3; justify-self: start; font-size: 13px; color: var(--muted); margin-top: 10px; }
+.gl-link { fill: none; stroke: color-mix(in srgb, var(--green) 26%, var(--ground, var(--paper))); stroke-linecap: round; }
+.gl-back { fill: var(--ground, var(--paper)); }
 .gl-dots { fill: none; stroke: var(--hue); stroke-linecap: round; }
 .gl-ring { fill: none; stroke: none; stroke-width: 3.5; pointer-events: none; }
 .gl-theme { cursor: pointer; outline: none; }
@@ -234,14 +238,15 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .glance.dim .gl-link.on { opacity: 1; stroke: var(--green); }
 .glance.dim .gl-theme:not(.on) { opacity: 0.3; }
 /* Room kept for a chosen theme's line and link, so choosing one moves nothing below. */
-.gl-say { font-size: 14px; color: var(--muted); margin-top: 14px; min-height: 80px; }
+.gl-say { font-size: 15px; color: var(--muted); margin-top: 26px; min-height: 80px; }
 @media (max-width: 520px) { .gl-say { min-height: 122px; } }
 
 .readout { font-size: 12.5px; color: var(--muted); margin-top: 8px; min-height: 1.5em; }
 .readout.live { color: var(--ink); font-weight: 600; }
 
 .hue-rest { --hue: var(--rest); }
-.mix-key { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 12px; }
+.mix-key { display: flex; flex-direction: column; align-items: flex-start; align-self: end; gap: 6px; }
+.mix-key .mix-item { font-size: 15px; }
 .mix-item, .region {
   display: inline-flex; align-items: center; gap: 7px; min-height: 28px; padding: 3px 0;
   border: 0; background: none; font-size: 13px; color: var(--ink);
@@ -251,9 +256,9 @@ button.mix-item:hover, .region:hover, .region.on { background: none; color: var(
 button.mix-item:hover span, .region:hover span, .region.on span { text-decoration: underline; text-underline-offset: 3px; }
 .mix-item i { width: 10px; height: 10px; border-radius: 50%; background: var(--hue); }
 
-/* ── recently published ───────────────────────────────────────────────── */
+/* ── latest additions ────────────────────────────────────────────────── */
 
-.feed { display: flex; flex-direction: column; gap: 26px; margin: 28px 0 22px; }
+.feed { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 30px 72px; margin-top: 30px; }
 .feed-item {
   display: flex; gap: 20px; align-items: flex-start; width: 100%; text-align: left;
   border: 0; border-radius: 0; padding: 0; background: none; min-height: 0;
@@ -265,6 +270,18 @@ button.mix-item:hover span, .region:hover span, .region.on span { text-decoratio
 .feed-title { -webkit-line-clamp: 2; font-size: 16px; font-weight: 600; line-height: 1.35; }
 .feed-meta { -webkit-line-clamp: 2; font-size: 13px; line-height: 1.5; color: var(--muted); margin-top: 6px; }
 
+.feed-sum { display: block; font-size: 15px; line-height: 1.6; margin-top: 16px; }
+.feed-item.lead { grid-row: span 3; gap: 32px; }
+.lead .thumb-sm { width: 220px; height: 285px; }
+.lead .thumb-sm:not(.thumb-img) { padding: 22px 20px; }
+/* Large, a page is shown whole: a landscape cover makes a shorter frame. */
+.lead .thumb-sm.thumb-img { height: auto; }
+.lead .thumb-img img { height: auto; }
+.lead .thumb-sm .t-type { font-size: 13px; }
+.lead .thumb-sm .t-year { font-size: 44px; }
+.feed-item.lead .feed-title { font: 400 27px/1.25 Georgia, serif; -webkit-line-clamp: 5; }
+.feed-item.lead .feed-meta { font-size: 14px; margin-top: 12px; }
+
 /* ── the numbers inside ───────────────────────────────────────────────── */
 
 .figures { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 44px 48px; margin-top: 36px; }
@@ -274,19 +291,20 @@ button.mix-item:hover span, .region:hover span, .region.on span { text-decoratio
 }
 .figure:hover { background: none; }
 .figure:hover .fig-n { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-.fig-n { font: 400 34px/1.1 Georgia, serif; color: var(--green); }
+.fig-k { font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: -6px; }
+.fig-n { font: 400 40px/1.1 Georgia, serif; color: var(--green); }
 .fig-t { font-size: 15.5px; line-height: 1.55; color: var(--ink); }
 .fig-s { font-size: 13px; color: var(--muted); }
 .figure.lead { grid-row: span 2; background: var(--deep); color: var(--on-deep); padding: 40px 36px; gap: 22px; }
 .figure.lead:hover { background: color-mix(in srgb, var(--deep) 92%, #000); }
-.figure.lead .fig-n { font-size: clamp(44px, 5.2vw, 60px); line-height: 1; color: inherit; }
+.figure.lead .fig-k { color: #e3b04b; font-size: 14px; margin-bottom: -8px; }
+.figure.lead .fig-n { font-size: clamp(50px, 6vw, 72px); line-height: 1; color: inherit; }
 .figure.lead .fig-t { font: 400 21px/1.5 Georgia, serif; color: inherit; }
 .figure.lead .fig-s { color: color-mix(in srgb, var(--on-deep) 78%, var(--deep)); margin-top: auto; }
 
 /* ── the maps ─────────────────────────────────────────────────────────── */
 
-.maps { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; margin-top: 40px; }
-.maps h3 { font: 400 21px/1.3 Georgia, serif; }
+.maps { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr); gap: 72px; align-items: start; }
 .world { width: 100%; height: auto; display: block; padding: 26px 0 8px; }
 .world .land { fill: var(--land); }
 .world .go { cursor: pointer; }
@@ -298,7 +316,7 @@ button.mix-item:hover span, .region:hover span, .region.on span { text-decoratio
 .world text { font: 600 19px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; pointer-events: none; fill: var(--ink); }
 .world text.over { fill: var(--m-ink-far); stroke-width: 7px; stroke-linejoin: round; paint-order: stroke; }
 .world text.m4 { stroke: var(--m4); } .world text.m5 { stroke: var(--m5); }
-.tiles { display: grid; grid-template-columns: repeat(11, 1fr); gap: 4px; margin-top: 24px; }
+.tiles { display: grid; grid-template-columns: repeat(11, 1fr); gap: 5px; }
 .tile {
   aspect-ratio: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
   min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: 4px; line-height: 1.15;
@@ -312,27 +330,6 @@ button.mix-item:hover span, .region:hover span, .region.on span { text-decoratio
 .tile.m4 { background: var(--m4); } .tile.m5 { background: var(--m5); }
 button.tile:hover { background: var(--gold); color: var(--surface); }
 .regions { display: flex; flex-wrap: wrap; gap: 2px 24px; margin-top: 10px; }
-/* ── the theme mosaic ─────────────────────────────────────────────────── */
-
-.mosaic { position: relative; height: 480px; margin: 34px -3px 0; }
-.theme-tile {
-  position: absolute; display: flex; min-height: 0; padding: 3px;
-  border: 0; border-radius: 0; background: none; text-align: left;
-}
-.theme-tile:hover { background: none; }
-.theme-in {
-  flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; overflow: hidden;
-  padding: 16px; border-radius: var(--radius-control); color: var(--ink);
-  background: color-mix(in srgb, var(--green) var(--share), var(--surface));
-}
-.theme-in b { font: 400 27px/1 Georgia, serif; }
-.theme-in span { font-size: 14px; line-height: 1.35; }
-.theme-tile.lead .theme-in { background: var(--deep); color: var(--on-deep); padding: 24px; gap: 12px; }
-.theme-tile.lead b { font-size: 46px; }
-.theme-tile.lead .theme-in span { font: 400 20px/1.35 Georgia, serif; }
-.theme-tile:hover .theme-in { box-shadow: inset 0 0 0 2px var(--green); }
-.theme-tile:focus-visible { outline-offset: -3px; }
-
 /* ── sections, flat rather than boxed ─────────────────────────────────── */
 
 .section { margin-bottom: 44px; }
@@ -459,11 +456,6 @@ button.tile:hover { background: var(--gold); color: var(--surface); }
 .pill-geo    { background: color-mix(in srgb, var(--gold) 9%, var(--surface)); }
 .pill-year   { background: var(--tint); }
 .pill-access { background: color-mix(in srgb, var(--red) 6%, var(--surface)); }
-.open-db {
-  margin-top: 48px; background: var(--green); color: #fff; border-color: var(--green);
-  font-size: 15px; padding: 13px 24px;
-}
-.open-db:hover { background: color-mix(in srgb, var(--green) 85%, #000); color: #fff; }
 
 /* ── geography, the one facet with a hierarchy ────────────────────────────
    The US pill and its expander read as one control, so it is clear the toggle
@@ -736,11 +728,20 @@ mark { background: color-mix(in srgb, var(--gold) 30%, transparent); color: inhe
   #view-start .band h2 { font-size: 32px; }
   #view-start .page { padding-top: 48px; padding-bottom: 56px; }
   .beta-note { margin: -18px 0 40px; }
-  .split, .maps { gap: 56px; }
-  .mosaic { height: 560px; }
+  .maps { gap: 56px; }
   .band-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .band-stats dd { font-size: 24px; }
-  .split, .maps, .foot-blocks { grid-template-columns: 1fr; }
+  .maps, .foot-blocks, .feed, #glance { grid-template-columns: minmax(0, 1fr); }
+  .glance, .gl-pause { grid-row: auto; }
+  .glance { margin: 18px auto 0; }
+  .mix-key { flex-flow: row wrap; gap: 4px 24px; margin-top: 16px; }
+  .feed { gap: 26px; }
+  .feed-item.lead { grid-row: auto; gap: 18px; }
+  .lead .thumb-sm { width: 96px; height: 124px; }
+  .lead .thumb-sm:not(.thumb-img) { padding: 12px 10px; }
+  .lead .thumb-sm .t-type { font-size: 9px; } .lead .thumb-sm .t-year { font-size: 22px; }
+  .feed-item.lead .feed-title { font-size: 21px; }
+  .feed-sum { display: none; }
   .figures { grid-template-columns: 1fr 1fr; gap: 36px 32px; margin-top: 26px; }
   .figure.lead { grid-row: auto; grid-column: 1 / -1; padding: 30px 24px; }
   .tile abbr { font-size: 10px; } .tile b { font-size: 10.5px; }
@@ -755,10 +756,6 @@ mark { background: color-mix(in srgb, var(--gold) 30%, transparent); color: inhe
   .to-top { right: 14px; bottom: 14px; }
 }
 @media (max-width: 520px) {
-  .mosaic { height: 700px; }
-  .theme-in { padding: 11px 10px; gap: 5px; }
-  .theme-in b { font-size: 21px; }
-  .theme-in span { font-size: 12.5px; line-height: 1.3; }
   .world text { display: none; }      /* under 9px here; the list below carries the names */
   .figures { grid-template-columns: 1fr; }
 }

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resilience Finance Repository</title>
 <meta name="description" content="A curated collection of research, case studies and deal records on financing resilience, from the University of Miami Climate Resilience Institute, Resilience Finance Lab.">
-<link rel="stylesheet" href="assets/styles.css?v=19">
+<link rel="stylesheet" href="assets/styles.css?v=27">
 </head>
 <body>
 
@@ -61,23 +61,27 @@
       </div>
     </section>
 
-    <div class="page">
-      <p class="beta-note" id="beta-note" hidden></p>
-      <div class="split">
-        <section aria-labelledby="h-new">
-          <h2 id="h-new">Recently published</h2>
-          <div class="feed" id="feed-new"></div>
+    <!-- The sections below the band alternate white and beige, white first. That change of
+         background is what separates them: there are no boxes apart from the one figure
+         drawn large. -->
+    <section class="wash" aria-labelledby="h-new">
+      <div class="page">
+        <p class="beta-note" id="beta-note" hidden></p>
+        <div class="head">
+          <h2 id="h-new">Latest additions</h2>
           <button class="text-link" id="view-all-new" type="button">See all, newest first →</button>
-        </section>
-        <section aria-labelledby="h-shape">
-          <h2 id="h-shape">The collection at a glance</h2>
-          <div id="glance"></div>
-        </section>
+        </div>
+        <div class="feed" id="feed-new"></div>
       </div>
-    </div>
+    </section>
 
-    <!-- A full-width change of background, which is what separates the sections of this
-         page. There are no boxes on it apart from the one figure drawn large. -->
+    <section aria-labelledby="h-shape">
+      <div class="page">
+        <h2 id="h-shape">The collection at a glance</h2>
+        <div id="glance"></div>
+      </div>
+    </section>
+
     <section class="wash" id="highlights" aria-labelledby="highlights-heading" hidden>
       <div class="page">
         <h2 id="highlights-heading"></h2>
@@ -87,21 +91,14 @@
       </div>
     </section>
 
-    <section class="page" aria-labelledby="h-maps">
-      <h2 id="h-maps">Where the work is</h2>
-      <p class="section-desc">Choose a place to see its records. A record can cover more than one.</p>
-      <div class="maps">
-        <div id="map-world"></div>
+    <section aria-labelledby="h-maps">
+      <div class="page maps">
+        <div>
+          <h2 id="h-maps">Across the United States</h2>
+          <p class="section-desc">Choose a state to see its records. A record can cover more than one.</p>
+          <button class="text-link" id="open-us" type="button"></button>
+        </div>
         <div id="map-us"></div>
-      </div>
-    </section>
-
-    <section class="wash" aria-labelledby="h-browse">
-      <div class="page">
-        <h2 id="h-browse">Browse the full repository</h2>
-        <p class="section-desc">By finance theme. The larger the tile, the more records, and a record can carry more than one theme.</p>
-        <div class="mosaic" id="mosaic"></div>
-        <button class="open-db" id="open-db" type="button">Open the full list, all <span id="open-db-n"></span> records →</button>
       </div>
     </section>
 
@@ -245,6 +242,6 @@
   </article>
 </template>
 
-<script src="assets/app.js?v=19"></script>
+<script src="assets/app.js?v=27"></script>
 </body>
 </html>

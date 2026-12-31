@@ -1212,12 +1212,20 @@
     return String(b.date || b.year + "-00-00").localeCompare(String(a.date || a.year + "-00-00"));
   }
 
+  /* As many whole sentences of a summary as fit in `max` characters, and always one. */
+  function opening(text, max) {
+    var out = "", re = /[^\s][\s\S]*?[a-z0-9%)]\.(?=\s+[A-Z]|\s*$)/g, m;
+    while ((m = re.exec(text || "")) && (!out || out.length + m[0].length < max)) out += (out ? " " : "") + m[0];
+    return out || text || "";
+  }
+
+  /* The newest published is the lead story, drawn large with the opening of its summary. */
   function renderFeeds() {
     var newest = DATA.records.filter(function (r) { return r.date || r.year; }).sort(byDateDesc);
     var host = $("feed-new");
     host.textContent = "";
-    newest.slice(0, 4).forEach(function (r) {
-      var item = el("button", "feed-item");
+    newest.slice(0, 4).forEach(function (r, i) {
+      var item = el("button", "feed-item" + (i ? "" : " lead"));
       item.type = "button";
       item.appendChild(thumbFor(r, true));
       var txt = el("span", "feed-text");
@@ -1235,6 +1243,7 @@
       // A record with no `authors` now shows its date alone, which is what the card
       // does. That is 166 of 670, and a bare tile is better than a confident wrong name.
       txt.appendChild(el("span", "feed-meta", bylineBits(r).join(" · ")));
+      if (!i && r.summary) txt.appendChild(el("span", "feed-sum", opening(r.summary, 420)));
       item.appendChild(txt);
       item.addEventListener("click", function () { openRecord(r.nnn); });
       host.appendChild(item);
@@ -1290,24 +1299,26 @@
     };
   }
 
-  /* Where each finance theme sits: a short name for its bubble, then its place in the wide
+  /* Where each finance theme sits: a plain name for its bubble, the bar
+     marking the line break, then its place in the wide
      layout and in the tall one a phone gets. Placed by hand, because a layout worked out
      from the data would move every bubble at each export. A theme missing from here is not
      drawn; scripts/tests/test_glance_themes.py fails when the data has one. */
   var GLANCE = {
-    "Insurance / Risk Transfer": ["Insurance", 252, 160, 180, 112],
-    "State / Local / Community Resilience Finance": ["State and local", 150, 278, 66, 284],
-    "Infrastructure & Real Estate Resilience": ["Infrastructure", 272, 296, 182, 252],
-    "Capital Markets / Credit / Risk Pricing": ["Capital markets", 384, 196, 292, 270],
-    "Climate Risk Data / Models / Analytics": ["Risk data", 386, 322, 296, 392],
-    "Adaptation Finance Flows & Capital Mobilization": ["Adaptation finance", 142, 62, 62, 50],
-    "Policy / Regulation / Supervision": ["Policy", 334, 62, 298, 50],
-    "Resilience Returns & the Economic Case": ["Returns", 262, 418, 180, 376],
-    "Blended / Catalytic / Outcomes-Based Finance": ["Blended finance", 58, 162, 58, 170],
-    "Nature-Based Solutions & Natural Capital": ["Nature-based", 58, 258, 58, 402],
-    "Disclosure / Metrics / Taxonomies": ["Disclosure", 464, 104, 300, 164],
-    "Federal Resilience Policy & Funding": ["Federal funding", 118, 398, 142, 488]
+    "Insurance / Risk Transfer": ["Insurance and|risk transfer", 254, 164, 180, 118],
+    "State / Local / Community Resilience Finance": ["State, local and|community finance", 158, 300, 66, 320],
+    "Infrastructure & Real Estate Resilience": ["Infrastructure|and real estate", 282, 318, 184, 272],
+    "Capital Markets / Credit / Risk Pricing": ["Capital markets|and credit", 392, 212, 292, 292],
+    "Climate Risk Data / Models / Analytics": ["Climate risk data|and models", 400, 348, 296, 436],
+    "Adaptation Finance Flows & Capital Mobilization": ["Adaptation|finance flows", 142, 60, 62, 50],
+    "Policy / Regulation / Supervision": ["Policy and|regulation", 334, 58, 298, 48],
+    "Resilience Returns & the Economic Case": ["Economic case|for resilience", 250, 452, 180, 410],
+    "Blended / Catalytic / Outcomes-Based Finance": ["Blended and|catalytic finance", 58, 166, 58, 186],
+    "Nature-Based Solutions & Natural Capital": ["Nature-based|solutions", 56, 290, 58, 452],
+    "Disclosure / Metrics / Taxonomies": ["Disclosure|and metrics", 462, 100, 300, 172],
+    "Federal Resilience Policy & Funding": ["Federal policy|and funding", 66, 424, 170, 526]
   };
+  function themeName(k) { return GLANCE[k][0].replace("|", " "); }
   var KIND_WORDS = {
     "Report": ["report", "reports"], "Academic Paper": ["academic paper", "academic papers"],
     "News Article / Blog Post": ["news article or blog post", "news articles or blog posts"],
@@ -1328,12 +1339,118 @@
     });
   }
 
+  /* The bubbles drift slowly and make way for the pointer (curator, 2026-12-30: "calming").
+     Each follows a TARGET, its home plus a drift plus a push from the pointer, through a
+     damped spring: the pointer moves the target and never the bubble, so nothing can jump.
+     Bubbles that would run into each other, or over a name, ease apart. Nothing moves for a
+     reader who asked their device for less motion, or who pauses it, or off the screen. */
+  var FLOAT = { drift: 7, push: 42, reach: 130, wake: 0.09, cap: 36, k: 5, c: 4.6, bump: 26 };
+  var floatPaused = false, stopFloat = null;
+
+  function floatBubbles(svg, balls, ties, pause) {
+    var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+    // The pointer as the bubbles feel it: smoothed, and fading in and out.
+    var at = { x: 0, y: 0, vx: 0, vy: 0, toX: 0, toY: 0, on: 0, want: 0 };
+    var clock = 0, last = 0, raf = 0, seen = false, pairs = [];
+    balls.forEach(function (b, i) {
+      b.x = b.hx; b.y = b.hy; b.vx = b.vy = b.hold = 0;
+      b.phase = i * 2.4; b.wx = 0.42 + 0.05 * (i % 5); b.wy = 0.34 + 0.06 * (i % 4);
+      b.discs = [[0, b.r], [b.r + 24, 19]];     // the bubble, and the name under it
+    });
+    balls.forEach(function (a, i) {
+      balls.slice(i + 1).forEach(function (b) {
+        a.discs.forEach(function (d) {
+          b.discs.forEach(function (e) {
+            pairs.push({ a: a, b: b, da: d[0], db: e[0],
+              min: Math.min(Math.hypot(b.hx - a.hx, b.hy + e[0] - a.hy - d[0]), d[1] + e[1] + 5) });
+          });
+        });
+      });
+    });
+
+    function step(dt) {
+      function toward(rate) { return 1 - Math.exp(-dt * rate); }
+      var F = FLOAT, ox = at.x, oy = at.y;
+      clock += dt;
+      at.on += (at.want - at.on) * toward(at.want ? 3.5 : 1.6);
+      at.x += (at.toX - at.x) * toward(9); at.y += (at.toY - at.y) * toward(9);
+      at.vx += ((at.x - ox) / dt - at.vx) * toward(5); at.vy += ((at.y - oy) / dt - at.vy) * toward(5);
+      var speed = Math.hypot(at.vx, at.vy), wake = F.wake * Math.min(1, 420 / (speed || 1));
+      balls.forEach(function (b) {
+        var dx = b.x - at.x, dy = b.y - at.y, d = Math.hypot(dx, dy) || 1, f;
+        // Strongest at the rim, fading outside it, and to nothing at the centre.
+        f = d > b.r ? Math.pow(Math.max(0, 1 - (d - b.r) / F.reach), 2) : Math.pow(d / b.r, 3);
+        // A pointer that slows down over a bubble, or over the place it was pushed from,
+        // wants that bubble: it comes back, so it can always be chosen.
+        var over = Math.min(d, Math.hypot(b.hx - at.x, b.hy - at.y)) < b.r;
+        b.hold += ((over ? Math.exp(-speed * speed / 3600) : 0) - b.hold) * toward(3);
+        f *= at.on * (1 - b.hold);
+        var px = (dx / d * F.push + at.vx * wake) * f, py = (dy / d * F.push + at.vy * wake) * f;
+        var far = Math.hypot(px, py) || 1, keep = F.cap * Math.tanh(far / F.cap) / far;
+        b.ax = F.k * (b.hx + F.drift * Math.sin(clock * b.wx + b.phase) + px * keep - b.x) - F.c * b.vx;
+        b.ay = F.k * (b.hy + F.drift * Math.cos(clock * b.wy + b.phase * 1.7) + py * keep - b.y) - F.c * b.vy;
+      });
+      pairs.forEach(function (p) {
+        var a = p.a, b = p.b, dx = b.x - a.x, dy = b.y + p.db - a.y - p.da, d = Math.hypot(dx, dy) || 1;
+        if (d >= p.min) return;
+        var q = 2 * F.bump * (p.min - d) / d / (a.r * a.r + b.r * b.r), qa = q * b.r * b.r, qb = q * a.r * a.r;
+        a.ax -= dx * qa; a.ay -= dy * qa; b.ax += dx * qb; b.ay += dy * qb;   // the small one gives way
+      });
+      balls.forEach(function (b) {
+        b.vx += b.ax * dt; b.vy += b.ay * dt; b.x += b.vx * dt; b.y += b.vy * dt;
+      });
+    }
+
+    function frame(now) {
+      raf = 0;
+      if (!moving()) return;
+      var left = last ? Math.min(0.05, (now - last) / 1000) : 1 / 60;
+      last = now;
+      while (left > 0.0005) { var dt = Math.min(1 / 90, left); step(dt); left -= dt; }
+      balls.forEach(function (b) {
+        b.node.setAttribute("transform", "translate(" + (b.x - b.hx).toFixed(2) + " " + (b.y - b.hy).toFixed(2) + ")");
+      });
+      ties.forEach(function (t) { t.node.setAttribute("d", linkPath([t.a.x, t.a.y], [t.b.x, t.b.y])); });
+      raf = requestAnimationFrame(frame);
+    }
+    function moving() { return seen && !floatPaused && !calm.matches; }
+    function go() {
+      pause.hidden = calm.matches;
+      pause.textContent = floatPaused ? "Let the bubbles move" : "Pause the movement";
+      if (moving() && !raf) { last = 0; raf = requestAnimationFrame(frame); }
+    }
+
+    svg.addEventListener("pointermove", function (e) {
+      var m = svg.getScreenCTM();
+      if (!m) return;
+      at.toX = (e.clientX - m.e) / m.a; at.toY = (e.clientY - m.f) / m.d; at.want = 1;
+      if (at.on < 0.02) { at.x = at.toX; at.y = at.toY; at.vx = at.vy = 0; }
+    });
+    ["pointerleave", "pointercancel"].forEach(function (n) {
+      svg.addEventListener(n, function () { at.want = 0; });
+    });
+    pause.addEventListener("click", function () { floatPaused = !floatPaused; go(); });
+    calm.addEventListener("change", go);
+    var eye = new IntersectionObserver(function (es) { seen = es[es.length - 1].isIntersecting; go(); });
+    eye.observe(svg);
+    go();
+    return function () { cancelAnimationFrame(raf); eye.disconnect(); calm.removeEventListener("change", go); };
+  }
+
+  function linkPath(f, g) {
+    var dx = g[0] - f[0], dy = g[1] - f[1];
+    return "M" + f[0].toFixed(1) + " " + f[1].toFixed(1) + "Q" + ((f[0] + g[0]) / 2 - dy * 0.12).toFixed(1) + " " +
+      ((f[1] + g[1]) / 2 + dx * 0.12).toFixed(1) + " " + g[0].toFixed(1) + " " + g[1].toFixed(1);
+  }
+
   /* The finance themes as a network. A bubble is built from its records, one dot each,
      coloured by kind of source; a line joins two themes that share records. It says that
      documents carry both tags and nothing about how the themes relate (D140, D165). */
   function renderGlance() {
     var host = $("glance"), width = host.clientWidth;
     if (!width) return;                         // another tab is showing
+    if (stopFloat) stopFloat();
+    stopFloat = null;
     var tall = glanceTall = width < 440, ns = "http://www.w3.org/2000/svg";
     host.textContent = "";
     var kinds = commonKinds(), t = tally("themes");
@@ -1372,21 +1489,20 @@
       if (!links.some(of)) links = links.concat(pairs.filter(of).slice(0, 1));
     });
 
-    var svg = make("svg", { "class": "glance", viewBox: tall ? "0 8 360 532" : "0 20 520 460",
+    var svg = make("svg", { "class": "glance", viewBox: tall ? "0 8 360 584" : "0 16 520 512",
                             role: "group", "aria-label": "Finance themes and the kinds of source in each" }, host);
     // The largest bubble keeps its size as the collection grows, so the places above hold.
     var gap = 50.3 / Math.sqrt(t[names[0]]);
     function at(k) { return GLANCE[k].slice(tall ? 3 : 1, tall ? 5 : 3); }
     var lines = links.map(function (p) {
-      var f = at(p.a), g = at(p.b), dx = g[0] - f[0], dy = g[1] - f[1];
       return make("path", { "class": "gl-link", "stroke-width": (3.6 * p.n / links[0].n).toFixed(1),
-        d: "M" + f + "Q" + ((f[0] + g[0]) / 2 - dy * 0.12) + " " + ((f[1] + g[1]) / 2 + dx * 0.12) + " " + g }, svg);
+        d: linkPath(at(p.a), at(p.b)) }, svg);
     });
 
     var bubbles = names.map(function (k) {
       var c = at(k), n = t[k], r = gap * Math.sqrt(n), pts = [], used = 0;
       var g = make("g", { "class": "gl-theme", tabindex: 0, role: "button" }, svg);
-      g.setAttribute("aria-label", GLANCE[k][0] + ", " + plural(n));
+      g.setAttribute("aria-label", themeName(k) + ", " + plural(n));
       make("circle", { "class": "gl-back", cx: c[0], cy: c[1], r: r + 1.5 }, g);
       for (var i = 0; i < n; i++) {
         var a = i * GOLDEN % (2 * Math.PI), q = gap * Math.sqrt(i + 0.5);
@@ -1401,7 +1517,9 @@
         used += m;
       });
       make("circle", { "class": "gl-ring", cx: c[0], cy: c[1], r: r + 5.5 }, g);
-      make("text", { x: c[0], y: c[1] + r + 18, "text-anchor": "middle" }, g, GLANCE[k][0]);
+      GLANCE[k][0].split("|").forEach(function (part, i) {
+        make("text", { x: c[0], y: c[1] + r + 18 + 15 * i, "text-anchor": "middle" }, g, part);
+      });
       g.addEventListener("click", function () { pick(glancePick === k ? null : k); });
       g.addEventListener("keydown", function (e) {
         if (e.key !== "Enter" && e.key !== " ") return;
@@ -1410,6 +1528,16 @@
       });
       return g;
     });
+
+    var pause = el("button", "text-link gl-pause");
+    pause.type = "button";
+    host.appendChild(pause);
+    var balls = names.map(function (k, i) {
+      return { node: bubbles[i], hx: at(k)[0], hy: at(k)[1], r: gap * Math.sqrt(t[k]) };
+    });
+    stopFloat = floatBubbles(svg, balls, links.map(function (p, i) {
+      return { node: lines[i], a: balls[names.indexOf(p.a)], b: balls[names.indexOf(p.b)] };
+    }), pause);
 
     var key = el("div", "mix-key");
     kinds.forEach(function (k) {
@@ -1459,7 +1587,7 @@
       }).filter(function (d) { return d.n; }).sort(function (a, b) { return b.n - a.n; })
         .map(function (d) { return d.text; });
       if (mix[k][kinds.length]) parts.push(mix[k][kinds.length] + " of other kinds");
-      line.textContent = GLANCE[k][0] + ": " + parts.join(", ") + ".";
+      line.textContent = themeName(k) + ": " + parts.join(", ") + ".";
       open.textContent = "See " + (t[k] === 1 ? "this record" : "these " + plural(t[k])) + " \u2192";
     }
     pick(names.indexOf(glancePick) >= 0 ? glancePick : null);
@@ -1506,6 +1634,7 @@
       var r = byNnn(it.nnn);
       var c = el("button", "figure" + (i ? "" : " lead"));
       c.type = "button";
+      if (it.kind) c.appendChild(el("span", "fig-k", it.kind));
       c.appendChild(el("span", "fig-n", it.figure));
       c.appendChild(el("span", "fig-t", it.text));
       c.appendChild(el("span", "fig-s", [r.publisher || r.authors, shortDate(r)].filter(Boolean).join(" · ")));
@@ -1671,7 +1800,11 @@
   function renderUs() {
     var host = $("map-us"), t = tally("geographies"), drawn = {};
     host.textContent = "";
-    host.appendChild(el("h3", null, "Across the United States"));
+    // Counted as Browse counts it: a record tagged only with a state is a US record too.
+    var us = DATA.records.filter(function (r) {
+      return valuesOf(r, "geographies").some(function (v) { return v === "US" || isUsPlace(String(v)); });
+    }).length;
+    $("open-us").textContent = "All " + plural(us) + " on the United States \u2192";
     var grid = el("div", "tiles");
     host.appendChild(grid);
     var say = readout(host, "States without a number have no records of their own yet.");
@@ -1713,82 +1846,14 @@
   }
 
   function renderMaps() {
-    renderWorld();
+    // The world map is off the page until the region tags are relabelled (curator,
+    // 2026-12-30). It is drawn again wherever index.html has a #map-world for it.
+    if ($("map-world")) renderWorld();
     renderUs();
   }
 
-  /* ── the theme mosaic ────────────────────────────────────────────────────
-     A treemap: each finance theme a tile, its area its number of records. Squarified,
-     which keeps tiles near square so that every one has room for its name. The layout is
-     worked out from the box's own shape, wide on a desk and tall on a phone, so it is
-     drawn again when the width changes. */
-  function squarify(items, x, y, w, h, out) {
-    if (!items.length) return out;
-    var scale = w * h / items.reduce(function (s, d) { return s + d.n; }, 0);
-    var side = Math.min(w, h), row = [], best = Infinity;
-    function worst(r) {
-      var a = r.map(function (d) { return d.n * scale; });
-      var sum = a.reduce(function (s, v) { return s + v; }, 0);
-      return Math.max(side * side * Math.max.apply(null, a) / (sum * sum),
-                      sum * sum / (side * side * Math.min.apply(null, a)));
-    }
-    for (var i = 0; i < items.length; i++) {
-      var ratio = worst(row.concat(items[i]));
-      if (ratio > best) break;
-      row.push(items[i]); best = ratio;
-    }
-    var thick = row.reduce(function (s, d) { return s + d.n * scale; }, 0) / side, at = 0;
-    row.forEach(function (d) {
-      var len = d.n * scale / thick;
-      out.push(w >= h ? { d: d, x: x, y: y + at, w: thick, h: len } : { d: d, x: x + at, y: y, w: len, h: thick });
-      at += len;
-    });
-    var rest = items.slice(row.length);
-    return w >= h ? squarify(rest, x + thick, y, w - thick, h, out)
-                  : squarify(rest, x, y + thick, w, h - thick, out);
-  }
-
-  var mosaicWidth = 0;
-  function renderMosaic() {
-    // Taller until every name fits its tile: a clipped name is worse than a longer page,
-    // and the stylesheet's height cannot know how many themes there are or how long.
-    var host = $("mosaic");
-    host.style.height = "";
-    for (var tries = 0; tries < 12; tries++) {
-      drawMosaic();
-      var cut = Array.prototype.some.call(host.querySelectorAll(".theme-in"), function (n) {
-        return n.scrollHeight > n.clientHeight + 1 || n.scrollWidth > n.clientWidth + 1;
-      });
-      if (!cut) return;
-      host.style.height = Math.round(host.clientHeight * 1.08) + "px";
-    }
-  }
-
-  function drawMosaic() {
-    var host = $("mosaic"), t = tally("themes"), w = host.clientWidth, h = host.clientHeight;
-    if (!w || !h) return;                       // another tab is showing
-    mosaicWidth = w;
-    var rows = Object.keys(t).map(function (k) { return { name: k, n: t[k] }; })
-      .sort(function (a, b) { return b.n - a.n; });
-    host.textContent = "";
-    squarify(rows, 0, 0, w, h, []).forEach(function (r, i) {
-      var b = el("button", "theme-tile" + (i ? "" : " lead"));
-      b.type = "button";
-      b.style.left = r.x / w * 100 + "%"; b.style.top = r.y / h * 100 + "%";
-      b.style.width = r.w / w * 100 + "%"; b.style.height = r.h / h * 100 + "%";
-      b.style.setProperty("--share", Math.round(8 + 34 * r.d.n / rows[0].n) + "%");
-      b.setAttribute("aria-label", r.d.name + ", " + plural(r.d.n));
-      var inner = el("span", "theme-in");
-      inner.appendChild(el("b", null, r.d.n.toLocaleString()));
-      inner.appendChild(el("span", null, r.d.name));
-      b.appendChild(inner);
-      b.addEventListener("click", function () { browseOnly("theme", r.d.name); });
-      host.appendChild(b);
-    });
-  }
   window.addEventListener("resize", function () {
     if (!DATA || state.view !== "start") return;
-    if ($("mosaic").clientWidth !== mosaicWidth) renderMosaic();
     if ($("glance").clientWidth < 440 !== glanceTall) renderGlance();
   });
 
@@ -1913,7 +1978,7 @@
     if (browse) renderResults();
     else if (state.view === "start") {
       renderBand(); renderIntro(); renderGlance();
-      renderFeeds(); renderHighlights(); renderMaps(); renderMosaic();
+      renderFeeds(); renderHighlights(); renderMaps();
     } else renderIntro();
     writeUrl();
 
@@ -2017,12 +2082,7 @@
       runSearch();
     });
     $("highlights-more").addEventListener("click", function () { highlightSet++; renderHighlights(); });
-    $("open-db").addEventListener("click", function () {
-      FACETS.forEach(function (f) { state.selected[f.param].clear(); });
-      yearRange.from = yearRange.to = null;
-      state.q = ""; q.value = "";
-      go("browse");
-    });
+    $("open-us").addEventListener("click", function () { browseOnly("geo", "US"); });
     $("view-all-new").addEventListener("click", function () {
       FACETS.forEach(function (f) { state.selected[f.param].clear(); });
       yearRange.from = yearRange.to = null;
@@ -2076,7 +2136,6 @@
     var on = exportDate("long");
     $("foot-stamp").textContent = on ? "Records as of " + on + ". New ones are added each week." : "";
     renderFooter();
-    $("open-db-n").textContent = String(c.records || DATA.records.length);
   }
 
   function fail(msg) {
