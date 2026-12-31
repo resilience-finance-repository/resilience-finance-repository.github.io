@@ -1,6 +1,6 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-12-30T20:43:29Z",
+ "generated_utc": "2026-12-31T00:49:39Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
@@ -10,7 +10,7 @@
   "records": 976,
   "with_link": 976,
   "without_link": 0,
-  "with_attachment": 529,
+  "with_attachment": 528,
   "open_access": 898,
   "access_states": {
    "source": 898,
@@ -26245,20 +26245,29 @@
    "access": "paywall",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The McKinsey Global Institute report “Advancing adaptation: how evolving hazards could shape the agenda” examines how rising physical climate risks, from sea-level rise and extreme heat to shifting precipitation patterns, will reshape investment and policy priorities over the coming decades. It quantifies growing exposures, highlights the substantial adaptation financing gap, and outlines a three-horizon framework for scaling resilience, from near-term protective measures to systemic integration and long-term transformational change. The report calls for stronger data and standards, greater public-private collaboration, and targeted nature-based and engineered solutions to mobilize the estimated trillions needed for effective adaptation.",
+   "summary": "This McKinsey Global Institute article, a companion to the report that prices adaptation, maps how nine climate hazards appear today and how they could shift at 1.5 and 2 degrees of warming, expected around 2030 and 2050. The hazards are heat stress, heat waves, nonsurvivable heat, wildfire weather, drought, coastal, riverine and rainfall flooding, and freezing days. About 40 percent of the Earth's land already experiences severe heat, wildfire, drought or severe flooding by the protection standards of developed economies. For each hazard the article gives the change in land exposed and in intensity, frequency or duration that matters most for planning. Heat and drought spread the furthest; riverine flooding changes little, and freezing days decline. The authors call the results directional assessments and not predictions for specific places. The article gives no costs or financing; those are in the companion report.",
    "insights": [
-    "The framing claim is that change is uneven in three dimensions at once: not everywhere, not in the same way, and not all at once. Freezing is expected to decline, and drought or flood risk may fall in small areas even while rising elsewhere, so an adaptation cost model cannot assume monotonic increase.",
-    "About 40 percent of the Earth's landmass already experiences severe heat, destructive wildfire, prolonged drought or severe flooding, and some 35 percent experiences freezing days, so the baseline is current weather extremes rather than a future scenario.",
-    "Heat stress, defined as more than four weeks a year of high temperature and humidity affecting labour productivity, expands by roughly 25 percent of global landmass at 1.5 degrees and more than 50 percent at 2 degrees, with already-exposed regions going from about 12 weeks to more than 16.",
-    "Hazards are defined using protection standards typical of developed economies, which is a consequential methodological choice for a global cost estimate because it sets the level of protection being priced.",
-    "The authors state they are not climate scientists and that the results are directional assessments rather than high-resolution predictions, offered as the basis for an order-of-magnitude assessment of adaptation costs and benefits. The companion report prices 20 proven, cost-effective adaptation measures."
+    "Change is uneven: not everywhere, not in the same way, and not all at once. Most hazards spread or worsen, but freezing days decline, and drought or flood risk may fall in some small areas.",
+    "Heat stress, defined as more than four weeks of high temperature, often with humidity, in an average year, could reach roughly 25 percent more land than today at 1.5 degrees and over 50 percent more at 2 degrees. Where it already occurs, it could last more than 16 weeks a year, up from roughly 12.",
+    "At 2 degrees, two-thirds of global land could face a likelihood of rare heat waves, and the agricultural land exposed to rare drought could increase by almost four times today's exposure.",
+    "Flooding shifts less in area. At 2 degrees the land exposed could grow by roughly 15 percent for coastal, about 4 percent for riverine and more than 20 percent for rainfall flooding.",
+    "Rare events could come more often at 2 degrees. Today's one-in-100-year coastal flood could become a one-in-13-year event and today's one-in-100-year riverine flood a one-in-80-year event, while a one-in-20-year drought could come about once in 10 years and a one-in-20-year heat wave nearly once every four.",
+    "Hazards are defined by protection standards typical of developed economies, because the aim is to estimate the cost of adaptation. That choice shapes which places count as exposed.",
+    "The authors state that they are not climate scientists and rely on external climate models, mainly those of the IPCC's sixth assessment. They offer the results as a basis for an order-of-magnitude estimate of adaptation costs and benefits."
    ],
    "keywords": [
-    "physical risk",
-    "nature-based solutions",
-    "data standards"
+    "physical climate risk",
+    "climate hazards",
+    "heat stress",
+    "heat waves",
+    "drought",
+    "wildfire weather",
+    "coastal flooding",
+    "riverine flooding",
+    "rainfall flooding",
+    "warming scenarios"
    ],
-   "has_attachment": true,
+   "has_attachment": false,
    "publisher": "McKinsey and Company"
   },
   {
@@ -34330,10 +34339,10 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "The article profiles how the Village of Algonquin, Illinois, a Chicago suburb, moved from reactive flood response to a programmatic green infrastructure approach built on a 2005 natural area inventory and two 319 Watershed Plans drafted in 2013. It sets out how the work was paid for: village-owned land, Illinois 319 grants, local matching funds, county stormwater ordinances that collect in-lieu fees from developers, and a Conservation Design ordinance requiring new development to leave space for nature. It reports that flooding has improved despite rising rainfall and that naturalized areas cost far less to maintain than conventional landscaping. It closes with steps other local governments can take.",
+   "summary": "The article profiles how the Village of Algonquin, Illinois, a Chicago suburb, moved from reactive flood response to a programmatic green infrastructure approach built on a 2005 natural area inventory and two 319 Watershed Plans drafted in 2013. It sets out how the work was paid for: village-owned land, grants including the state's IL 319 program, local matching funds, in lieu fees that county stormwater ordinances let the village collect from new development, and a Conservation Design ordinance requiring certain development parcels to leave space for nature. It reports, without a measure, that flooding has improved despite rising rainfall, and that the village's natural areas contract costs less a year than its traditional landscape contract, which covers a smaller area, different land and different work. It closes with steps other local governments can take.",
    "insights": [
-    "Algonquin's public works lead brought in over $1.6M in grant funding over 20 years, each grant matched by village budget.",
-    "The traditional landscape contract costs $431,000 a year for about 220 acres, while the natural areas contract costs $150,000 a year for about 470 acres.",
+    "Algonquin's Assistant Public Works Director brought in over $1.6M in grant funding over 20 years, each grant matched by village budget.",
+    "The traditional landscape contract costs $431,000 a year for about 220 acres, while the natural areas contract costs $150,000 a year for about 470 acres; the two cover different land and different work.",
     "McHenry and Kane Counties' Stormwater Management Ordinances let the village collect in-lieu fees from new development to restore wetlands, detention basins and streams.",
     "Illinois average annual precipitation rose 11% (36 to 40 inches) over the past century and storms over 2 inches nearly doubled, per Illinois State Water Survey Bulletin 75.",
     "Over half the projects in the Jelkes Creek-Fox River watershed plan and over one-third in the Woods Creek plan have been completed.",
@@ -34887,12 +34896,12 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "Francis Bouchard reports from the May 2025 Milken Global Meeting on how Los Angeles is approaching recovery from the January 2025 Altadena and Palisades fires. He describes partnership, system-level engagement and local leadership as the defining features of a recovery that will be locally led because federal funding is unclear. The piece introduces the Resilient LA Delta Fund, which offers grants, subsidized loans and market-rate instruments to cover the gap between code-level insurance payouts and the cost of rebuilding to the IBHS Wildfire Prepared Home standard. It argues that insurers should reframe their role from pricing peril to reducing risk.",
+   "summary": "Francis Bouchard reports from the May 2025 Milken Global Meeting on how Los Angeles is approaching recovery from the January 2025 Altadena and Palisades fires. The author describes partnership, system-level engagement and local leadership as the defining features of a recovery that will be locally led because federal funding is unclear. The piece introduces the Resilient LA Delta Fund, a partnership still to be launched, with a design event in June, which it describes as offering grants, subsidized loans and market-rate financial instruments to cover the difference between what it will cost homeowners to rebuild to the standard building code level, the level at which it says insurers will pay, and what the higher-cost IBHS Wildfire Prepared Home standard requires; it reports no grant or loan made. It argues that insurers should reframe their role in disaster preparedness, which it says the sector now sees as modeling and pricing perils, and that government, industry and local leaders should treat the challenge as less about financing risk and more about reducing it.",
    "insights": [
-    "$650M of philanthropic funds were raised in the first weeks after the fires, still almost $40B short of what rebuilding needs.",
-    "Local leaders aim to rebuild 12,000 homes as a community, and the Delta Fund could harden as many as 12,000 homes.",
-    "The 'resilience delta' is defined as the gap between what standard insurance payouts cover (code-level rebuilding) and the cost of building to the highest wildfire resilience standard.",
-    "The Delta Fund is a partnership of The Resiliency Company, Marsh McLennan, Momentus Securities, IBHS and the Dept of Angels, with a June design event supported by Morgan Stanley, Insurance for Good and SidePorch.",
+    "The author states that $650M of philanthropic funds were raised in the first few weeks after the fires, and that this is still almost $40B short of what is needed to rebuild; the article prints no source for either amount and does not say how the need was estimated.",
+    "The author says local leaders in Los Angeles appear committed to rebuilding 12,000 new homes as a community, and argues that insurers should embrace the Delta Fund concept as a means to harden as many as 12,000 homes; the article prints no source for either count.",
+    "The article defines the 'resilience delta' in two ways: as the gap between what standard insurance payouts will cover and what is required to rebuild to the highest level of wildfire resilience, and as the gap between what current financing will cover and what is required to rebuild to the highest level of safety and resilience, since building above code is not typically covered by insurance.",
+    "The article says the Delta Fund is a partnership of The Resiliency Company, Marsh McLennan, Momentus Securities, IBHS and the Dept of Angels, and that it will be launched with a design event in June supported by Morgan Stanley, Insurance for Good and SidePorch, among others.",
     "The author raises catastrophe bonds, insurance-linked securities and blended capital stacks as possible sources of capacity for struggling insurers."
    ],
    "keywords": [
@@ -36456,14 +36465,15 @@
    "access": "source",
    "mirror_url": null,
    "mirror_licence": null,
-   "summary": "An interview by The Epicenter with Nanotech Materials executives Carrie Horazeck and Troy Marshall on the company's non-toxic, reusable fire mitigation coating and its cool roof coating. It explains how the coatings work, why conventional intumescent fireproofing and reflective-only cool roofs underperform, and where the products are being deployed, notably on Caltrans timber lagging in wildfire-prone California. It identifies upfront capital expenditure, budgeting cycles and an outdated 179D tax code that measures insulation by R-value as the barriers to adoption, and names energy performance contracts and leasing as financing routes.",
+   "summary": "An interview about what slows a new resilience product on its way to market. The Epicenter speaks with Carrie Horazeck and Troy Marshall of Nanotech Materials, a young Houston company that sells a cool roof coating and a fire coating for wood structures. Marshall says that certification for homes and buildings takes significant investment and can take months or years, so the company started with open-air wood on transportation infrastructure, where requirements are lower, to build the case history and revenue for that testing. The two describe work with Caltrans, California's transportation department. For the roof coating, Horazeck names upfront cost, owners' pre-set roof budgets and the company's own early stage as the limits on adoption. The publisher's highlights propose energy performance contracts or leasing programs to spread the upfront cost; none is reported in use. The statements about the products and the market are the company's own, and no independent test is named.",
    "insights": [
-    "The interview opens on the premise that each $1 invested in disaster preparedness saves $13 in economic costs, damages and cleanup.",
-    "Nanotech states its cool roof coating cuts the cooling load of a single-story metal building by up to 49%, against about 15% in year one for reflective-only coatings, which the NRCA says degrade about 18% per year from dirt.",
-    "The fire coating resists heat above 3,272°F without charring or swelling and remains effective after repeated fire exposures, unlike single-use intumescent coatings.",
-    "Payback is typically three to seven years, while energy service companies usually look for three to five; upfront CapEx and pre-set roof budgets are named as the main constraint on scaling.",
-    "The 179D tax code energy modeling recognizes only reflectivity and insulation, so a coating half to one millimeter thick earns a low R-value despite performance comparable to R32 or R40 insulation.",
-    "Nanotech has protected over 10,000 square feet of timber lagging with Caltrans and is proposing wildfire shield emergency panels to Firewise communities, insurers and FAIR Plan representatives."
+    "Certification is the gate to homes and buildings for the fire coating. Nanotech's VP of Fire Proofing says testing and certification take significant investment and can take months or years, and that until they are secured most fire marshals will not approve its use there.",
+    "The company's way in was to start where requirements are lower. It focused on open-air wood on critical infrastructure in wildfire-prone states, to build the case history and revenue for that testing.",
+    "A public agency is the early adopter it names. The officer says it has partnered with Caltrans, whose lead many other fire-prone states follow, and has protected over 10,000 square feet across multiple projects in the past year. Caltrans's share is not given, and no other state is reported as a customer.",
+    "Nanotech's Chief Commercial Officer calls the company's own early stage the main constraint on scaling the roof coating, then says cool roof adoption mainly comes down to upfront cost and is slowed by owners' pre-set budgets. The officer says owners typically recoup the cost in three to seven years, while most energy service companies look for three to five.",
+    "On financing, the publisher's highlights propose energy performance contracts or leasing programs. The Chief Commercial Officer would have government cover the upfront cost and recoup it through energy savings. Neither is reported in use.",
+    "The Chief Commercial Officer said, at the time of the interview, that the software required for 179D tax filings allows only reflectivity and insulation and so misses the coating's low thermal conductivity, but called government incentives a nice-to-have.",
+    "The performance figures are the company's own. Its Chief Commercial Officer says field data, not named on the page, show the roof coating can cut the cooling load of a single-story metal building by up to 49%, against a typical 15% in the first year for standard reflective coatings."
    ],
    "keywords": [
     "wildfire",

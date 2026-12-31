@@ -1,10 +1,10 @@
 {
   "_readme": "Which PDF source URLs may be framed, so site/viewer.html can offer to render them. Written by scripts/check_pdf_embedding.py, never by hand and never by the exporter. `embeddable: null` is UNCONFIRMED, a recorded outcome rather than a soft no, and the page treats it exactly as it treats a refusal: no button. A blocked frame renders blank, which is why this is measured rather than assumed.",
-  "generated_utc": "2026-12-30T20:44:04Z",
-  "payload_generated_utc": "2026-12-30T20:43:29Z",
+  "generated_utc": "2026-12-31T00:50:13Z",
+  "payload_generated_utc": "2026-12-31T00:49:39Z",
   "counts": {
-    "embeddable": 96,
-    "refused": 58,
+    "embeddable": 95,
+    "refused": 59,
     "unconfirmed": 18
   },
   "records": {
@@ -744,8 +744,8 @@
       "host_url": "https://www.aon.com/getmedia/01e165ae-1788-4997-a51b-9225bce850dd/1H-2025-Global-Catastrophe-Recap.pdf"
     },
     "1001": {
-      "embeddable": true,
-      "reason": "no X-Frame-Options and no restricting frame-ancestors",
+      "embeddable": false,
+      "reason": "served text/html rather than a PDF",
       "host_url": "https://unfccc.int/sites/default/files/resource/Doubling%20Adaptation%20Finance_Efforts%20to%20Respond%20to%20the%20Call%20of%20the%20Glasgow%20Climate%20Pact.pdf"
     },
     "1003": {

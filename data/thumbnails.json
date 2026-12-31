@@ -1,7 +1,7 @@
 {
   "_readme": "First-page renders of Open Access PDFs, by NNN. Written by scripts/build_thumbnails.py. The images live in site/thumbs/, which is GITIGNORED: a page image is derived from a source document and a committed one cannot be taken back without rewriting history, so they reach a host through the deploy rather than through a commit. Copy site/thumbs/ alongside site/ when publishing. A record absent from here is not an error: the page draws a tile from its kind and year instead.",
-  "generated_utc": "2026-12-30T20:43:42Z",
-  "payload_generated_utc": "2026-12-30T20:43:29Z",
+  "generated_utc": "2026-12-31T00:49:48Z",
+  "payload_generated_utc": "2026-12-31T00:49:39Z",
   "width": 400,
   "counts": {
     "rendered": 874,
@@ -637,10 +637,7 @@
       "file": "thumbs/380.jpg"
     },
     "382": {
-      "file": "thumbs/382.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/382.jpg"
     },
     "384": {
       "file": "thumbs/384.jpg"
@@ -1516,10 +1513,7 @@
       "file": "thumbs/699.jpg"
     },
     "700": {
-      "file": "thumbs/700.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/700.jpg"
     },
     "701": {
       "file": "thumbs/701.jpg"
@@ -1534,28 +1528,19 @@
       "file": "thumbs/704.jpg"
     },
     "706": {
-      "file": "thumbs/706.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/706.jpg"
     },
     "707": {
       "file": "thumbs/707.jpg"
     },
     "708": {
-      "file": "thumbs/708.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/708.jpg"
     },
     "709": {
       "file": "thumbs/709.jpg"
     },
     "710": {
-      "file": "thumbs/710.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/710.jpg"
     },
     "711": {
       "file": "thumbs/711.jpg"
@@ -1588,10 +1573,16 @@
       "file": "thumbs/720.jpg"
     },
     "721": {
-      "file": "thumbs/721.jpg"
+      "file": "thumbs/721.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
     },
     "722": {
-      "file": "thumbs/722.jpg"
+      "file": "thumbs/722.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
     },
     "723": {
       "file": "thumbs/723.jpg"
@@ -1600,13 +1591,19 @@
       "file": "thumbs/724.jpg"
     },
     "725": {
-      "file": "thumbs/725.jpg"
+      "file": "thumbs/725.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
     },
     "726": {
       "file": "thumbs/726.jpg"
     },
     "727": {
-      "file": "thumbs/727.jpg"
+      "file": "thumbs/727.jpg",
+      "w": 400,
+      "h": 518,
+      "from": "attachment"
     },
     "728": {
       "file": "thumbs/728.jpg"
@@ -1678,10 +1675,7 @@
       "file": "thumbs/750.jpg"
     },
     "751": {
-      "file": "thumbs/751.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/751.jpg"
     },
     "752": {
       "file": "thumbs/752.jpg"
@@ -1714,16 +1708,10 @@
       "file": "thumbs/761.jpg"
     },
     "762": {
-      "file": "thumbs/762.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/762.jpg"
     },
     "763": {
-      "file": "thumbs/763.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/763.jpg"
     },
     "764": {
       "file": "thumbs/764.jpg"
@@ -1801,10 +1789,7 @@
       "file": "thumbs/788.jpg"
     },
     "789": {
-      "file": "thumbs/789.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/789.jpg"
     },
     "790": {
       "file": "thumbs/790.jpg"
@@ -1837,10 +1822,7 @@
       "file": "thumbs/799.jpg"
     },
     "800": {
-      "file": "thumbs/800.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/800.jpg"
     },
     "801": {
       "file": "thumbs/801.jpg"
@@ -1879,10 +1861,7 @@
       "file": "thumbs/817.jpg"
     },
     "819": {
-      "file": "thumbs/819.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/819.jpg"
     },
     "821": {
       "file": "thumbs/821.jpg"
@@ -1915,10 +1894,7 @@
       "file": "thumbs/831.jpg"
     },
     "832": {
-      "file": "thumbs/832.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/832.jpg"
     },
     "833": {
       "file": "thumbs/833.jpg"
@@ -1927,16 +1903,10 @@
       "file": "thumbs/834.jpg"
     },
     "835": {
-      "file": "thumbs/835.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/835.jpg"
     },
     "837": {
-      "file": "thumbs/837.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/837.jpg"
     },
     "838": {
       "file": "thumbs/838.jpg"
@@ -1990,10 +1960,7 @@
       "file": "thumbs/854.jpg"
     },
     "855": {
-      "file": "thumbs/855.jpg",
-      "w": 400,
-      "h": 518,
-      "from": "attachment"
+      "file": "thumbs/855.jpg"
     },
     "856": {
       "file": "thumbs/856.jpg"
