@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resilience Finance Repository</title>
 <meta name="description" content="A curated collection of research, case studies and deal records on financing resilience, from the University of Miami Climate Resilience Institute, Resilience Finance Lab.">
-<link rel="stylesheet" href="assets/styles.css?v=28">
+<link rel="stylesheet" href="assets/styles.css?v=29">
 </head>
 <body>
 
@@ -92,13 +92,17 @@
     </section>
 
     <section aria-labelledby="h-maps">
-      <div class="page maps">
-        <div>
-          <h2 id="h-maps">Across the United States</h2>
-          <p class="section-desc">Choose a state to see its records. A record can cover more than one.</p>
-          <button class="text-link" id="open-us" type="button"></button>
+      <div class="page">
+        <h2 id="h-maps">Where the work is</h2>
+        <p class="section-desc">Choose a place to see its records. A record can cover more than one.</p>
+        <div class="maps">
+          <div id="map-world"></div>
+          <div>
+            <h3>Across the United States</h3>
+            <div id="map-us"></div>
+            <button class="text-link" id="open-us" type="button"></button>
+          </div>
         </div>
-        <div id="map-us"></div>
       </div>
     </section>
 
@@ -242,6 +246,6 @@
   </article>
 </template>
 
-<script src="assets/app.js?v=28"></script>
+<script src="assets/app.js?v=29"></script>
 </body>
 </html>

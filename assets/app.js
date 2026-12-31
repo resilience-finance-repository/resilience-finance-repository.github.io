@@ -1863,9 +1863,7 @@
   }
 
   function renderMaps() {
-    // The world map is off the page until the region tags are relabelled (curator,
-    // 2026-12-30). It is drawn again wherever index.html has a #map-world for it.
-    if ($("map-world")) renderWorld();
+    renderWorld();
     renderUs();
   }
 
