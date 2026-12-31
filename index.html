@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resilience Finance Repository</title>
 <meta name="description" content="A curated collection of research, case studies and deal records on financing resilience, from the University of Miami Climate Resilience Institute, Resilience Finance Lab.">
-<link rel="stylesheet" href="assets/styles.css?v=16">
+<link rel="stylesheet" href="assets/styles.css?v=19">
 </head>
 <body>
 
@@ -21,74 +21,96 @@
   </div>
 </header>
 
-<!-- The tab bar sits OUTSIDE .page so its rule runs edge to edge, the way the
-     masthead's does. Inside the page container it stopped at 1120px while the
-     masthead background did not, which put two lines of different widths under
-     the title. -->
+<!-- The tab bar and the search band sit OUTSIDE .page so their fills run edge to
+     edge, the way the masthead's does, while their contents keep the page measure. -->
 <div class="tabs-bar">
   <nav class="tabs" role="tablist" aria-label="Views">
-    <button id="tab-start" role="tab" aria-selected="true" aria-controls="view-start"><span class="num">01</span>Overview</button>
-    <button id="tab-browse" role="tab" aria-selected="false" aria-controls="view-browse"><span class="num">02</span>Browse all</button>
+    <button id="tab-start" role="tab" aria-selected="true" aria-controls="view-start">Overview</button>
+    <button id="tab-browse" role="tab" aria-selected="false" aria-controls="view-browse">Browse all</button>
+    <button id="tab-about" role="tab" aria-selected="false" aria-controls="view-about">About</button>
   </nav>
 </div>
 
-<div class="page">
+<div class="page"><div class="notice" id="load-error" hidden></div></div>
 
-  <div class="notice" id="load-error" hidden></div>
+<main id="main">
 
-  <main id="main">
+  <!-- ── landing ──────────────────────────────────────────────────── -->
+  <div id="view-start" role="tabpanel" aria-labelledby="tab-start">
 
-    <!-- ── landing ──────────────────────────────────────────────────── -->
-    <div id="view-start" role="tabpanel" aria-labelledby="tab-start">
-
-      <div class="view-head">
-        <p class="kicker">01 · Overview</p>
-        <h2 class="display">A curated library of resilience finance.</h2>
-        <p class="subtitle" id="intro-lede"></p>
+    <section class="band" aria-labelledby="band-heading">
+      <div class="band-inner">
+        <h2 id="band-heading"></h2>
+        <p class="band-line" id="band-line"></p>
+        <form class="search-row" id="home-search" role="search">
+          <div class="field">
+            <input id="q-home" type="search" autocomplete="off"
+                   placeholder="Try parametric insurance, municipal bond, or mangrove"
+                   aria-label="Search the repository">
+          </div>
+          <button class="search-go" type="submit">Search records</button>
+        </form>
+        <div class="try-row">
+          <span class="try-label">Try:</span>
+          <button class="pill" type="button" data-try="parametric insurance">Parametric insurance</button>
+          <button class="pill" type="button" data-try="catastrophe bond">Catastrophe bond</button>
+          <button class="pill" type="button" data-try="municipal bond">Municipal bond</button>
+          <button class="pill" type="button" data-try="mangrove">Mangrove</button>
+        </div>
+        <dl class="band-stats" id="band-stats"></dl>
       </div>
+    </section>
 
+    <div class="page">
       <p class="beta-note" id="beta-note" hidden></p>
-
-      <div class="stats" id="stats"></div>
-
-      <section class="section section-filled">
-        <div class="section-head">
-          <h2>Recently published</h2>
-          <span class="section-meta">By publication date</span>
-        </div>
-        <div class="gallery" id="feed-new"></div>
-        <button class="view-all" id="view-all-new" type="button">See all, newest first →</button>
-      </section>
-
-      <section class="section">
-        <div class="section-head">
-          <h2>Browse the full repository</h2>
-          <span class="section-meta">Five entry points</span>
-        </div>
-        <div class="facets" id="facets-landing"></div>
-        <button class="open-db" id="open-db" type="button">Open the full list, all <span id="open-db-n"></span> records →</button>
-      </section>
-
-      <section class="section about" id="about" hidden>
-        <div class="about-grid" id="about-blocks"></div>
-        <div class="criteria" id="criteria" hidden>
-          <h3 id="criteria-heading"></h3>
-          <p class="section-desc" id="criteria-lede"></p>
-          <ol class="criteria-list" id="criteria-list"></ol>
-        </div>
-        <div class="updates" id="updates" hidden>
-          <h3 id="updates-heading"></h3>
-          <p id="updates-body"></p>
-        </div>
-      </section>
-
+      <div class="split">
+        <section aria-labelledby="h-new">
+          <h2 id="h-new">Recently published</h2>
+          <div class="feed" id="feed-new"></div>
+          <button class="text-link" id="view-all-new" type="button">See all, newest first →</button>
+        </section>
+        <section aria-labelledby="h-shape">
+          <h2 id="h-shape">The collection at a glance</h2>
+          <div id="glance"></div>
+        </section>
+      </div>
     </div>
 
+    <!-- A full-width change of background, which is what separates the sections of this
+         page. There are no boxes on it apart from the one figure drawn large. -->
+    <section class="wash" id="highlights" aria-labelledby="highlights-heading" hidden>
+      <div class="page">
+        <h2 id="highlights-heading"></h2>
+        <p class="section-desc" id="highlights-lede"></p>
+        <div class="figures" id="highlights-grid"></div>
+        <button class="text-link" id="highlights-more" type="button" hidden>Show other figures →</button>
+      </div>
+    </section>
+
+    <section class="page" aria-labelledby="h-maps">
+      <h2 id="h-maps">Where the work is</h2>
+      <p class="section-desc">Choose a place to see its records. A record can cover more than one.</p>
+      <div class="maps">
+        <div id="map-world"></div>
+        <div id="map-us"></div>
+      </div>
+    </section>
+
+    <section class="wash" aria-labelledby="h-browse">
+      <div class="page">
+        <h2 id="h-browse">Browse the full repository</h2>
+        <p class="section-desc">By finance theme. The larger the tile, the more records, and a record can carry more than one theme.</p>
+        <div class="mosaic" id="mosaic"></div>
+        <button class="open-db" id="open-db" type="button">Open the full list, all <span id="open-db-n"></span> records →</button>
+      </div>
+    </section>
+
+  </div>
+
     <!-- ── browse ───────────────────────────────────────────────────── -->
-    <div id="view-browse" role="tabpanel" aria-labelledby="tab-browse" hidden>
+    <div id="view-browse" class="page" role="tabpanel" aria-labelledby="tab-browse" hidden>
 
       <div class="view-head">
-        <p class="kicker">02 · Browse all</p>
         <h2 class="display">Start with a term, a place, or a year.</h2>
         <p class="subtitle">Every record in the repository, searchable and filterable by theme,
           type, geography, year and access.</p>
@@ -140,17 +162,37 @@
 
     </div>
 
-  </main>
+    <!-- ── about ────────────────────────────────────────────────────── -->
+    <div id="view-about" class="page" role="tabpanel" aria-labelledby="tab-about" hidden>
+      <div class="view-head">
+        <h2 class="display">A curated library of resilience finance.</h2>
+        <p class="subtitle" id="intro-lede"></p>
+      </div>
+      <section class="section about" id="about" hidden>
+        <div class="about-grid" id="about-blocks"></div>
+        <div class="criteria" id="criteria" hidden>
+          <h3 id="criteria-heading"></h3>
+          <p class="section-desc" id="criteria-lede"></p>
+          <ol class="criteria-list" id="criteria-list"></ol>
+        </div>
+        <div class="updates" id="updates" hidden>
+          <h3 id="updates-heading"></h3>
+          <p id="updates-body"></p>
+        </div>
+      </section>
+    </div>
 
-  <footer class="page-foot">
-    <p id="foot-report"></p>
-    <p id="foot-stamp"></p>
-    <p>Curator prose on this page comes from <code>data/editorial.json</code>, which no pipeline
-      writes. Every count is computed from the payload at load, so nothing here can go stale
-      against the corpus.</p>
-  </footer>
+</main>
 
-</div>
+<footer class="page-foot">
+  <div class="foot-inner">
+    <div class="foot-blocks" id="foot-blocks"></div>
+    <div class="foot-line">
+      <p id="foot-stamp"></p>
+      <p id="foot-report"></p>
+    </div>
+  </div>
+</footer>
 
 <button class="to-top" id="to-top" type="button" aria-label="Back to top" title="Back to top" hidden>
   <span aria-hidden="true">↑</span>
@@ -203,6 +245,6 @@
   </article>
 </template>
 
-<script src="assets/app.js?v=16"></script>
+<script src="assets/app.js?v=19"></script>
 </body>
 </html>

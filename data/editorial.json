@@ -1,8 +1,79 @@
 {
   "_readme": "CURATOR-OWNED. No pipeline writes this file. scripts/export_repository_site.py owns repository.json beside it and overwrites that file on every run, so any prose kept there would be destroyed by the next export. Everything a person writes lives here instead, and this is the file to edit to change the words on the landing page. No count is ever stored: numbers are written as {tokens} that the page fills from the payload at load, so this file cannot go stale against the corpus.",
-  "updated": "2026-09-21",
-  "_tokens": "Usable anywhere in intro prose. {records} how many records. {yearMin} {yearMax} the publication range. {themes} how many finance themes. {sourceTypes} how many kinds of source. {organizations} how many organizations are named. {recentFrom} the first year of the recent window. {recentShare} the share published from that year onward, as a percentage. An unknown token is left on the page as written, so a typo is visible rather than silent.",
-  "_removed_2026_09_16": "Three blocks were REMOVED on curator instruction, along with the page sections that read them: start_here (foundational reading), questions (question-led saved views) and lab_outputs (the Lab and partner feed). They are not lost and are not to be restored on the assumption that they went missing. The shapes they used are recorded in site/README.md so the decision can be reversed deliberately rather than reconstructed.",
+  "updated": "2026-12-30",
+  "_tokens": "Usable anywhere in intro prose. {records} how many records. {yearMin} {yearMax} the publication range. {themes} how many finance themes. {sourceTypes} how many kinds of source. {organizations} how many organizations are named. {recentFrom} the first year of the recent window. {recentShare} the share published from that year onward, as a percentage. {updated} the date of the export. An unknown token is left on the page as written, so a typo is visible rather than silent.",
+  "_removed_2026_09_16": "Three blocks were REMOVED on curator instruction, along with the page sections that read them: start_here (foundational reading), questions (question-led saved views) and lab_outputs (the Lab and partner feed). They are not lost and are not to be restored on the assumption that they went missing. The shapes they used are recorded in site/README.md so the decision can be reversed deliberately rather than reconstructed. The highlights block below is new (S157, 2026-12-30), a curator decision of its own, and restores none of the three.",
+  "band": {
+    "heading": "Find the evidence on how resilience gets financed.",
+    "line": "Research, case studies, deal profiles and news coverage on how risk reduction and resilience gets funded."
+  },
+  "highlights": {
+    "note": "The figures on the Overview (S157). Hand picked, five shown at a time, the first of each five drawn large, and a different five each week. `nnn` is the record, `figure` is what is printed large, `match` is the number that must still appear in that record's published title, summary or insights: the page drops an item whose number has gone, so a corrected record cannot leave an old figure on the front page. Before adding one, read the figure in the source document. scripts/check_highlights.py refuses one whose number is held in the evidence review queue.",
+    "heading": "The numbers inside",
+    "lede": "Figures from the documents themselves, each checked against its source. Choose one to open its record.",
+    "items": [
+      {
+        "nnn": 272,
+        "figure": "$200 million",
+        "match": "200",
+        "text": "The hurricane cover Jamaica sought from its third catastrophe bond, seven months after Hurricane Melissa triggered a full $150 million payout on the second."
+      },
+      {
+        "nnn": 605,
+        "figure": "$575 million",
+        "match": "575",
+        "text": "Roughly what Mexico's parametric catastrophe insurance covers for 2026 into 2027, double the year before."
+      },
+      {
+        "nnn": 978,
+        "figure": "$175 million",
+        "match": "175",
+        "text": "Sporting goods sales tax that Colorado voters redirected, every year, to wildfire mitigation, forests and watersheds."
+      },
+      {
+        "nnn": 1034,
+        "figure": "$5,251",
+        "match": "5,251",
+        "text": "State Farm's median calculated premium in Texas in 2025 for $300,000 of dwelling coverage, up from $3,173 in 2015."
+      },
+      {
+        "nnn": 826,
+        "figure": "$424 billion",
+        "match": "424",
+        "text": "Swiss Re's estimate of the world's natural catastrophe protection gap in 2025, up from $395 billion a year earlier."
+      },
+      {
+        "nnn": 491,
+        "figure": "$186 million",
+        "match": "186",
+        "text": "Commitments to Lightsmith Climate Resilience Partners, which its manager describes as the first private equity fund focused on climate resilience and adaptation."
+      },
+      {
+        "nnn": 298,
+        "figure": "$2 billion",
+        "match": "2 billion",
+        "text": "About what Corpus Christi, Texas owed when Moody's downgraded it over how fast its water supply was running down."
+      },
+      {
+        "nnn": 1018,
+        "figure": "$97 million",
+        "match": "97",
+        "text": "Paid by California's State Water Project and its contractors for habitat at Lookout Slough, to meet endangered species requirements."
+      },
+      {
+        "nnn": 64,
+        "figure": "$14 million",
+        "match": "14",
+        "text": "Atlanta's 2019 bond for green infrastructure around Proctor Creek, the first Environmental Impact Bond sold to the public."
+      },
+      {
+        "nnn": 1035,
+        "figure": "$17.71 million",
+        "match": "17.71",
+        "text": "Relief grants that reached 2,181 small businesses and nonprofits after the Los Angeles wildfires, funding every eligible applicant."
+      }
+    ]
+  },
   "intro": {
     "beta": "Beta release. The collection is growing and some records are still being reviewed, so expect gaps and the occasional rough edge. Please review the underlying research before making decisions.",
     "lede": "Academic research, case studies, deal profiles, and media coverage on how risk reduction and resilience gets funded and financed. Built for practitioners, including project proponents, underwriters, and capital allocators, who need to know what has and hasn't worked before and why and want to know more about the cutting edge of resilience finance.",
@@ -34,7 +105,7 @@
         },
         {
           "term": "It is recent enough to be useful",
-          "gloss": "The repository covers the last 15 years, with higher priority given to recent years: {recentShare} of the collection was published from {recentFrom} onward. Older work is kept where it is still the reference everyone cites."
+          "gloss": "The focus is the last 15 years, with priority given to the most recent: {recentShare} of the collection was published from {recentFrom} onward. A few older works, the earliest from {yearMin}, are kept because they are still the reference everyone cites."
         }
       ]
     },
@@ -42,6 +113,23 @@
       "heading": "How we keep the repository current",
       "body": "New material is sourced continuously and reviewed by the Lab before being added each week. This page is a snapshot as of the date at the top of the page."
     }
+  },
+  "footer": {
+    "note": "The footer, under every tab. Same tokens as the intro.",
+    "blocks": [
+      {
+        "heading": "Resilience Finance Repository",
+        "body": "Kept by the Resilience Finance Lab at the University of Miami Climate Resilience Institute. Free to use."
+      },
+      {
+        "heading": "Using what you find",
+        "body": "Summaries and key points are written with AI and can be wrong. Read the original before you rely on it. Every record links to it."
+      },
+      {
+        "heading": "Who owns the documents",
+        "body": "Each document belongs to its publisher. Links go to the source, and some need a subscription."
+      }
+    ]
   },
   "why_this_matters": {
     "note": "Per-record curator voice, keyed by NNN as a string, shown at the top of the expanded card. A record with no entry here shows no block, which is the correct empty state: the machine never writes this field, so an absence means nobody has written it rather than that the value is unknown.",

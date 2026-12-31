@@ -33,9 +33,7 @@
   var BUNDLE = (typeof window !== "undefined" && window.__RFR_BUNDLE) || null;
   var PAGE = 25;
 
-  /* `landing: false` keeps a facet off the Overview grid while leaving it on Browse.
-     Access is the only one: it answers "can I read this" rather than "what is this
-     about", which is a question a reader has after choosing a record, not before. */
+  // Drawn on Browse all. The Overview opens these lists through its chart and maps instead.
   var FACETS = [
     { key: "themes",        param: "theme",  label: "By finance theme",  pill: "pill-theme",  multi: true },
     { key: "resource_type", param: "type",   label: "By resource type",  pill: "pill-type",   multi: false },
@@ -43,7 +41,6 @@
     { key: "year",          param: "year",   label: "By year",           pill: "pill-year",   multi: false,
       kind: "range" },
     { key: "access",        param: "access", label: "By access",         pill: "pill-access", multi: false,
-      landing: false,
       /* The stored value stays `source`, because it is what the exporter writes and what
          the URL carries; only the wording a reader sees changes. */
       labels: { source: "Free", paywall: "Paywall", mirror: "Lab copy", dead: "Link gone", none: "No link" } }
@@ -363,7 +360,7 @@
        tab. Invisible until history started working, on 2026-10-06. */
     var v = sp.get("view");
     var anyFilter = state.q || FACETS.some(function (f) { return state.selected[f.param].size; });
-    if (v === "browse" || v === "start") state.view = v;
+    if (v === "browse" || v === "start" || v === "about") state.view = v;
     else state.view = (anyFilter || state.open) ? "browse" : "start";
   }
 
@@ -407,7 +404,7 @@
        always for browse, and for start when a live filter would otherwise infer
        browse. That keeps every URL a faithful round trip, which is what back and
        forward depend on. */
-    if (state.view === "browse") sp.set("view", "browse");
+    if (state.view !== "start") sp.set("view", state.view);
     else if (state.q || FACETS.some(function (f) { return state.selected[f.param].size; })
              || state.open) sp.set("view", "start");
     if (state.open) sp.set("open", String(state.open));
@@ -505,10 +502,7 @@
         var b = el("button", null, o.title + "  ›");
         b.type = "button";
         b.addEventListener("click", function () {
-          state.q = "";
-          $("q").value = "";
-          state.open = String(o.nnn);
-          go("browse");
+          openRecord(o.nnn);
         });
         list.appendChild(b);
       });
@@ -781,16 +775,15 @@
 
     function redraw() {
       writeUrl();
-      if (state.view === "browse") renderResults();
-      else { renderFacets($("facets-landing"), 4); return; }
-      renderFacets($("facets-browse"), null);
+      renderResults();
+      renderFacets($("facets-browse"));
     }
   }
 
   /* Geography is the one facet with a hierarchy: the United States opens into the
      states, everything else stays flat. The states are behind a toggle because 22 of
      the 30 values are states and a flat list buries Europe and Asia under Vermont. */
-  function renderGeoFacet(box, f, limit, host) {
+  function renderGeoFacet(box, f, host) {
     var rows = facetCounts(f);
     var subs = rows.filter(function (r) { return US_SUB.has(r.name); });
     var tops = rows.filter(function (r) { return !US_SUB.has(r.name) && r.name !== "US"; });
@@ -833,7 +826,7 @@
            inside has not yet said what they want. */
         exp.addEventListener("click", function () {
           facetOpen["geo:us"] = !open;
-          renderFacets(host, limit);
+          renderFacets(host);
         });
         // Closing is refused while a state is selected, because the pill doing the
         // filtering would be the thing hidden.
@@ -874,10 +867,9 @@
     }
   }
 
-  function renderFacets(host, limit) {
+  function renderFacets(host) {
     host.textContent = "";
     FACETS.forEach(function (f) {
-      if (limit && f.landing === false) return;   // Overview grid only
       var rows = facetCounts(f);
       if (!rows.length) return;
       var box = el("div", "facet");
@@ -888,13 +880,12 @@
         return;
       }
       if (f.param === "geo") {
-        renderGeoFacet(box, f, limit, host);
+        renderGeoFacet(box, f, host);
         host.appendChild(box);
         return;
       }
       var pills = el("div", "pills");
-      var shown = (limit && !facetOpen[f.param]) ? rows.slice(0, limit) : rows;
-      shown.forEach(function (r) {
+      rows.forEach(function (r) {
         var b = el("button", "pill " + f.pill);
         b.type = "button";
         b.appendChild(el("b", null, facetLabel(f, r.name)));
@@ -903,23 +894,6 @@
         b.addEventListener("click", function () { toggle(f.param, r.name); });
         pills.appendChild(b);
       });
-      if (limit && rows.length > limit && !facetOpen[f.param]) {
-        var more = el("button", "pill pill-more", "+ " + (rows.length - limit) + " more");
-        more.type = "button";
-        more.addEventListener("click", function () {
-          facetOpen[f.param] = true;
-          renderFacets(host, limit);
-        });
-        pills.appendChild(more);
-      } else if (limit && facetOpen[f.param] && rows.length > limit) {
-        var less = el("button", "pill pill-more", "Show fewer");
-        less.type = "button";
-        less.addEventListener("click", function () {
-          facetOpen[f.param] = false;
-          renderFacets(host, limit);
-        });
-        pills.appendChild(less);
-      }
       box.appendChild(pills);
       host.appendChild(box);
     });
@@ -1126,6 +1100,12 @@
      the way a sentence with a number typed into it would. An unknown token is left
      on the page exactly as written, so a typo is visible rather than silently
      swallowed. */
+  function exportDate(month) {
+    var when = DATA.generated_utc ? new Date(DATA.generated_utc) : null;
+    if (!when || isNaN(when)) return "";
+    return when.toLocaleDateString(undefined, { year: "numeric", month: month, day: "numeric" });
+  }
+
   function fillTokens(text) {
     if (!text) return "";
     var c = DATA.counts || {};
@@ -1141,7 +1121,8 @@
       sourceTypes: (DATA.facets.resource_type || []).length,
       organizations: (DATA.facets.institution || []).length,
       recentFrom: from,
-      recentShare: total ? Math.round(recent * 100 / total) + " per cent" : ""
+      recentShare: total ? Math.round(recent * 100 / total) + " per cent" : "",
+      updated: exportDate("long")
     };
     return String(text).replace(/\{(\w+)\}/g, function (whole, key) {
       return Object.prototype.hasOwnProperty.call(map, key) ? String(map[key]) : whole;
@@ -1204,35 +1185,43 @@
     return null;
   }
 
-  function openRecord(nnn) {
-    state.q = ""; $("q").value = "";
+  function clearAll() {
     FACETS.forEach(function (f) { state.selected[f.param].clear(); });
+    yearRange.from = yearRange.to = null;
+    state.q = ""; $("q").value = ""; $("clear").hidden = true;
+    state.sort = "newest"; state.shown = PAGE; state.open = null;
+  }
+
+  /* Everything drawn on the Overview counts the WHOLE collection, so what it opens is
+     the whole answer too: a filter left over from Browse is dropped first, or the tile
+     that says 111 would open a list of nine. */
+  function browseOnly(param, value) {
+    clearAll();
+    state.selected[param].add(value);
+    go("browse");
+  }
+
+  function openRecord(nnn) {
+    clearAll();
     state.open = String(nnn);
     scrollToOpen = true;
     go("browse");
   }
 
-  function feedRow(rec, metaText) {
-    var b = el("button", "feed-item");
-    b.type = "button";
-    b.appendChild(el("p", "feed-title", rec.title));
-    b.appendChild(el("p", "feed-meta", metaText));
-    b.addEventListener("click", function () { openRecord(rec.nnn); });
-    return b;
+  function byDateDesc(a, b) {
+    return String(b.date || b.year + "-00-00").localeCompare(String(a.date || a.year + "-00-00"));
   }
 
   function renderFeeds() {
-    var newest = DATA.records.slice().filter(function (r) { return r.date || r.year; });
-    newest.sort(function (a, b) {
-      return String(b.date || b.year + "-00-00").localeCompare(String(a.date || a.year + "-00-00"));
-    });
+    var newest = DATA.records.filter(function (r) { return r.date || r.year; }).sort(byDateDesc);
     var host = $("feed-new");
     host.textContent = "";
-    newest.slice(0, 8).forEach(function (r) {
-      var item = el("button", "gallery-item");
+    newest.slice(0, 4).forEach(function (r) {
+      var item = el("button", "feed-item");
       item.type = "button";
-      item.appendChild(thumbFor(r, false));
-      item.appendChild(el("span", "gallery-title", r.title));
+      item.appendChild(thumbFor(r, true));
+      var txt = el("span", "feed-text");
+      txt.appendChild(el("span", "feed-title", r.title));
       // WHO A RECORD IS BY IS `authors`, AND THERE IS ONE RULE FOR IT.
       // This tile read `institutions[0]` until 2026-10-05, which is the first entry of
       // `Organization(s)`: every organization NAMED IN THE CONTENT, in no meaningful
@@ -1245,26 +1234,571 @@
       // been right the whole time, so the two surfaces disagreed about the same record.
       // A record with no `authors` now shows its date alone, which is what the card
       // does. That is 166 of 670, and a bare tile is better than a confident wrong name.
-      item.appendChild(el("span", "gallery-meta", bylineBits(r).join(" · ")));
+      txt.appendChild(el("span", "feed-meta", bylineBits(r).join(" · ")));
+      item.appendChild(txt);
       item.addEventListener("click", function () { openRecord(r.nnn); });
       host.appendChild(item);
     });
   }
 
-  function renderStats() {
+  /* ── the band ────────────────────────────────────────────────────────── */
+
+  function plural(n) { return n.toLocaleString() + (n === 1 ? " record" : " records"); }
+
+  function renderBand() {
+    var band = (ED && ED.band) || {};
+    $("band-heading").textContent = fillTokens(band.heading) || "Search the repository.";
+    $("band-line").textContent = fillTokens(band.line);
+    $("band-line").hidden = !band.line;
+
     var c = DATA.counts || {};
     var cases = DATA.records.filter(function (r) { return r.resource_type === "Case Study / Deal Profile"; }).length;
-    var rows = [
-      ["Records", c.records || DATA.records.length],
-      ["Published", (c.year_min || "") + " to " + (c.year_max || "")],
-      ["Case studies and deals", cases]
-    ];
-    var host = $("stats");
+    var free = DATA.records.filter(function (r) { return r.access === "source" || r.access === "mirror"; }).length;
+    var host = $("band-stats");
     host.textContent = "";
-    rows.forEach(function (r) {
-      var d = el("div", "stat");
-      d.appendChild(el("p", "stat-label", r[0]));
-      d.appendChild(el("p", "stat-value", String(r[1])));
+    [[(c.records || DATA.records.length).toLocaleString(), "records"],
+     [cases.toLocaleString(), "case studies and deals"],
+     [free.toLocaleString(), "free to read"]].forEach(function (r) {
+      var d = el("div");
+      d.appendChild(el("dt", null, r[1]));
+      d.appendChild(el("dd", null, r[0]));
+      host.appendChild(d);
+    });
+  }
+
+  /* ── at a glance: the themes, built from their records ────────────────── */
+
+  function tally(key) {
+    var t = {};
+    DATA.records.forEach(function (r) {
+      valuesOf(r, key).forEach(function (v) { t[v] = (t[v] || 0) + 1; });
+    });
+    return t;
+  }
+
+  /* One line under a chart or map that names what the pointer or the keyboard is on.
+     A tile four characters wide cannot carry its own name, and a native tooltip never
+     shows for a keyboard or a finger. */
+  function readout(host, resting) {
+    var p = el("p", "readout", resting);
+    host.appendChild(p);
+    return function (node, text) {
+      function on() { p.textContent = text; p.classList.add("live"); }
+      function off() { p.textContent = resting; p.classList.remove("live"); }
+      node.addEventListener("mouseenter", on); node.addEventListener("focus", on);
+      node.addEventListener("mouseleave", off); node.addEventListener("blur", off);
+    };
+  }
+
+  /* Where each finance theme sits: a short name for its bubble, then its place in the wide
+     layout and in the tall one a phone gets. Placed by hand, because a layout worked out
+     from the data would move every bubble at each export. A theme missing from here is not
+     drawn; scripts/tests/test_glance_themes.py fails when the data has one. */
+  var GLANCE = {
+    "Insurance / Risk Transfer": ["Insurance", 252, 160, 180, 112],
+    "State / Local / Community Resilience Finance": ["State and local", 150, 278, 66, 284],
+    "Infrastructure & Real Estate Resilience": ["Infrastructure", 272, 296, 182, 252],
+    "Capital Markets / Credit / Risk Pricing": ["Capital markets", 384, 196, 292, 270],
+    "Climate Risk Data / Models / Analytics": ["Risk data", 386, 322, 296, 392],
+    "Adaptation Finance Flows & Capital Mobilization": ["Adaptation finance", 142, 62, 62, 50],
+    "Policy / Regulation / Supervision": ["Policy", 334, 62, 298, 50],
+    "Resilience Returns & the Economic Case": ["Returns", 262, 418, 180, 376],
+    "Blended / Catalytic / Outcomes-Based Finance": ["Blended finance", 58, 162, 58, 170],
+    "Nature-Based Solutions & Natural Capital": ["Nature-based", 58, 258, 58, 402],
+    "Disclosure / Metrics / Taxonomies": ["Disclosure", 464, 104, 300, 164],
+    "Federal Resilience Policy & Funding": ["Federal funding", 118, 398, 142, 488]
+  };
+  var KIND_WORDS = {
+    "Report": ["report", "reports"], "Academic Paper": ["academic paper", "academic papers"],
+    "News Article / Blog Post": ["news article or blog post", "news articles or blog posts"],
+    "Case Study / Deal Profile": ["case study or deal profile", "case studies or deal profiles"]
+  };
+  var LINKS = 22, GOLDEN = Math.PI * (3 - Math.sqrt(5));
+  var glancePick = null, glanceTall = null;
+
+  /* The four commonest kinds, each in the colour its drawn tile wears. Two of them may
+     share a tile colour, so a kind whose colour is taken steps to the next unused one. */
+  function commonKinds() {
+    var t = tally("resource_type"), used = {}, order = ["green", "gold", "blue", "red"];
+    return Object.keys(t).sort(function (a, b) { return t[b] - t[a]; }).slice(0, 4).map(function (name) {
+      var h = TYPE_HUE[name] || "green";
+      if (used[h]) h = order.filter(function (x) { return !used[x]; })[0];
+      used[h] = true;
+      return { name: name, n: t[name], hue: h };
+    });
+  }
+
+  /* The finance themes as a network. A bubble is built from its records, one dot each,
+     coloured by kind of source; a line joins two themes that share records. It says that
+     documents carry both tags and nothing about how the themes relate (D140, D165). */
+  function renderGlance() {
+    var host = $("glance"), width = host.clientWidth;
+    if (!width) return;                         // another tab is showing
+    var tall = glanceTall = width < 440, ns = "http://www.w3.org/2000/svg";
+    host.textContent = "";
+    var kinds = commonKinds(), t = tally("themes");
+    var names = Object.keys(t).filter(function (k) { return GLANCE[k]; })
+      .sort(function (a, b) { return t[b] - t[a]; });
+    if (!names.length) return;
+    function make(tag, attrs, parent, text) {
+      var n = document.createElementNS(ns, tag);
+      Object.keys(attrs).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+      if (text != null) n.textContent = text;
+      parent.appendChild(n);
+      return n;
+    }
+
+    var mix = {}, shared = {};
+    names.forEach(function (k) { mix[k] = kinds.map(function () { return 0; }).concat(0); });
+    DATA.records.forEach(function (r) {
+      var at = kinds.map(function (k) { return k.name; }).indexOf(r.resource_type);
+      var has = names.filter(function (k) { return valuesOf(r, "themes").indexOf(k) >= 0; });
+      has.forEach(function (k, i) {
+        mix[k][at < 0 ? kinds.length : at]++;
+        has.slice(i + 1).forEach(function (o) {
+          var id = names.indexOf(k) + "," + names.indexOf(o);
+          shared[id] = (shared[id] || 0) + 1;
+        });
+      });
+    });
+    var pairs = Object.keys(shared).map(function (id) {
+      var e = id.split(",");
+      return { a: names[e[0]], b: names[e[1]], n: shared[id] };
+    }).sort(function (x, y) { return y.n - x.n; });
+    // The strongest links, and for a theme with none of those, its own strongest.
+    var links = pairs.slice(0, LINKS);
+    names.forEach(function (k) {
+      function of(p) { return p.a === k || p.b === k; }
+      if (!links.some(of)) links = links.concat(pairs.filter(of).slice(0, 1));
+    });
+
+    var svg = make("svg", { "class": "glance", viewBox: tall ? "0 8 360 532" : "0 20 520 460",
+                            role: "group", "aria-label": "Finance themes and the kinds of source in each" }, host);
+    // The largest bubble keeps its size as the collection grows, so the places above hold.
+    var gap = 50.3 / Math.sqrt(t[names[0]]);
+    function at(k) { return GLANCE[k].slice(tall ? 3 : 1, tall ? 5 : 3); }
+    var lines = links.map(function (p) {
+      var f = at(p.a), g = at(p.b), dx = g[0] - f[0], dy = g[1] - f[1];
+      return make("path", { "class": "gl-link", "stroke-width": (3.6 * p.n / links[0].n).toFixed(1),
+        d: "M" + f + "Q" + ((f[0] + g[0]) / 2 - dy * 0.12) + " " + ((f[1] + g[1]) / 2 + dx * 0.12) + " " + g }, svg);
+    });
+
+    var bubbles = names.map(function (k) {
+      var c = at(k), n = t[k], r = gap * Math.sqrt(n), pts = [], used = 0;
+      var g = make("g", { "class": "gl-theme", tabindex: 0, role: "button" }, svg);
+      g.setAttribute("aria-label", GLANCE[k][0] + ", " + plural(n));
+      make("circle", { "class": "gl-back", cx: c[0], cy: c[1], r: r + 1.5 }, g);
+      for (var i = 0; i < n; i++) {
+        var a = i * GOLDEN % (2 * Math.PI), q = gap * Math.sqrt(i + 0.5);
+        pts.push([a, c[0] + q * Math.sin(a), c[1] - q * Math.cos(a)]);
+      }
+      pts.sort(function (x, y) { return x[0] - y[0]; });   // clockwise from the top, a wedge a kind
+      mix[k].forEach(function (m, i) {
+        if (!m) return;
+        make("path", { "class": "gl-dots hue-" + (kinds[i] ? kinds[i].hue : "rest"),
+          "stroke-width": (gap * 1.45).toFixed(2),
+          d: pts.slice(used, used + m).map(function (p) { return "M" + p[1].toFixed(1) + " " + p[2].toFixed(1) + "h0"; }).join("") }, g);
+        used += m;
+      });
+      make("circle", { "class": "gl-ring", cx: c[0], cy: c[1], r: r + 5.5 }, g);
+      make("text", { x: c[0], y: c[1] + r + 18, "text-anchor": "middle" }, g, GLANCE[k][0]);
+      g.addEventListener("click", function () { pick(glancePick === k ? null : k); });
+      g.addEventListener("keydown", function (e) {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        pick(glancePick === k ? null : k);
+      });
+      return g;
+    });
+
+    var key = el("div", "mix-key");
+    kinds.forEach(function (k) {
+      var b = el("button", "mix-item hue-" + k.hue);
+      b.type = "button";
+      b.appendChild(el("i"));
+      b.appendChild(el("span", null, k.name));
+      b.appendChild(el("b", null, k.n.toLocaleString()));
+      b.addEventListener("click", function () { browseOnly("type", k.name); });
+      key.appendChild(b);
+    });
+    var rest = DATA.records.length - kinds.reduce(function (s, k) { return s + k.n; }, 0);
+    if (rest) {
+      var o = el("span", "mix-item hue-rest");
+      o.appendChild(el("i"));
+      o.appendChild(el("span", null, "Other kinds"));
+      o.appendChild(el("b", null, rest.toLocaleString()));
+      key.appendChild(o);
+    }
+    host.appendChild(key);
+    var say = el("div", "gl-say"), line = el("p"), open = el("button", "text-link");
+    line.setAttribute("aria-live", "polite");
+    open.type = "button";
+    open.addEventListener("click", function () { browseOnly("theme", glancePick); });
+    say.appendChild(line); say.appendChild(open);
+    host.appendChild(say);
+
+    function pick(k) {
+      glancePick = k;
+      var near = links.filter(function (p) { return p.a === k || p.b === k; });
+      svg.classList.toggle("dim", !!k);
+      lines.forEach(function (l, i) { l.classList.toggle("on", near.indexOf(links[i]) >= 0); });
+      bubbles.forEach(function (g, i) {
+        var me = names[i];
+        g.classList.toggle("cur", me === k);
+        g.classList.toggle("on", me === k || near.some(function (p) { return p.a === me || p.b === me; }));
+        g.setAttribute("aria-pressed", me === k ? "true" : "false");
+      });
+      open.hidden = !k;
+      if (!k) {
+        line.textContent = "One dot is one record, in every theme it carries. Lines join the themes that share the most records. Choose a theme to see its mix.";
+        return;
+      }
+      var parts = kinds.map(function (d, i) {
+        var m = mix[k][i], w = KIND_WORDS[d.name];
+        return { n: m, text: m + " " + (w ? w[m === 1 ? 0 : 1] : d.name) };
+      }).filter(function (d) { return d.n; }).sort(function (a, b) { return b.n - a.n; })
+        .map(function (d) { return d.text; });
+      if (mix[k][kinds.length]) parts.push(mix[k][kinds.length] + " of other kinds");
+      line.textContent = GLANCE[k][0] + ": " + parts.join(", ") + ".";
+      open.textContent = "See " + (t[k] === 1 ? "this record" : "these " + plural(t[k])) + " \u2192";
+    }
+    pick(names.indexOf(glancePick) >= 0 ? glancePick : null);
+  }
+
+  /* ── the numbers inside ──────────────────────────────────────────────────
+     Curator picks from editorial.json (S157). An item is shown only while its record
+     is published AND its number still stands in that record's own published text, so a
+     correction upstream takes the figure off this page without anyone remembering to.
+     Whether a figure is held in the evidence review queue cannot be known here;
+     scripts/check_highlights.py fails the standing checks on that. */
+  var SET = 5, highlightSet = null;
+
+  function liveHighlights() {
+    return ((ED && ED.highlights && ED.highlights.items) || []).filter(function (it) {
+      var r = byNnn(it.nnn);
+      if (!r || !it.figure || !it.match) return false;
+      var text = [r.title, r.summary].concat(r.insights || []).join(" ");
+      return new RegExp("(^|[^\\d.,])" + esc(it.match) + "(?![\\d]|[.,]\\d)").test(text);
+    });
+  }
+
+  function shortDate(rec) {
+    var p = String(rec.date || rec.year || "").split("-");
+    // The first of January is how a year-only date is stored, so it prints as a year.
+    if (p.length < 2 || (p[1] === "01" && p[2] === "01")) return p[0];
+    return fmtDate(p[0] + "-" + p[1]);
+  }
+
+  function renderHighlights() {
+    var items = liveHighlights(), h = (ED && ED.highlights) || {};
+    $("highlights").hidden = items.length < SET;
+    if (items.length < SET) return;
+    var sets = Math.floor(items.length / SET);
+    // A new five each week, without anybody having to publish.
+    if (highlightSet === null) highlightSet = Math.floor(Date.now() / 604800000);
+    var start = (highlightSet % sets) * SET;
+    $("highlights-heading").textContent = fillTokens(h.heading);
+    $("highlights-lede").textContent = fillTokens(h.lede);
+    $("highlights-more").hidden = sets < 2;
+    var host = $("highlights-grid");
+    host.textContent = "";
+    items.slice(start, start + SET).forEach(function (it, i) {
+      var r = byNnn(it.nnn);
+      var c = el("button", "figure" + (i ? "" : " lead"));
+      c.type = "button";
+      c.appendChild(el("span", "fig-n", it.figure));
+      c.appendChild(el("span", "fig-t", it.text));
+      c.appendChild(el("span", "fig-s", [r.publisher || r.authors, shortDate(r)].filter(Boolean).join(" · ")));
+      c.addEventListener("click", function () { openRecord(r.nnn); });
+      host.appendChild(c);
+    });
+  }
+
+  /* ── the maps ────────────────────────────────────────────────────────────
+     Two tile maps in one vocabulary, drawn from what is below and nothing fetched, so
+     they work in the offline bundle too. A state is one tile whatever its area, since
+     the subject is records and not land. The world is a grid of tiles five degrees by
+     four: which cells are land was sampled from a public relief raster (ETOPO), and
+     the letter says which of the collection's own region tags the cell belongs to.
+     `#` is land no tag covers yet (Canada, Greenland), drawn but not coloured. A few
+     islands smaller than a cell are placed by hand or they would not show at all. */
+  var WORLD = [
+    "...........####.####....########.....................AAAAAAA....A.......",
+    "...UUUU..#############...######.........EE....EEEAAAAAAAAAAAAAAAAAAAAA.A",
+    "AA.UUUUU############.##..####...#......EEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAA",
+    "...UUUUU##########..##....##.........EEEEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAA",
+    "...UUU...#########..####.............EEEEEEEEEEEAAAAAAAAAAAAAAAAA...A...",
+    "..........###############.........EE.EEEEEEEEEEEAAAAAAAAAAAAAAAAA..A....",
+    "...........##############..........EEEEEEEEEEEAAAAAAAAAAAAAAAAAAA.......",
+    "...........UUUUUUUU##UU#...........EEEEEEEEEEEAAAAAAAAAAAAAAAAAA........",
+    "...........UUUUUUUUUUU.............EE..EEE..AAAAAAAAAAAAAAAAAA..........",
+    "...........UUUUUUUUUU.............EE.....AAAAAAAAAAAAAAAAAAAAA..........",
+    "............UUUUUUUUU..............FFF.....AAAAAAAAAAAAAAAAA.A..........",
+    ".............LLUUUUU..............FFFFFFFFFAAAAAAAAAAAAAAAAAA...........",
+    "..............LLU..U.............FFFFFFFFFFAAAAAAAAAAAAAAAAA............",
+    "....U..........LL...C............FFFFFFFFFF.AAAA..AAAAAAAAAA............",
+    "................LLL.CCC..........FFFFFFFFFFFAAA....AA..AAA..............",
+    "..................L....C.........FFFFFFFFFFFAA.....A...AAA..............",
+    ".....................LLL.........FFFFFFFFFFFFF.....A....AA..............",
+    "....................LLLLL.........FFFFFFFFFFFF..........................",
+    "....................LLLLLL............FFFFFFF...........A.AA............",
+    "....................LLLLLLL...........FFFFFFF...........AAAA............",
+    "....................LLLLLLLLL.........FFFFFF.............AA....OO.......",
+    "....................LLLLLLLLL..........FFFFF....................O.......",
+    ".....................LLLLLLL...........FFFFF..................OOO.......",
+    "......................LLLLLL..........FFFFFF.F..............OOOOO.......",
+    "......................LLLLLL...........FFFF..F.............OOOOOOO......",
+    "......................LLLLL............FFFF................OOOOOOOO.....",
+    "......................LLLL.............FFF.................OOOOOOOO.....",
+    "......................LLLL..............F..................OO..OOO......",
+    ".....................LLLL.......................................OO.....O",
+    ".....................LLL..............................................O.",
+    ".....................LL...............................................O.",
+    ".....................LL.................................................",
+    ".....................LL................................................."
+  ];
+  var REGION = { U: "US", L: "Latin America", C: "Caribbean", E: "Europe", F: "Africa", A: "Asia", O: "Oceania" };
+
+  // Where each name sits, in the drawing's own units: over the land where the land is wide
+  // and dark enough to carry white letters, and otherwise in the sea beside it.
+  var REGION_LABEL = {
+    "US": [157, 99, "middle"], "Europe": [432, 62, "middle"], "Asia": [560, 62, "middle"],
+    "Africa": [402, 160, "middle"], "Latin America": [192, 222, "end"],
+    "Caribbean": [238, 112, "start"], "Oceania": [615, 303, "middle"]
+  };
+
+  var US_TILES = [
+    "AK .. .. .. .. .. .. .. .. .. ME", ".. .. .. .. .. .. .. .. .. VT NH",
+    "WA ID MT ND MN IL WI MI NY RI MA", "OR NV WY SD IA IN OH PA NJ CT ..",
+    "CA UT CO NE MO KY WV VA MD DE ..", ".. AZ NM KS AR TN NC SC DC .. ..",
+    ".. .. .. OK LA MS AL GA .. .. ..", "HI .. .. TX .. .. .. .. FL PR VI"
+  ];
+  var STATE = {
+    AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado",
+    CT: "Connecticut", DE: "Delaware", DC: "District of Columbia", FL: "Florida", GA: "Georgia",
+    HI: "Hawaii", ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa", KS: "Kansas",
+    KY: "Kentucky", LA: "Louisiana", ME: "Maine", MD: "Maryland", MA: "Massachusetts",
+    MI: "Michigan", MN: "Minnesota", MS: "Mississippi", MO: "Missouri", MT: "Montana",
+    NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey", NM: "New Mexico",
+    NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio", OK: "Oklahoma",
+    OR: "Oregon", PA: "Pennsylvania", RI: "Rhode Island", SC: "South Carolina",
+    SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont", VA: "Virginia",
+    WA: "Washington", WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming",
+    PR: "Puerto Rico", VI: "U.S. Virgin Islands"
+  };
+  // Other spellings US_SUB accepts for the same place.
+  var STATE_ALSO = { NY: ["New York State"], DC: ["Washington DC"], VI: ["US Virgin Islands"] };
+
+  var STEPS = [1, 10, 25, 50, 100];
+  function step(n) {
+    var s = 0;
+    STEPS.forEach(function (from, i) { if (n >= from) s = i + 1; });
+    return s;
+  }
+
+  function usCount() {
+    return DATA.records.filter(function (r) { return (r.geographies || []).some(isUsPlace); }).length;
+  }
+
+  function renderWorld() {
+    var host = $("map-world"), t = tally("geographies");
+    t.US = usCount();     // what choosing US returns: the country tag or any state
+    host.textContent = "";
+    host.appendChild(el("h3", null, "Around the world"));
+    var ns = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 720 330");
+    svg.setAttribute("class", "world");
+    svg.setAttribute("aria-hidden", "true");     // the buttons below say the same, in words
+    var paths = {};
+    WORLD.forEach(function (row, y) {
+      for (var x = 0; x < row.length; x++) {
+        var k = row.charAt(x);
+        if (k === ".") continue;
+        paths[k] = (paths[k] || "") + "M" + (x * 10 + 0.8) + " " + (y * 10 + 0.8) + "h8.4v8.4h-8.4z";
+      }
+    });
+    host.appendChild(svg);
+    var say = readout(host, "The stronger the shade, the more records.");
+    var list = el("div", "regions");
+    host.appendChild(list);
+
+    var shapes = {};
+    Object.keys(paths).forEach(function (k) {
+      var p = document.createElementNS(ns, "path");
+      var name = REGION[k], n = name ? t[name] || 0 : 0;
+      p.setAttribute("d", paths[k]);
+      p.setAttribute("class", "land m" + step(n));
+      if (n) {
+        shapes[name] = p;
+        p.classList.add("go");
+        say(p, name + ": " + plural(n));
+        p.addEventListener("click", function () { browseOnly("geo", name); });
+      }
+      svg.appendChild(p);
+    });
+
+    Object.keys(shapes).forEach(function (name) {
+      var at = REGION_LABEL[name], s = step(t[name]);
+      if (!at) return;
+      var over = at[2] === "middle" && name !== "Oceania" && s >= 4;
+      var l = document.createElementNS(ns, "text");
+      l.setAttribute("x", at[0]); l.setAttribute("y", at[1]); l.setAttribute("text-anchor", at[2]);
+      l.setAttribute("class", over ? "over m" + s : "");
+      l.textContent = name;
+      svg.appendChild(l);
+    });
+
+    Object.keys(t).filter(function (g) { return g === "US" || !US_SUB.has(g); })
+      .sort(function (a, b) { return t[b] - t[a]; })
+      .forEach(function (name) {
+        var b = el("button", "region");
+        b.type = "button";
+        // No swatch: the counts say it, and several regions share a shade.
+        b.appendChild(el("span", null, name));
+        b.appendChild(el("b", null, t[name].toLocaleString()));
+        b.addEventListener("click", function () { browseOnly("geo", name); });
+        if (shapes[name]) {
+          [b, shapes[name]].forEach(function (n) {
+            n.addEventListener("mouseenter", function () { shapes[name].classList.add("on"); b.classList.add("on"); });
+            n.addEventListener("mouseleave", function () { shapes[name].classList.remove("on"); b.classList.remove("on"); });
+          });
+        }
+        list.appendChild(b);
+      });
+  }
+
+  function renderUs() {
+    var host = $("map-us"), t = tally("geographies"), drawn = {};
+    host.textContent = "";
+    host.appendChild(el("h3", null, "Across the United States"));
+    var grid = el("div", "tiles");
+    host.appendChild(grid);
+    var say = readout(host, "States without a number have no records of their own yet.");
+    US_TILES.forEach(function (row, y) {
+      row.split(" ").forEach(function (code, x) {
+        if (code === "..") return;
+        var name = STATE[code], names = [name].concat(STATE_ALSO[code] || []);
+        // The spelling the records use; two in use at once would need a retag, not a sum.
+        var tag = names.filter(function (v) { return t[v]; })[0] || name;
+        var n = t[tag] || 0;
+        names.forEach(function (v) { drawn[v] = true; });
+        var c = el(n ? "button" : "span", "tile m" + step(n));
+        c.style.gridArea = (y + 1) + " / " + (x + 1);
+        c.appendChild(el("abbr", null, code));
+        if (n) {
+          c.type = "button";
+          c.appendChild(el("b", null, n));
+          c.setAttribute("aria-label", name + ", " + plural(n));
+          c.addEventListener("click", function () { browseOnly("geo", tag); });
+        } else {
+          c.setAttribute("aria-hidden", "true");
+        }
+        say(c, name + ": " + (n ? plural(n) : "no records yet"));
+        grid.appendChild(c);
+      });
+    });
+    var foot = el("div", "regions");
+    // A US place in the data with no tile (Guam, say) is listed rather than lost.
+    Object.keys(t).forEach(function (name) {
+      if (!US_SUB.has(name) || drawn[name]) return;
+      var b = el("button", "region");
+      b.type = "button";
+      b.appendChild(el("span", null, name));
+      b.appendChild(el("b", null, t[name].toLocaleString()));
+      b.addEventListener("click", function () { browseOnly("geo", name); });
+      foot.appendChild(b);
+    });
+    if (foot.childNodes.length) host.appendChild(foot);
+  }
+
+  function renderMaps() {
+    renderWorld();
+    renderUs();
+  }
+
+  /* ── the theme mosaic ────────────────────────────────────────────────────
+     A treemap: each finance theme a tile, its area its number of records. Squarified,
+     which keeps tiles near square so that every one has room for its name. The layout is
+     worked out from the box's own shape, wide on a desk and tall on a phone, so it is
+     drawn again when the width changes. */
+  function squarify(items, x, y, w, h, out) {
+    if (!items.length) return out;
+    var scale = w * h / items.reduce(function (s, d) { return s + d.n; }, 0);
+    var side = Math.min(w, h), row = [], best = Infinity;
+    function worst(r) {
+      var a = r.map(function (d) { return d.n * scale; });
+      var sum = a.reduce(function (s, v) { return s + v; }, 0);
+      return Math.max(side * side * Math.max.apply(null, a) / (sum * sum),
+                      sum * sum / (side * side * Math.min.apply(null, a)));
+    }
+    for (var i = 0; i < items.length; i++) {
+      var ratio = worst(row.concat(items[i]));
+      if (ratio > best) break;
+      row.push(items[i]); best = ratio;
+    }
+    var thick = row.reduce(function (s, d) { return s + d.n * scale; }, 0) / side, at = 0;
+    row.forEach(function (d) {
+      var len = d.n * scale / thick;
+      out.push(w >= h ? { d: d, x: x, y: y + at, w: thick, h: len } : { d: d, x: x + at, y: y, w: len, h: thick });
+      at += len;
+    });
+    var rest = items.slice(row.length);
+    return w >= h ? squarify(rest, x + thick, y, w - thick, h, out)
+                  : squarify(rest, x, y + thick, w, h - thick, out);
+  }
+
+  var mosaicWidth = 0;
+  function renderMosaic() {
+    // Taller until every name fits its tile: a clipped name is worse than a longer page,
+    // and the stylesheet's height cannot know how many themes there are or how long.
+    var host = $("mosaic");
+    host.style.height = "";
+    for (var tries = 0; tries < 12; tries++) {
+      drawMosaic();
+      var cut = Array.prototype.some.call(host.querySelectorAll(".theme-in"), function (n) {
+        return n.scrollHeight > n.clientHeight + 1 || n.scrollWidth > n.clientWidth + 1;
+      });
+      if (!cut) return;
+      host.style.height = Math.round(host.clientHeight * 1.08) + "px";
+    }
+  }
+
+  function drawMosaic() {
+    var host = $("mosaic"), t = tally("themes"), w = host.clientWidth, h = host.clientHeight;
+    if (!w || !h) return;                       // another tab is showing
+    mosaicWidth = w;
+    var rows = Object.keys(t).map(function (k) { return { name: k, n: t[k] }; })
+      .sort(function (a, b) { return b.n - a.n; });
+    host.textContent = "";
+    squarify(rows, 0, 0, w, h, []).forEach(function (r, i) {
+      var b = el("button", "theme-tile" + (i ? "" : " lead"));
+      b.type = "button";
+      b.style.left = r.x / w * 100 + "%"; b.style.top = r.y / h * 100 + "%";
+      b.style.width = r.w / w * 100 + "%"; b.style.height = r.h / h * 100 + "%";
+      b.style.setProperty("--share", Math.round(8 + 34 * r.d.n / rows[0].n) + "%");
+      b.setAttribute("aria-label", r.d.name + ", " + plural(r.d.n));
+      var inner = el("span", "theme-in");
+      inner.appendChild(el("b", null, r.d.n.toLocaleString()));
+      inner.appendChild(el("span", null, r.d.name));
+      b.appendChild(inner);
+      b.addEventListener("click", function () { browseOnly("theme", r.d.name); });
+      host.appendChild(b);
+    });
+  }
+  window.addEventListener("resize", function () {
+    if (!DATA || state.view !== "start") return;
+    if ($("mosaic").clientWidth !== mosaicWidth) renderMosaic();
+    if ($("glance").clientWidth < 440 !== glanceTall) renderGlance();
+  });
+
+  function renderFooter() {
+    var host = $("foot-blocks");
+    host.textContent = "";
+    ((ED && ED.footer && ED.footer.blocks) || []).forEach(function (b) {
+      var d = el("div");
+      d.appendChild(el("h2", null, fillTokens(b.heading)));
+      d.appendChild(el("p", null, fillTokens(b.body)));
       host.appendChild(d);
     });
   }
@@ -1317,9 +1851,21 @@
     host.hidden = !any;
   }
 
+  /* An opened record is always on the page. Records arrive here from a shared link, a
+     related record or a figure on the Overview, and until 2026-12-30 one that fell
+     past the first page of results was simply not drawn, so the link opened a list
+     without it. It is lifted to the top instead. PAGE rather than state.shown decides,
+     so that it does not jump back down when the reader asks for more. */
+  function liftOpen(rows) {
+    if (!state.open) return rows;
+    var i = rows.findIndex(function (r) { return String(r.nnn) === String(state.open); });
+    if (i >= PAGE) rows.unshift(rows.splice(i, 1)[0]);
+    return rows;
+  }
+
   function renderResults() {
     var tokens = tokenize(state.q);
-    var rows = current();
+    var rows = liftOpen(current());
 
     $("count").textContent = "";
     var b = el("b", null, String(rows.length));
@@ -1343,7 +1889,7 @@
 
     $("empty").hidden = rows.length !== 0;
     renderActive();
-    renderFacets($("facets-browse"), null);
+    renderFacets($("facets-browse"));
     /* Opened whenever a filter is active: a collapsed panel that is quietly cutting
        the result count is a worse trade than a tall page. Left alone otherwise, so
        a reader who opens it to browse keeps it open. */
@@ -1357,18 +1903,18 @@
 
   function go(view) {
     if (view) state.view = view;
+    if (state.view !== "browse") state.open = null;   // or ?open= outlives the list it was in
     var browse = state.view === "browse";
-    $("view-start").hidden = browse;
-    $("view-browse").hidden = !browse;
-    $("tab-start").setAttribute("aria-selected", browse ? "false" : "true");
-    $("tab-browse").setAttribute("aria-selected", browse ? "true" : "false");
+    ["start", "browse", "about"].forEach(function (v) {
+      $("view-" + v).hidden = v !== state.view;
+      $("tab-" + v).setAttribute("aria-selected", v === state.view ? "true" : "false");
+    });
     $("sort").value = state.sort;
-    /* The stats sit in the masthead, which is visible under BOTH tabs, so they
-       are rendered on every pass rather than inside the landing branch. They
-       describe the whole corpus and do not respond to filters. */
-    renderStats();
     if (browse) renderResults();
-    else { renderIntro(); renderFeeds(); renderFacets($("facets-landing"), 4); }
+    else if (state.view === "start") {
+      renderBand(); renderIntro(); renderGlance();
+      renderFeeds(); renderHighlights(); renderMaps(); renderMosaic();
+    } else renderIntro();
     writeUrl();
 
     /* `state.open` USED TO BE CLEARED HERE, which is why an expanded record was not
@@ -1379,7 +1925,7 @@
     if (browse && state.open && scrollToOpen) {
       var target = document.querySelector('[data-nnn="' + String(state.open).replace(/"/g, "") + '"]');
       if (target) target.scrollIntoView({ block: "start" });
-    } else if (!state.open) {
+    } else if (!browse || !state.open) {
       window.scrollTo({ top: 0 });
     }
     scrollToOpen = false;
@@ -1455,12 +2001,22 @@
        searching behind the reader's back, so the query is visible and editable. */
     Array.prototype.forEach.call(document.querySelectorAll(".try-row [data-try]"), function (b) {
       b.addEventListener("click", function () {
+        if (state.view === "start") clearAll();
         q.value = b.getAttribute("data-try");
         runSearch();
       });
     });
     $("tab-start").addEventListener("click", function () { go("start"); });
     $("tab-browse").addEventListener("click", function () { go("browse"); });
+    $("tab-about").addEventListener("click", function () { go("about"); });
+    $("home-search").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var typed = $("q-home").value;
+      clearAll();
+      q.value = typed;
+      runSearch();
+    });
+    $("highlights-more").addEventListener("click", function () { highlightSet++; renderHighlights(); });
     $("open-db").addEventListener("click", function () {
       FACETS.forEach(function (f) { state.selected[f.param].clear(); });
       yearRange.from = yearRange.to = null;
@@ -1501,12 +2057,12 @@
     var stale = (o.kind === "snapshot" || o.kind === "notion_snapshot");
     var host = $("stamp");
     host.textContent = "";
-    host.appendChild(el("div", null, (c.records || DATA.records.length) + " records"
-      + (stale ? " · from a saved copy" : "")));
+    /* The date and not the count: the band under it opens with the count. */
     if (when && !isNaN(when)) {
-      host.appendChild(el("div", null, when.toLocaleDateString(undefined,
+      host.appendChild(el("div", null, "Updated " + when.toLocaleDateString(undefined,
         { year: "numeric", month: "short", day: "numeric" })));
     }
+    if (stale) host.appendChild(el("div", null, "From a saved copy"));
     void s;
     var fr = $("foot-report");
     if (fr && reportParts(null)) {
@@ -1517,10 +2073,9 @@
       fbtn.addEventListener("click", function () { openReport(null); });
       fr.appendChild(fbtn);
     }
-    $("foot-stamp").textContent =
-      "This page is a snapshot of the canonical database, not a live view. A record promoted after "
-      + "the export ran is not here until scripts/export_repository_site.py runs again."
-      + (o.recorded_basis ? " Counts in the payload were " + o.recorded_basis + "." : "");
+    var on = exportDate("long");
+    $("foot-stamp").textContent = on ? "Records as of " + on + ". New ones are added each week." : "";
+    renderFooter();
     $("open-db-n").textContent = String(c.records || DATA.records.length);
   }
 
@@ -1577,8 +2132,7 @@
       $("q").value = state.q;
       $("clear").hidden = !state.q;
       /* The facet checkboxes need no separate sync: go() calls renderResults, which
-         rebuilds facets-browse from state, and the landing branch rebuilds
-         facets-landing. The sort select is set by go() too. */
+         rebuilds facets-browse from state. The sort select is set by go() too. */
       scrollToOpen = !!state.open;
       go(state.view);
     } finally {
