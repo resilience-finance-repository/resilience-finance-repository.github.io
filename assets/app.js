@@ -81,6 +81,9 @@
 
   function isUsPlace(g) { return g === "US" || US_SUB.has(g); }
 
+  // The continent holds the country: a US record carries no `North America` tag of its own.
+  function inNorthAmerica(g) { return g === "North America" || isUsPlace(g); }
+
   /* ── the year range ──────────────────────────────────────────────────────
      Held as two numbers rather than as a set of selected values, because a reader
      narrowing a fifteen-year span wants "2019 onward", not fifteen tick boxes. Null
@@ -281,6 +284,9 @@
       if (!hit && f.param === "geo" && sel.has("US")) {
         hit = vals.some(function (v) { return isUsPlace(String(v)); });
       }
+      if (!hit && f.param === "geo" && sel.has("North America")) {
+        hit = vals.some(function (v) { return inNorthAmerica(String(v)); });
+      }
       if (!hit) return false;
     }
     return true;
@@ -330,6 +336,9 @@
 
   /* ── URL state ───────────────────────────────────────────────────────── */
 
+  // Links made before 2026-12-31 carry two regions that gave way to the continents.
+  var RENAMED = { "Latin America": "South America", "Caribbean": "North America" };
+
   function readUrl() {
     var sp = new URLSearchParams(location.search);
     if (location.hash.length > 1) {
@@ -341,7 +350,10 @@
     FACETS.forEach(function (f) {
       if (f.kind === "range") return;
       var raw = sp.get(f.param);
-      state.selected[f.param] = new Set(raw ? raw.split(",").map(function (s) { return s.trim(); }).filter(Boolean) : []);
+      state.selected[f.param] = new Set(raw ? raw.split(",").map(function (s) {
+        s = s.trim();
+        return f.param === "geo" && RENAMED[s] || s;
+      }).filter(Boolean) : []);
     });
     yearRange.from = yearRange.to = null;
     var yr = sp.get("year");
@@ -791,13 +803,17 @@
     /* The count beside `US` is the union of the country tag and every state, because
        that is what clicking it returns. Taking the raw `US` row instead would show a
        number one lower than the list it produces. */
-    var tokens = tokenize(state.q), usCount = 0;
+    var tokens = tokenize(state.q), usCount = 0, naCount = 0;
     for (var i = 0; i < DATA.records.length; i++) {
       var rec = DATA.records[i];
       if (!passesExcept(rec, f.param)) continue;
       if (score(rec, tokens) < 0) continue;
       if ((rec.geographies || []).some(isUsPlace)) usCount++;
+      if ((rec.geographies || []).some(inNorthAmerica)) naCount++;
     }
+    tops = tops.filter(function (r) { return r.name !== "North America"; });
+    if (naCount) tops.push({ name: "North America", count: naCount });
+    tops.sort(function (a, b) { return b.count - a.count || (a.name < b.name ? -1 : 1); });
 
     var pills = el("div", "pills");
 
@@ -1649,51 +1665,51 @@
      the subject is records and not land. The world is a grid of tiles five degrees by
      four: which cells are land was sampled from a public relief raster (ETOPO), and
      the letter says which of the collection's own region tags the cell belongs to.
-     `#` is land no tag covers yet (Canada, Greenland), drawn but not coloured. A few
+     Greenland is drawn with North America. A few
      islands smaller than a cell are placed by hand or they would not show at all. */
   var WORLD = [
-    "...........####.####....########.....................AAAAAAA....A.......",
-    "...UUUU..#############...######.........EE....EEEAAAAAAAAAAAAAAAAAAAAA.A",
-    "AA.UUUUU############.##..####...#......EEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAA",
-    "...UUUUU##########..##....##.........EEEEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAA",
-    "...UUU...#########..####.............EEEEEEEEEEEAAAAAAAAAAAAAAAAA...A...",
-    "..........###############.........EE.EEEEEEEEEEEAAAAAAAAAAAAAAAAA..A....",
-    "...........##############..........EEEEEEEEEEEAAAAAAAAAAAAAAAAAAA.......",
-    "...........UUUUUUUU##UU#...........EEEEEEEEEEEAAAAAAAAAAAAAAAAAA........",
-    "...........UUUUUUUUUUU.............EE..EEE..AAAAAAAAAAAAAAAAAA..........",
-    "...........UUUUUUUUUU.............EE.....AAAAAAAAAAAAAAAAAAAAA..........",
-    "............UUUUUUUUU..............FFF.....AAAAAAAAAAAAAAAAA.A..........",
-    ".............LLUUUUU..............FFFFFFFFFAAAAAAAAAAAAAAAAAA...........",
-    "..............LLU..U.............FFFFFFFFFFAAAAAAAAAAAAAAAAA............",
-    "....U..........LL...C............FFFFFFFFFF.AAAA..AAAAAAAAAA............",
-    "................LLL.CCC..........FFFFFFFFFFFAAA....AA..AAA..............",
-    "..................L....C.........FFFFFFFFFFFAA.....A...AAA..............",
-    ".....................LLL.........FFFFFFFFFFFFF.....A....AA..............",
-    "....................LLLLL.........FFFFFFFFFFFF..........................",
-    "....................LLLLLL............FFFFFFF...........A.AA............",
-    "....................LLLLLLL...........FFFFFFF...........AAAA............",
-    "....................LLLLLLLLL.........FFFFFF.............AA....OO.......",
-    "....................LLLLLLLLL..........FFFFF....................O.......",
-    ".....................LLLLLLL...........FFFFF..................OOO.......",
-    "......................LLLLLL..........FFFFFF.F..............OOOOO.......",
-    "......................LLLLLL...........FFFF..F.............OOOOOOO......",
-    "......................LLLLL............FFFF................OOOOOOOO.....",
-    "......................LLLL.............FFF.................OOOOOOOO.....",
-    "......................LLLL..............F..................OO..OOO......",
-    ".....................LLLL.......................................OO.....O",
-    ".....................LLL..............................................O.",
-    ".....................LL...............................................O.",
-    ".....................LL.................................................",
-    ".....................LL................................................."
+    "...........NNNN.NNNN....NNNNNNNN.....................AAAAAAA....A.......",
+    "...NNNN..NNNNNNNNNNNNN...NNNNNN.........EE....EEEAAAAAAAAAAAAAAAAAAAAA.A",
+    "AA.NNNNNNNNNNNNNNNNN.NN..NNNN...N......EEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAA",
+    "...NNNNNNNNNNNNNNN..NN....NN.........EEEEEEEEEEEEAAAAAAAAAAAAAAAAAAAAAAA",
+    "...NNN...NNNNNNNNN..NNNN.............EEEEEEEEEEEAAAAAAAAAAAAAAAAA...A...",
+    "..........NNNNNNNNNNNNNNN.........EE.EEEEEEEEEEEAAAAAAAAAAAAAAAAA..A....",
+    "...........NNNNNNNNNNNNNN..........EEEEEEEEEEEAAAAAAAAAAAAAAAAAAA.......",
+    "...........NNNNNNNNNNNNN...........EEEEEEEEEEEAAAAAAAAAAAAAAAAAA........",
+    "...........NNNNNNNNNNN.............EE..EEE..AAAAAAAAAAAAAAAAAA..........",
+    "...........NNNNNNNNNN.............EE.....AAAAAAAAAAAAAAAAAAAAA..........",
+    "............NNNNNNNNN..............FFF.....AAAAAAAAAAAAAAAAA.A..........",
+    ".............NNNNNNN..............FFFFFFFFFAAAAAAAAAAAAAAAAAA...........",
+    "..............NNN..N.............FFFFFFFFFFAAAAAAAAAAAAAAAAA............",
+    "....N..........NN...N............FFFFFFFFFF.AAAA..AAAAAAAAAA............",
+    "................NNN.NNN..........FFFFFFFFFFFAAA....AA..AAA..............",
+    "..................N....N.........FFFFFFFFFFFAA.....A...AAA..............",
+    ".....................SSS.........FFFFFFFFFFFFF.....A....AA..............",
+    "....................SSSSS.........FFFFFFFFFFFF..........................",
+    "....................SSSSSS............FFFFFFF...........A.AA............",
+    "....................SSSSSSS...........FFFFFFF...........AAAA............",
+    "....................SSSSSSSSS.........FFFFFF.............AA....OO.......",
+    "....................SSSSSSSSS..........FFFFF....................O.......",
+    ".....................SSSSSSS...........FFFFF..................OOO.......",
+    "......................SSSSSS..........FFFFFF.F..............OOOOO.......",
+    "......................SSSSSS...........FFFF..F.............OOOOOOO......",
+    "......................SSSSS............FFFF................OOOOOOOO.....",
+    "......................SSSS.............FFF.................OOOOOOOO.....",
+    "......................SSSS..............F..................OO..OOO......",
+    ".....................SSSS.......................................OO.....O",
+    ".....................SSS..............................................O.",
+    ".....................SS...............................................O.",
+    ".....................SS.................................................",
+    ".....................SS................................................."
   ];
-  var REGION = { U: "US", L: "Latin America", C: "Caribbean", E: "Europe", F: "Africa", A: "Asia", O: "Oceania" };
+  var REGION = { N: "North America", S: "South America", E: "Europe", F: "Africa", A: "Asia", O: "Oceania" };
 
   // Where each name sits, in the drawing's own units: over the land where the land is wide
   // and dark enough to carry white letters, and otherwise in the sea beside it.
   var REGION_LABEL = {
-    "US": [157, 99, "middle"], "Europe": [432, 62, "middle"], "Asia": [560, 62, "middle"],
-    "Africa": [402, 160, "middle"], "Latin America": [192, 222, "end"],
-    "Caribbean": [238, 112, "start"], "Oceania": [615, 303, "middle"]
+    "North America": [160, 72, "middle"], "Europe": [432, 62, "middle"], "Asia": [560, 62, "middle"],
+    "Africa": [402, 160, "middle"], "South America": [192, 222, "end"],
+    "Oceania": [615, 303, "middle"]
   };
 
   var US_TILES = [
@@ -1731,7 +1747,8 @@
 
   function renderWorld() {
     var host = $("map-world"), t = tally("geographies");
-    t.US = usCount();     // what choosing US returns: the country tag or any state
+    // What choosing North America returns: its own tag, the US or any state.
+    t["North America"] = DATA.records.filter(function (r) { return (r.geographies || []).some(inNorthAmerica); }).length;
     host.textContent = "";
     host.appendChild(el("h3", null, "Around the world"));
     var ns = "http://www.w3.org/2000/svg";
@@ -1778,7 +1795,7 @@
       svg.appendChild(l);
     });
 
-    Object.keys(t).filter(function (g) { return g === "US" || !US_SUB.has(g); })
+    Object.keys(t).filter(function (g) { return !isUsPlace(g); })
       .sort(function (a, b) { return t[b] - t[a]; })
       .forEach(function (name) {
         var b = el("button", "region");

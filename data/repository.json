@@ -1,6 +1,6 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-12-31T04:56:22Z",
+ "generated_utc": "2026-12-31T05:15:19Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
@@ -10,7 +10,7 @@
   "records": 975,
   "with_link": 975,
   "without_link": 0,
-  "with_attachment": 527,
+  "with_attachment": 529,
   "open_access": 897,
   "access_states": {
    "source": 897,
@@ -142,8 +142,8 @@
     "count": 69
    },
    {
-    "name": "Latin America",
-    "count": 54
+    "name": "North America",
+    "count": 52
    },
    {
     "name": "Africa",
@@ -154,12 +154,12 @@
     "count": 42
    },
    {
-    "name": "Louisiana",
-    "count": 39
+    "name": "South America",
+    "count": 40
    },
    {
-    "name": "Caribbean",
-    "count": 37
+    "name": "Louisiana",
+    "count": 39
    },
    {
     "name": "New York",
@@ -12197,8 +12197,7 @@
     "Insurance / Risk Transfer"
    ],
    "geographies": [
-    "Caribbean",
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "Inter-American Development Bank",
@@ -12581,7 +12580,7 @@
     "Insurance / Risk Transfer"
    ],
    "geographies": [
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Guy Carpenter",
@@ -12782,7 +12781,7 @@
     "Global",
     "US",
     "Europe",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Swiss Re",
@@ -12992,7 +12991,7 @@
     "Global",
     "US",
     "Europe",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Munich RE",
@@ -14572,7 +14571,7 @@
    ],
    "geographies": [
     "Global",
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "International Monetary Fund"
@@ -14618,8 +14617,7 @@
     "Global",
     "Africa",
     "Asia",
-    "Latin America",
-    "Caribbean",
+    "North America",
     "US"
    ],
    "institutions": [
@@ -14740,8 +14738,8 @@
     "Blended / Catalytic / Outcomes-Based Finance"
    ],
    "geographies": [
-    "Latin America",
-    "Caribbean"
+    "North America",
+    "South America"
    ],
    "institutions": [
     "World Bank",
@@ -15711,7 +15709,7 @@
     "Capital Markets / Credit / Risk Pricing"
    ],
    "geographies": [
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "World Bank"
@@ -15986,6 +15984,51 @@
    "publisher": "CDP"
   },
   {
+   "nnn": 406,
+   "title": "The Impacts of Climate Change Are Already Here: How Resilient Are We?",
+   "authors": "",
+   "date": "2026-06-08",
+   "year": 2026,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Climate Risk Data / Models / Analytics",
+    "Resilience Returns & the Economic Case"
+   ],
+   "geographies": [
+    "Europe",
+    "Global"
+   ],
+   "institutions": [
+    "Resilience First",
+    "Jupiter Intelligence"
+   ],
+   "permissions": "Open Access",
+   "url": "https://resiliencefirst.org/news/the-impacts-of-climate-change-are-already-here-how-resilient-are-we/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This report summarizes a Resilience First roundtable held on 2 June 2026 at London SXSW, convening senior representatives from insurance, finance, transport, health, and telecommunications to assess organisational climate resilience. It finds preparedness improving but uneven, with persistent gaps in asset resilience, infrastructure planning, and long-term scenario analysis. Key themes include cascading cross-sector interdependencies, the underfunding of adaptation relative to mitigation, data gaps for physical risk quantification, and the need for CFO-level financial framing to unlock resilience investment.",
+   "insights": [
+    "Capital continues to flow predominantly toward mitigation rather than adaptation, driven by short-term incentive structures and decision-making frameworks that fail to capture long-term resilience value, a persistent structural barrier identified by cross-sector practitioners.",
+    "Investment decisions in organisational resilience are ultimately driven by CFOs, making translation of climate risk into financial risk language (cost of inaction, quantified externalities) a prerequisite for unlocking capital.",
+    "Human health impacts, including tropical diseases moving closer to home and heatwave effects on workforce productivity and safety, emerged as perhaps the most powerful catalyst for corporate resilience action, framed as a duty-of-care obligation.",
+    "Cascading cross-sector risks (where failure in one system triggers disruption across others) represent a leading dimension of climate vulnerability, yet no unified or widely accessible framework exists to map these interdependencies.",
+    "Data gaps for physical climate risk quantification are a binding constraint: scientific data exists but is not communicated in ways accessible to business decision-makers, and confidentiality concerns further inhibit cross-sector data sharing.",
+    "Preparedness is uneven across organisations and sectors: while climate resilience is increasingly integrated into core business strategy with growing risk intelligence capabilities, significant gaps persist in asset resilience, infrastructure planning, and scenario analysis.",
+    "Participants called for embedding resilience into policy cycles, asset planning, and system design coherently across sectors and geographies, with cross-sector coordination currently fragmented, lacking centralised oversight and weak local-to-national integration."
+   ],
+   "keywords": [
+    "cross-sector interdependencies",
+    "organisational resilience",
+    "physical climate risk data",
+    "CFO engagement",
+    "adaptation finance gap",
+    "cascading risk"
+   ],
+   "has_attachment": false,
+   "publisher": "Resilience First"
+  },
+  {
    "nnn": 1112,
    "title": "Climate Finance Architecture: Disaster Loss, Policy Uncertainty and Adaptation Investment Across the Global South",
    "authors": "Bapon Shm Fakhruddin; Shaily Gandhi",
@@ -16001,8 +16044,8 @@
     "Global",
     "Africa",
     "Asia",
-    "Latin America",
-    "Caribbean"
+    "North America",
+    "South America"
    ],
    "institutions": [
     "Committee on Data of the International Science Council",
@@ -16249,51 +16292,6 @@
    ],
    "has_attachment": false,
    "publisher": "Resilient America"
-  },
-  {
-   "nnn": 406,
-   "title": "The Impacts of Climate Change Are Already Here: How Resilient Are We?",
-   "authors": "",
-   "date": "2026-06-08",
-   "year": 2026,
-   "resource_type": "News Article / Blog Post",
-   "themes": [
-    "Climate Risk Data / Models / Analytics",
-    "Resilience Returns & the Economic Case"
-   ],
-   "geographies": [
-    "Europe",
-    "Global"
-   ],
-   "institutions": [
-    "Resilience First",
-    "Jupiter Intelligence"
-   ],
-   "permissions": "Open Access",
-   "url": "https://resiliencefirst.org/news/the-impacts-of-climate-change-are-already-here-how-resilient-are-we/",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This report summarizes a Resilience First roundtable held on 2 June 2026 at London SXSW, convening senior representatives from insurance, finance, transport, health, and telecommunications to assess organisational climate resilience. It finds preparedness improving but uneven, with persistent gaps in asset resilience, infrastructure planning, and long-term scenario analysis. Key themes include cascading cross-sector interdependencies, the underfunding of adaptation relative to mitigation, data gaps for physical risk quantification, and the need for CFO-level financial framing to unlock resilience investment.",
-   "insights": [
-    "Capital continues to flow predominantly toward mitigation rather than adaptation, driven by short-term incentive structures and decision-making frameworks that fail to capture long-term resilience value, a persistent structural barrier identified by cross-sector practitioners.",
-    "Investment decisions in organisational resilience are ultimately driven by CFOs, making translation of climate risk into financial risk language (cost of inaction, quantified externalities) a prerequisite for unlocking capital.",
-    "Human health impacts, including tropical diseases moving closer to home and heatwave effects on workforce productivity and safety, emerged as perhaps the most powerful catalyst for corporate resilience action, framed as a duty-of-care obligation.",
-    "Cascading cross-sector risks (where failure in one system triggers disruption across others) represent a leading dimension of climate vulnerability, yet no unified or widely accessible framework exists to map these interdependencies.",
-    "Data gaps for physical climate risk quantification are a binding constraint: scientific data exists but is not communicated in ways accessible to business decision-makers, and confidentiality concerns further inhibit cross-sector data sharing.",
-    "Preparedness is uneven across organisations and sectors: while climate resilience is increasingly integrated into core business strategy with growing risk intelligence capabilities, significant gaps persist in asset resilience, infrastructure planning, and scenario analysis.",
-    "Participants called for embedding resilience into policy cycles, asset planning, and system design coherently across sectors and geographies, with cross-sector coordination currently fragmented, lacking centralised oversight and weak local-to-national integration."
-   ],
-   "keywords": [
-    "cross-sector interdependencies",
-    "organisational resilience",
-    "physical climate risk data",
-    "CFO engagement",
-    "adaptation finance gap",
-    "cascading risk"
-   ],
-   "has_attachment": false,
-   "publisher": "Resilience First"
   },
   {
    "nnn": 313,
@@ -16664,7 +16662,7 @@
     "Policy / Regulation / Supervision"
    ],
    "geographies": [
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Galapagos Capital",
@@ -16942,7 +16940,7 @@
    ],
    "geographies": [
     "Asia",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Temasek",
@@ -17215,8 +17213,7 @@
     "Insurance / Risk Transfer"
    ],
    "geographies": [
-    "Caribbean",
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "World Bank",
@@ -17795,8 +17792,8 @@
     "Asia",
     "Europe",
     "Oceania",
-    "Caribbean",
-    "Latin America"
+    "North America",
+    "South America"
    ],
    "institutions": [
     "Climate Bonds Initiative",
@@ -18012,7 +18009,7 @@
     "Capital Markets / Credit / Risk Pricing"
    ],
    "geographies": [
-    "Caribbean"
+    "North America"
    ],
    "institutions": [
     "Caribbean Catastrophe Risk Insurance Facility"
@@ -19560,7 +19557,7 @@
     "adaptation finance framework",
     "state-regional governance"
    ],
-   "has_attachment": false,
+   "has_attachment": true,
    "publisher": "California Forward"
   },
   {
@@ -19968,7 +19965,7 @@
     "Capital Markets / Credit / Risk Pricing"
    ],
    "geographies": [
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "The Global Innovation Lab for Climate Finance",
@@ -20158,7 +20155,7 @@
    ],
    "geographies": [
     "US",
-    "Caribbean",
+    "North America",
     "Puerto Rico"
    ],
    "institutions": [
@@ -22501,7 +22498,7 @@
     "Global",
     "US",
     "California",
-    "Caribbean",
+    "North America",
     "Asia",
     "Europe",
     "Africa",
@@ -23487,7 +23484,7 @@
     "Europe",
     "Asia",
     "US",
-    "Latin America",
+    "North America",
     "Oceania"
    ],
    "institutions": [
@@ -23541,8 +23538,8 @@
     "Global",
     "US",
     "California",
-    "Caribbean",
-    "Latin America",
+    "North America",
+    "South America",
     "Europe",
     "Asia"
    ],
@@ -23664,7 +23661,7 @@
     "Global",
     "US",
     "California",
-    "Caribbean",
+    "North America",
     "Asia",
     "Europe"
    ],
@@ -23841,7 +23838,8 @@
    "geographies": [
     "Global",
     "US",
-    "Latin America",
+    "North America",
+    "South America",
     "Europe"
    ],
    "institutions": [
@@ -25520,7 +25518,7 @@
     "Global",
     "US",
     "Asia",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Swiss Re"
@@ -25770,7 +25768,7 @@
    ],
    "geographies": [
     "US",
-    "Caribbean",
+    "North America",
     "U.S. Virgin Islands"
    ],
    "institutions": [
@@ -26286,7 +26284,7 @@
    "geographies": [
     "Africa",
     "Asia",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "The Fletcher School",
@@ -27223,7 +27221,8 @@
    "geographies": [
     "Global",
     "Africa",
-    "Latin America",
+    "North America",
+    "South America",
     "Asia",
     "Europe"
    ],
@@ -27718,7 +27717,7 @@
    ],
    "geographies": [
     "Global",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Environmental Defense Fund",
@@ -29004,8 +29003,8 @@
     "Global",
     "Africa",
     "Asia",
-    "Latin America",
-    "Caribbean",
+    "North America",
+    "South America",
     "Europe"
    ],
    "institutions": [
@@ -29064,7 +29063,7 @@
    ],
    "geographies": [
     "Global",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Transformational Finance for Climate Group",
@@ -29185,10 +29184,10 @@
    ],
    "geographies": [
     "Global",
-    "Latin America",
+    "North America",
+    "South America",
     "Europe",
-    "Oceania",
-    "Caribbean"
+    "Oceania"
    ],
    "institutions": [
     "The Nature Conservancy",
@@ -31084,7 +31083,8 @@
    ],
    "geographies": [
     "Global",
-    "Latin America"
+    "North America",
+    "South America"
    ],
    "institutions": [
     "Climate Policy Initiative",
@@ -32394,8 +32394,7 @@
     "Blended / Catalytic / Outcomes-Based Finance"
    ],
    "geographies": [
-    "Caribbean",
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "CCRIF SPC",
@@ -32456,7 +32455,8 @@
     "Global",
     "Africa",
     "Asia",
-    "Latin America",
+    "North America",
+    "South America",
     "Europe"
    ],
    "institutions": [
@@ -34422,8 +34422,8 @@
     "Insurance / Risk Transfer"
    ],
    "geographies": [
-    "Latin America",
-    "Caribbean"
+    "North America",
+    "South America"
    ],
    "institutions": [
     "Inter-American Development Bank",
@@ -34755,6 +34755,50 @@
    ],
    "has_attachment": true,
    "publisher": "Connecticut General Assembly"
+  },
+  {
+   "nnn": 147,
+   "title": "Can the Private Sector Plug the Adaptation Finance Gap?",
+   "authors": "Debbie Hillier",
+   "date": "2025-06-10",
+   "year": 2025,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Adaptation Finance Flows & Capital Mobilization"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "institutions": [
+    "World Economic Forum"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.weforum.org/stories/2025/06/can-the-private-sector-plug-the-adaptation-finance-gap/",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "This World Economic Forum opinion piece (June 2025) critically examines whether private sector capital can close the adaptation finance gap in developing countries, ahead of COP30. It finds that while private investment has a role, particularly in agriculture and middle-income countries, structural barriers, limited direct financial returns, and overstated blended finance leverage ratios make it insufficient to meet the estimated $300 billion annual adaptation need. The piece cites forthcoming research from the Zurich Climate Resilience Alliance and calls for mandatory polluter-pays levies and expanded public finance obligations.",
+   "insights": [
+    "Developing countries' adaptation needs stand at approximately $300 billion per year, yet only ~10% is currently met through international climate finance, a structural funding gap that is widening as emissions reduction targets are missed.",
+    "Private external finance to emerging markets and developing countries (excluding China) is currently only ~$30 billion annually; the Independent High Level Expert Group estimates it must reach $450–500 billion by 2030, a 15–18x increase in five years.",
+    "Blended finance leverage ratios are far below the often-cited 1:6 benchmark: ODI finds 1:0.75 for all developing countries and just 0.37 for low-income countries; McKinsey argues this could be increased to 1.6; Convergence finds 1:1.8, undermining the 'billions to trillions' narrative.",
+    "The Global Commission on Adaptation's 'Adapt Now' report estimates that $1.8 trillion invested globally from 2020–2030 could generate $7.1 trillion in net benefits, but these returns are largely social and environmental, not directly capturable by private investors.",
+    "Quoted ROI figures (Standard Chartered: $12 per dollar; some estimates up to $43 per dollar) reflect societal benefits including public goods, not private financial returns, making most adaptation projects non-bankable for commercial investors without subsidy.",
+    "Engineered coastal protection (e.g., sea walls) remains almost entirely public-sector funded in developing countries; decades of attempts to attract private finance have largely failed, illustrating the limits of private capital for pure public goods.",
+    "Agriculture represents the largest share of recent blended finance deals in developing countries and holds the most realistic near-term potential for private adaptation investment, particularly in middle-income countries.",
+    "The piece separates financing from paying: private markets can profitably provide the upfront cost of adaptation through green bonds, blended finance or public-private partnerships, but the lifetime cost will often fall to households, directly or as taxpayers."
+   ],
+   "keywords": [
+    "adaptation finance gap",
+    "blended finance leverage",
+    "polluter-pays principle",
+    "developing country finance",
+    "private capital mobilization",
+    "COP30",
+    "bankable projects"
+   ],
+   "has_attachment": false,
+   "publisher": "World Economic Forum"
   },
   {
    "nnn": 718,
@@ -35546,50 +35590,6 @@
    "publisher": "Artemis"
   },
   {
-   "nnn": 147,
-   "title": "Can the Private Sector Plug the Adaptation Finance Gap?",
-   "authors": "Debbie Hillier",
-   "date": "2025-06-10",
-   "year": 2025,
-   "resource_type": "News Article / Blog Post",
-   "themes": [
-    "Adaptation Finance Flows & Capital Mobilization"
-   ],
-   "geographies": [
-    "Global"
-   ],
-   "institutions": [
-    "World Economic Forum"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.weforum.org/stories/2025/06/can-the-private-sector-plug-the-adaptation-finance-gap/",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This World Economic Forum opinion piece (June 2025) critically examines whether private sector capital can close the adaptation finance gap in developing countries, ahead of COP30. It finds that while private investment has a role, particularly in agriculture and middle-income countries, structural barriers, limited direct financial returns, and overstated blended finance leverage ratios make it insufficient to meet the estimated $300 billion annual adaptation need. The piece cites forthcoming research from the Zurich Climate Resilience Alliance and calls for mandatory polluter-pays levies and expanded public finance obligations.",
-   "insights": [
-    "Developing countries' adaptation needs stand at approximately $300 billion per year, yet only ~10% is currently met through international climate finance, a structural funding gap that is widening as emissions reduction targets are missed.",
-    "Private external finance to emerging markets and developing countries (excluding China) is currently only ~$30 billion annually; the Independent High Level Expert Group estimates it must reach $450–500 billion by 2030, a 15–18x increase in five years.",
-    "Blended finance leverage ratios are far below the often-cited 1:6 benchmark: ODI finds 1:0.75 for all developing countries and just 0.37 for low-income countries; McKinsey argues this could be increased to 1.6; Convergence finds 1:1.8, undermining the 'billions to trillions' narrative.",
-    "The Global Commission on Adaptation's 'Adapt Now' report estimates that $1.8 trillion invested globally from 2020–2030 could generate $7.1 trillion in net benefits, but these returns are largely social and environmental, not directly capturable by private investors.",
-    "Quoted ROI figures (Standard Chartered: $12 per dollar; some estimates up to $43 per dollar) reflect societal benefits including public goods, not private financial returns, making most adaptation projects non-bankable for commercial investors without subsidy.",
-    "Engineered coastal protection (e.g., sea walls) remains almost entirely public-sector funded in developing countries; decades of attempts to attract private finance have largely failed, illustrating the limits of private capital for pure public goods.",
-    "Agriculture represents the largest share of recent blended finance deals in developing countries and holds the most realistic near-term potential for private adaptation investment, particularly in middle-income countries.",
-    "The piece separates financing from paying: private markets can profitably provide the upfront cost of adaptation through green bonds, blended finance or public-private partnerships, but the lifetime cost will often fall to households, directly or as taxpayers."
-   ],
-   "keywords": [
-    "adaptation finance gap",
-    "blended finance leverage",
-    "polluter-pays principle",
-    "developing country finance",
-    "private capital mobilization",
-    "COP30",
-    "bankable projects"
-   ],
-   "has_attachment": false,
-   "publisher": "World Economic Forum"
-  },
-  {
    "nnn": 254,
    "title": "Pricing Climate Risks: Evidence from Wildfires and Municipal Bonds",
    "authors": "Woongchan Jeon, Lint Barrage, Kieran James Walsh",
@@ -35646,8 +35646,8 @@
     "Global",
     "Africa",
     "Asia",
-    "Latin America",
-    "Caribbean",
+    "North America",
+    "South America",
     "Europe"
    ],
    "institutions": [
@@ -36487,7 +36487,7 @@
     "Global",
     "Africa",
     "Asia",
-    "Caribbean"
+    "North America"
    ],
    "institutions": [
     "Climate Policy Initiative",
@@ -37118,8 +37118,7 @@
    ],
    "geographies": [
     "Global",
-    "Caribbean",
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "Climate Policy Initiative",
@@ -37732,8 +37731,8 @@
     "Global",
     "Africa",
     "Asia",
-    "Latin America",
-    "Caribbean",
+    "North America",
+    "South America",
     "Europe"
    ],
    "institutions": [
@@ -38651,7 +38650,7 @@
     "North Carolina",
     "Europe",
     "Asia",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Munich RE",
@@ -39241,9 +39240,9 @@
     "Global",
     "US",
     "Africa",
-    "Latin America",
-    "Europe",
-    "Caribbean"
+    "North America",
+    "South America",
+    "Europe"
    ],
    "institutions": [
     "World Bank",
@@ -39576,7 +39575,8 @@
     "Global",
     "Asia",
     "Africa",
-    "Latin America"
+    "North America",
+    "South America"
    ],
    "institutions": [
     "United Nations Development Programme (UNDP)",
@@ -39882,7 +39882,7 @@
     "Global",
     "Africa",
     "Asia",
-    "Caribbean"
+    "North America"
    ],
    "institutions": [
     "The University of Tokyo",
@@ -40288,7 +40288,7 @@
     "Blended / Catalytic / Outcomes-Based Finance"
    ],
    "geographies": [
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Climate Policy Initiative",
@@ -40337,7 +40337,8 @@
     "Nature-Based Solutions & Natural Capital"
    ],
    "geographies": [
-    "Latin America",
+    "North America",
+    "South America",
     "Asia"
    ],
    "institutions": [
@@ -43089,7 +43090,7 @@
    ],
    "geographies": [
     "Africa",
-    "Caribbean"
+    "North America"
    ],
    "institutions": [
     "Wageningen University and Research",
@@ -43698,7 +43699,7 @@
    "geographies": [
     "US",
     "U.S. Virgin Islands",
-    "Caribbean"
+    "North America"
    ],
    "institutions": [
     "NOAA Office for Coastal Management",
@@ -44307,7 +44308,8 @@
    ],
    "geographies": [
     "Global",
-    "Latin America"
+    "North America",
+    "South America"
    ],
    "institutions": [
     "African Development Bank",
@@ -46040,7 +46042,8 @@
     "Global",
     "Africa",
     "Asia",
-    "Latin America"
+    "North America",
+    "South America"
    ],
    "institutions": [
     "Green Climate Fund",
@@ -46247,7 +46250,7 @@
     "Global",
     "US",
     "California",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "World Economic Forum"
@@ -46346,7 +46349,7 @@
     "Adaptation Finance Flows & Capital Mobilization"
    ],
    "geographies": [
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "Vienna University of Economics and Business",
@@ -46528,8 +46531,8 @@
     "Global",
     "Africa",
     "Asia",
-    "Latin America",
-    "Caribbean",
+    "North America",
+    "South America",
     "Oceania"
    ],
    "institutions": [
@@ -46599,8 +46602,8 @@
     "Hawaii",
     "Europe",
     "Asia",
-    "Latin America",
-    "Caribbean",
+    "North America",
+    "South America",
     "Africa"
    ],
    "institutions": [
@@ -46661,7 +46664,8 @@
    "geographies": [
     "Global",
     "Africa",
-    "Latin America",
+    "North America",
+    "South America",
     "Asia",
     "Europe",
     "US"
@@ -46994,7 +46998,7 @@
    "geographies": [
     "US",
     "Puerto Rico",
-    "Caribbean"
+    "North America"
    ],
    "institutions": [
     "Government of Puerto Rico",
@@ -47147,8 +47151,8 @@
     "Adaptation Finance Flows & Capital Mobilization"
    ],
    "geographies": [
-    "Latin America",
-    "Caribbean"
+    "North America",
+    "South America"
    ],
    "institutions": [
     "Inter-American Development Bank"
@@ -49684,7 +49688,7 @@
     "Insurance / Risk Transfer"
    ],
    "geographies": [
-    "Caribbean"
+    "North America"
    ],
    "institutions": [
     "Centre for Blue Governance",
@@ -50839,6 +50843,50 @@
    "publisher": "State of Louisiana"
   },
   {
+   "nnn": 631,
+   "title": "Innovative Financing for Natural Infrastructure and Climate Adaptation in Mississippi River Basin",
+   "authors": "Quantified Ventures; Environmental Defense Fund",
+   "date": "2022-11-03",
+   "year": 2022,
+   "resource_type": "News Article / Blog Post",
+   "themes": [
+    "Nature-Based Solutions & Natural Capital",
+    "State / Local / Community Resilience Finance",
+    "Blended / Catalytic / Outcomes-Based Finance"
+   ],
+   "geographies": [
+    "US"
+   ],
+   "institutions": [
+    "Quantified Ventures",
+    "Environmental Defense Fund"
+   ],
+   "permissions": "Open Access",
+   "url": "https://www.quantifiedventures.com/edf-qv-report-natural-infrastructure-mississippi-river-basin",
+   "access": "source",
+   "mirror_url": null,
+   "mirror_licence": null,
+   "summary": "A joint press release of 3 November 2022 from Environmental Defense Fund and Quantified Ventures announcing their report 'Generating revenue to finance natural infrastructure projects in the Mississippi River Basin'. The framing is that the basin supplies drinking water to 20 million people, supports 65 per cent of US harvested cropland and more than a million jobs, and is imperilled by two linked problems, poor water quality and lengthening periods of drought and flood, both worsened by climate change. Restoring wetlands and floodplains and deploying other natural infrastructure can protect drinking water and reduce flood risk, but such projects have historically been hard to finance through public loan programmes such as the Clean Water State Revolving Fund because they lack a dependable revenue source. The report gives states, cities, towns and watershed groups five replicable ways to generate revenue and so make natural infrastructure financeable.",
+   "insights": [
+    "The stated blocker is the absence of a revenue stream, not the absence of capital. The Clean Water State Revolving Fund is a loan programme and a loan needs something to repay it; grey infrastructure has a rate base and a restored floodplain does not.",
+    "It is the press release, not the report. It lists the five ways to finance natural infrastructure with a short description of each: municipal-agricultural watershed partnerships, stormwater utility funds, source water protection fees, an interim grant and loan mix, and environmental markets.",
+    "The scale framing, 20 million people's drinking water and 65 per cent of harvested cropland, is the argument for treating the Mississippi basin as infrastructure of national consequence, which is how a federal funding case would have to be made.",
+    "The report also proposes using grants as the revenue that repays a loan. Municipalities and their watershed partners would borrow upfront for time-sensitive natural infrastructure, then line up enough additional grants to pay the loan back.",
+    "The report's first proposed route is a municipal-agricultural watershed partnership: drinking water and wastewater fees pay farmers for upstream conservation practices and natural infrastructure at the edge of their fields."
+   ],
+   "keywords": [
+    "natural infrastructure",
+    "Mississippi River Basin",
+    "Clean Water State Revolving Fund",
+    "revenue generation",
+    "floodplain restoration",
+    "water quality",
+    "flood risk"
+   ],
+   "has_attachment": false,
+   "publisher": "Quantified Ventures"
+  },
+  {
    "nnn": 887,
    "title": "Adapting to a New Climate: An Assessment of Physical Risk Management and Climate Adaptation in Banks and a Proposal for Accelerating Climate Resilient Banking",
    "authors": "Alice Anders; Johanna Dichtl; Paul Smith; Carolina Yazmín López García; Gustavo Portaluppi; Beatriz Calderón Alzate; Khaled Ezzeldin; Dan Adshead",
@@ -50852,8 +50900,8 @@
    ],
    "geographies": [
     "Global",
-    "Latin America",
-    "Caribbean"
+    "North America",
+    "South America"
    ],
    "institutions": [
     "UN Environment Programme Finance Initiative (UNEP FI)",
@@ -51723,7 +51771,7 @@
    "geographies": [
     "US",
     "Florida",
-    "Caribbean"
+    "North America"
    ],
    "institutions": [
     "Ecosystem Services",
@@ -52211,8 +52259,7 @@
     "Adaptation Finance Flows & Capital Mobilization"
    ],
    "geographies": [
-    "Caribbean",
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "CCRIF SPC",
@@ -52650,8 +52697,7 @@
     "Blended / Catalytic / Outcomes-Based Finance"
    ],
    "geographies": [
-    "Caribbean",
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "CCRIF SPC",
@@ -52747,50 +52793,6 @@
    ],
    "has_attachment": false,
    "publisher": "Local Initiatives Support Corporation"
-  },
-  {
-   "nnn": 631,
-   "title": "Innovative Financing for Natural Infrastructure and Climate Adaptation in Mississippi River Basin",
-   "authors": "Quantified Ventures; Environmental Defense Fund",
-   "date": "2022-11-03",
-   "year": 2022,
-   "resource_type": "News Article / Blog Post",
-   "themes": [
-    "Nature-Based Solutions & Natural Capital",
-    "State / Local / Community Resilience Finance",
-    "Blended / Catalytic / Outcomes-Based Finance"
-   ],
-   "geographies": [
-    "US"
-   ],
-   "institutions": [
-    "Quantified Ventures",
-    "Environmental Defense Fund"
-   ],
-   "permissions": "Open Access",
-   "url": "https://www.quantifiedventures.com/edf-qv-report-natural-infrastructure-mississippi-river-basin",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "A joint press release of 3 November 2022 from Environmental Defense Fund and Quantified Ventures announcing their report 'Generating revenue to finance natural infrastructure projects in the Mississippi River Basin'. The framing is that the basin supplies drinking water to 20 million people, supports 65 per cent of US harvested cropland and more than a million jobs, and is imperilled by two linked problems, poor water quality and lengthening periods of drought and flood, both worsened by climate change. Restoring wetlands and floodplains and deploying other natural infrastructure can protect drinking water and reduce flood risk, but such projects have historically been hard to finance through public loan programmes such as the Clean Water State Revolving Fund because they lack a dependable revenue source. The report gives states, cities, towns and watershed groups five replicable ways to generate revenue and so make natural infrastructure financeable.",
-   "insights": [
-    "The stated blocker is the absence of a revenue stream, not the absence of capital. The Clean Water State Revolving Fund is a loan programme and a loan needs something to repay it; grey infrastructure has a rate base and a restored floodplain does not.",
-    "It is the press release, not the report. It lists the five ways to finance natural infrastructure with a short description of each: municipal-agricultural watershed partnerships, stormwater utility funds, source water protection fees, an interim grant and loan mix, and environmental markets.",
-    "The scale framing, 20 million people's drinking water and 65 per cent of harvested cropland, is the argument for treating the Mississippi basin as infrastructure of national consequence, which is how a federal funding case would have to be made.",
-    "The report also proposes using grants as the revenue that repays a loan. Municipalities and their watershed partners would borrow upfront for time-sensitive natural infrastructure, then line up enough additional grants to pay the loan back.",
-    "The report's first proposed route is a municipal-agricultural watershed partnership: drinking water and wastewater fees pay farmers for upstream conservation practices and natural infrastructure at the edge of their fields."
-   ],
-   "keywords": [
-    "natural infrastructure",
-    "Mississippi River Basin",
-    "Clean Water State Revolving Fund",
-    "revenue generation",
-    "floodplain restoration",
-    "water quality",
-    "flood risk"
-   ],
-   "has_attachment": false,
-   "publisher": "Quantified Ventures"
   },
   {
    "nnn": 580,
@@ -54547,7 +54549,8 @@
     "Climate Risk Data / Models / Analytics"
    ],
    "geographies": [
-    "Latin America",
+    "North America",
+    "South America",
     "Global"
    ],
    "institutions": [
@@ -55667,8 +55670,8 @@
     "US",
     "Florida",
     "Asia",
-    "Caribbean",
-    "Latin America",
+    "North America",
+    "South America",
     "Africa"
    ],
    "institutions": [
@@ -57068,7 +57071,7 @@
     "Blended / Catalytic / Outcomes-Based Finance"
    ],
    "geographies": [
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "Swiss Re",
@@ -57499,7 +57502,7 @@
     "Global",
     "Asia",
     "Africa",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "German Red Cross",
@@ -57773,7 +57776,7 @@
    "geographies": [
     "US",
     "Puerto Rico",
-    "Caribbean"
+    "North America"
    ],
    "institutions": [
     "Puerto Rico Department of Natural and Environmental Resources (DNER)",
@@ -58219,7 +58222,7 @@
     "collaboration",
     "governance"
    ],
-   "has_attachment": false,
+   "has_attachment": true,
    "publisher": "California Energy Commission"
   },
   {
@@ -58446,9 +58449,8 @@
    ],
    "geographies": [
     "Global",
-    "Caribbean",
+    "North America",
     "Asia",
-    "Latin America",
     "US",
     "Puerto Rico"
    ],
@@ -58595,8 +58597,7 @@
     "Florida",
     "Texas",
     "Puerto Rico",
-    "Caribbean",
-    "Latin America"
+    "North America"
    ],
    "institutions": [
     "Brookings Institution",
@@ -59745,7 +59746,7 @@
     "Global",
     "Asia",
     "Africa",
-    "Latin America"
+    "South America"
    ],
    "institutions": [
     "Allianz",
