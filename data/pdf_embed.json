@@ -563,11 +563,6 @@
       "reason": "HTTP 403, unconfirmed",
       "host_url": "https://www.climatebonds.net/files/documents/publications/Financing-the-Corporate-Climate-Transition-with-Bonds.pdf"
     },
-    "896": {
-      "embeddable": false,
-      "reason": "X-Frame-Options: SAMEORIGIN",
-      "host_url": "https://documents1.worldbank.org/curated/en/099050725135521570/pdf/P501013-299da78d-86cc-4f74-a095-cde17655875a.pdf"
-    },
     "897": {
       "embeddable": true,
       "reason": "no X-Frame-Options and no restricting frame-ancestors",

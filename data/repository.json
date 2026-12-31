@@ -1,19 +1,19 @@
 {
  "payload_version": 2,
- "generated_utc": "2026-12-31T03:36:07Z",
+ "generated_utc": "2026-12-31T03:40:23Z",
  "origin": {
   "kind": "live",
   "database_title": "Resilience Finance Repository",
   "recorded_basis": "measured at export time"
  },
  "counts": {
-  "records": 976,
-  "with_link": 976,
+  "records": 975,
+  "with_link": 975,
   "without_link": 0,
-  "with_attachment": 528,
-  "open_access": 898,
+  "with_attachment": 527,
+  "open_access": 897,
   "access_states": {
-   "source": 898,
+   "source": 897,
    "paywall": 78
   },
   "year_min": 1999,
@@ -23,7 +23,7 @@
   "resource_type": [
    {
     "name": "Report",
-    "count": 345
+    "count": 344
    },
    {
     "name": "News Article / Blog Post",
@@ -77,11 +77,11 @@
    },
    {
     "name": "Infrastructure & Real Estate Resilience",
-    "count": 273
+    "count": 272
    },
    {
     "name": "Capital Markets / Credit / Risk Pricing",
-    "count": 247
+    "count": 246
    },
    {
     "name": "Climate Risk Data / Models / Analytics",
@@ -89,7 +89,7 @@
    },
    {
     "name": "Adaptation Finance Flows & Capital Mobilization",
-    "count": 198
+    "count": 197
    },
    {
     "name": "Policy / Regulation / Supervision",
@@ -105,7 +105,7 @@
    },
    {
     "name": "Nature-Based Solutions & Natural Capital",
-    "count": 145
+    "count": 144
    },
    {
     "name": "Disclosure / Metrics / Taxonomies",
@@ -119,15 +119,15 @@
   "geography": [
    {
     "name": "US",
-    "count": 660
+    "count": 659
    },
    {
     "name": "Global",
-    "count": 370
+    "count": 369
    },
    {
     "name": "California",
-    "count": 162
+    "count": 161
    },
    {
     "name": "Florida",
@@ -135,7 +135,7 @@
    },
    {
     "name": "Europe",
-    "count": 71
+    "count": 70
    },
    {
     "name": "Asia",
@@ -143,11 +143,11 @@
    },
    {
     "name": "Latin America",
-    "count": 55
+    "count": 54
    },
    {
     "name": "Africa",
-    "count": 52
+    "count": 51
    },
    {
     "name": "Texas",
@@ -183,7 +183,7 @@
    },
    {
     "name": "Oceania",
-    "count": 16
+    "count": 15
    },
    {
     "name": "Rhode Island",
@@ -245,7 +245,7 @@
    },
    {
     "name": "World Bank",
-    "count": 104
+    "count": 103
    },
    {
     "name": "The Resiliency Company",
@@ -269,7 +269,7 @@
    },
    {
     "name": "The Nature Conservancy",
-    "count": 40
+    "count": 39
    },
    {
     "name": "OECD",
@@ -592,10 +592,6 @@
     "count": 9
    },
    {
-    "name": "US Environmental Protection Agency",
-    "count": 9
-   },
-   {
     "name": "Adaptation Fund",
     "count": 8
    },
@@ -624,10 +620,6 @@
     "count": 8
    },
    {
-    "name": "Global Facility for Disaster Reduction and Recovery",
-    "count": 8
-   },
-   {
     "name": "Government Finance Officers Association",
     "count": 8
    },
@@ -652,6 +644,10 @@
     "count": 8
    },
    {
+    "name": "US Environmental Protection Agency",
+    "count": 8
+   },
+   {
     "name": "United Policyholders",
     "count": 8
    },
@@ -673,6 +669,10 @@
    },
    {
     "name": "Global Commission on Adaptation",
+    "count": 7
+   },
+   {
+    "name": "Global Facility for Disaster Reduction and Recovery",
     "count": 7
    },
    {
@@ -1024,10 +1024,6 @@
     "count": 4
    },
    {
-    "name": "DC Water",
-    "count": 4
-   },
-   {
     "name": "European Central Bank",
     "count": 4
    },
@@ -1293,6 +1289,10 @@
    },
    {
     "name": "CoreLogic",
+    "count": 3
+   },
+   {
+    "name": "DC Water",
     "count": 3
    },
    {
@@ -2596,10 +2596,6 @@
     "count": 2
    },
    {
-    "name": "Swedish International Development Cooperation Agency",
-    "count": 2
-   },
-   {
     "name": "Taskforce on Climate-related Financial Disclosures",
     "count": 2
    },
@@ -3865,10 +3861,6 @@
    },
    {
     "name": "Citizens Property Insurance (Florida)",
-    "count": 1
-   },
-   {
-    "name": "City Resilience Program",
     "count": 1
    },
    {
@@ -5932,10 +5924,6 @@
     "count": 1
    },
    {
-    "name": "Jacobs",
-    "count": 1
-   },
-   {
     "name": "Jacobs Consulting",
     "count": 1
    },
@@ -6412,10 +6400,6 @@
     "count": 1
    },
    {
-    "name": "Metro Flood Diversion Authority",
-    "count": 1
-   },
-   {
     "name": "Metropolitan Transportation Authority",
     "count": 1
    },
@@ -6465,10 +6449,6 @@
    },
    {
     "name": "Mila Quebec AI Institute",
-    "count": 1
-   },
-   {
-    "name": "Millennium Challenge Corporation",
     "count": 1
    },
    {
@@ -7500,10 +7480,6 @@
     "count": 1
    },
    {
-    "name": "Public-Private Infrastructure Advisory Facility",
-    "count": 1
-   },
-   {
     "name": "Public-Private Infrastructure Advisory Facility (PPIAF)",
     "count": 1
    },
@@ -8229,6 +8205,10 @@
    },
    {
     "name": "Sustainalytics",
+    "count": 1
+   },
+   {
+    "name": "Swedish International Development Cooperation Agency",
     "count": 1
    },
    {
@@ -9543,7 +9523,7 @@
   "access": [
    {
     "name": "source",
-    "count": 898
+    "count": 897
    },
    {
     "name": "paywall",
@@ -39708,73 +39688,6 @@
    ],
    "has_attachment": true,
    "publisher": "OECD"
-  },
-  {
-   "nnn": 896,
-   "title": "Financing Climate Adaptation & Nature-Based Infrastructure",
-   "authors": "Khafi Weekes; William Llewelyn Davies; Monica Bennett; Mariana Silva Zuniga; Brenden Jongman; Rob Richards; Charles Hurstel; Robert Pilkington; Eileen Burke; Irina Likhachova; Adam Hosking",
-   "date": "2025-01-01",
-   "year": 2025,
-   "resource_type": "Report",
-   "themes": [
-    "Nature-Based Solutions & Natural Capital",
-    "Adaptation Finance Flows & Capital Mobilization",
-    "Infrastructure & Real Estate Resilience",
-    "Capital Markets / Credit / Risk Pricing"
-   ],
-   "geographies": [
-    "Global",
-    "US",
-    "California",
-    "Africa",
-    "Latin America",
-    "Europe",
-    "Oceania"
-   ],
-   "institutions": [
-    "World Bank",
-    "Public-Private Infrastructure Advisory Facility",
-    "Global Facility for Disaster Reduction and Recovery",
-    "City Resilience Program",
-    "Millennium Challenge Corporation",
-    "Swedish International Development Cooperation Agency",
-    "Jacobs",
-    "The Nature Conservancy",
-    "DC Water",
-    "US Environmental Protection Agency",
-    "Metro Flood Diversion Authority"
-   ],
-   "permissions": "Open Access",
-   "url": "https://documents1.worldbank.org/curated/en/099050725135521570/pdf/P501013-299da78d-86cc-4f74-a095-cde17655875a.pdf",
-   "access": "source",
-   "mirror_url": null,
-   "mirror_licence": null,
-   "summary": "This World Bank Group report, led by PPIAF with GFDRR's City Resilience Program, assesses how to increase private participation and financing in climate adaptation and nature-based infrastructure in emerging and developing economies. Drawing on a desk review of 50+ projects, 18 deep-dive case studies and interviews, it finds that all cases relied on one of four cost recovery models (user pays, government pays, land value capture, climate-related funding) and four upfront financing models (PPPs with private finance, capital markets, own-source financing, and public finance including donor grants). It concludes that public support remains essential and recommends strengthening the economic case for public investment and the business case for private investment, and building bankable pipelines.",
-   "insights": [
-    "Developing countries need an estimated US$212 billion a year to finance adaptation, against current financing of US$76 billion a year in 2022.",
-    "The study reviewed 50+ climate adaptation and nature-based infrastructure projects and examined 18 in depth.",
-    "Land value capture has funded flood mitigation and coastal resilience in some cases, but the report finds it rare and hard to implement in practice.",
-    "Revenue is the core barrier: flood and coastal storm infrastructure does not readily generate the revenue needed to mobilize private investment.",
-    "Expected climate impacts on the bottom 40 percent of households are projected to be 70 percent larger than on the average population.",
-    "The US$2.8 billion Fargo-Moorhead diversion is delivered through a 30-year public-private partnership. The report projects flood protection 10 years earlier than under traditional procurement, with savings of US$330 million in construction costs and US$438 million over the life of a low-interest green loan.",
-    "The report says The Nature Conservancy and partners launched the world's first parametric insurance program for coral reefs and beaches as a 2019 proof of concept in Quintana Roo, Mexico. Hurricane Delta triggered a payout of nearly US$850,000 in 2020, which it calls the first insurance funding to help a natural asset recover."
-   ],
-   "keywords": [
-    "adaptation infrastructure",
-    "nature-based infrastructure",
-    "cost recovery",
-    "public-private partnerships",
-    "land value capture",
-    "environmental impact bonds",
-    "blue bonds",
-    "carbon finance",
-    "flood risk management",
-    "water security",
-    "urban heat",
-    "PPIAF"
-   ],
-   "has_attachment": true,
-   "publisher": "World Bank"
   },
   {
    "nnn": 854,
